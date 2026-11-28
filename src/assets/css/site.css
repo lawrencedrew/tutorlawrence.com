@@ -330,3 +330,9 @@ a:hover { color: var(--pen-dark); }
 .topic-nav a { font-weight: 600; }
 .guide-group { margin-bottom: 3rem; }
 .guide-group h2 { font-size: var(--step-2); margin-bottom: 0.75rem; scroll-margin-top: 5rem; }
+
+/* Offer banner (site.json "announcement") */
+.announce { background: var(--ink); color: #fff; font-size: 0.95rem; }
+.announce .wrap { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+.announce a { color: #fff; text-decoration: underline; text-underline-offset: 0.2em; }
+.announce a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }

@@ -113,6 +113,21 @@ def render_lang_list(pages, lang, here):
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
 
 
+ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr"}
+
+
+def render_announcement(path, lang):
+    """Site-wide offer banner, set in site.json "announcement" ({"link": ..., "text": {lang: ...}})."""
+    ann = SITE.get("announcement")
+    if not ann or path not in ANNOUNCE_PATHS:
+        return ""
+    text = ann["text"].get(lang) or ann["text"].get("en")
+    if not text:
+        return ""
+    return (f'<div class="announce"><div class="wrap"><a href="{ann.get("link", "/packages")}">'
+            f'{html.escape(text)}</a></div></div>')
+
+
 LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français"}
 
 
@@ -274,6 +289,7 @@ def main():
             "lang_list": render_lang_list(pages, meta.get("lang", "en"), path),
         }
         extra["signup_scripts"] = ""
+        extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = fill(p["body"], extra)
         if 'ml-subscribe-form-48738236' in content:
             extra["signup_scripts"] = (
