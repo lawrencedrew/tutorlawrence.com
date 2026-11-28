@@ -109,8 +109,11 @@ def render_lang_list(pages, lang, here):
     lis = "".join(
         f'<li class="guide-item"><a href="{p["path"]}"><span class="guide-title">{html.escape(p["meta"].get("heading", p["meta"]["title"]))}</span>'
         f'<span class="guide-summary">{html.escape(p["meta"]["description"])}</span></a></li>' for p in sorted(items, key=lambda p: p["path"]))
-    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine"}.get(lang, "More")
+    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages"}.get(lang, "More")
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
+
+
+LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français"}
 
 
 def slugify(t):
@@ -166,6 +169,20 @@ def render_jsonld(meta, path):
             "publisher": {"@id": business["@id"]},
             "mainEntityOfPage": url,
             "inLanguage": meta.get("lang", "en-GB"),
+        })
+    crumbs = None
+    if path.startswith("/guides/"):
+        crumbs = [("Home", "/"), ("Guides", "/guides"), (meta.get("heading", meta["title"]), path)]
+    elif re.match(r"^/(hu|pl|es|it|fr)/", path):
+        lang = path.split("/")[1]
+        crumbs = [("Home", "/"), (LANG_NAMES.get(lang, lang), "/" + lang), (meta.get("heading", meta["title"]), path)]
+    if crumbs:
+        graph.append({
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE["site_url"] + u}
+                for i, (n, u) in enumerate(crumbs)
+            ],
         })
     data = {"@context": "https://schema.org", "@graph": graph}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
