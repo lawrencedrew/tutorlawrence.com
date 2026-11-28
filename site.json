@@ -101,5 +101,17 @@
       "date": "March 2025",
       "text": "He can explain the meaning of words and context of their use very well. With Lawrence I can learn what I really need, not just formulas from the text books."
     }
+  },
+  "announcement": {
+    "link": "/packages",
+    "text": {
+      "en": "New Year offer: 10% off every lesson package until 31 January with code NEWYEAR10.",
+      "en-GB": "New Year offer: 10% off every lesson package until 31 January with code NEWYEAR10.",
+      "hu": "Újévi ajánlat: januárban minden csomag 10% kedvezménnyel, a NEWYEAR10 kóddal. Az órák angolul zajlanak.",
+      "pl": "Oferta noworoczna: do 31 stycznia 10% zniżki na każdy pakiet z kodem NEWYEAR10. Lekcje prowadzę po angielsku.",
+      "es": "Oferta de Año Nuevo: 10 % de descuento en todos los paquetes hasta el 31 de enero con el código NEWYEAR10. Las clases son en inglés.",
+      "it": "Offerta di inizio anno: 10% di sconto su tutti i pacchetti fino al 31 gennaio con il codice NEWYEAR10. Le lezioni sono in inglese.",
+      "fr": "Offre du Nouvel An : 10 % de réduction sur toutes les formules jusqu’au 31 janvier avec le code NEWYEAR10. Les cours ont lieu en anglais."
+    }
   }
 }
