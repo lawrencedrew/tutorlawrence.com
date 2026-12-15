@@ -1,0 +1,161 @@
+<!--
+{
+  "title": "IELTS band score calculator: overall score and raw marks",
+  "description": "Free IELTS band score calculator: turn Listening and Reading marks into bands, and work out your overall score with the official rounding rule.",
+  "type": "guide",
+  "heading": "IELTS band score calculator",
+  "topic": "IELTS",
+  "lang": "en",
+  "published": "2026-12-15"
+}
+-->
+<section class="hero page-hero">
+  <div class="wrap">
+    <p class="crumb"><a href="/guides">Guides</a></p>
+    <h1>IELTS band score calculator</h1>
+    <p class="lead">Enter your Listening and Reading marks out of 40, and your Writing and Speaking bands, to see your band for each skill and your overall score. It uses the same rounding rule as the official results.</p>
+  </div>
+</section>
+
+<section class="band-sheet">
+  <div class="wrap prose">
+    <form class="calc" id="ielts-calc" onsubmit="return false">
+      <fieldset class="calc-type">
+        <legend>Which test?</legend>
+        <label><input type="radio" name="test" value="academic" checked> Academic</label>
+        <label><input type="radio" name="test" value="general"> General Training</label>
+      </fieldset>
+      <div class="calc-grid">
+        <label>Listening (marks out of 40)
+          <input type="number" id="listening" min="0" max="40" step="1" inputmode="numeric" placeholder="e.g. 31">
+        </label>
+        <label>Reading (marks out of 40)
+          <input type="number" id="reading" min="0" max="40" step="1" inputmode="numeric" placeholder="e.g. 28">
+        </label>
+        <label>Writing band
+          <select id="writing"></select>
+        </label>
+        <label>Speaking band
+          <select id="speaking"></select>
+        </label>
+      </div>
+      <div class="calc-result" id="calc-result" aria-live="polite">
+        <p>Fill in your four scores to see your overall band.</p>
+      </div>
+    </form>
+    <noscript><p>The calculator needs JavaScript. The tables below give the same answer by hand.</p></noscript>
+
+    <h2>How the overall band is worked out</h2>
+    <p>Your overall band is the average of your four skill bands, rounded to the nearest half band. The rounding has two rules that surprise people:</p>
+    <ul>
+      <li>An average ending in <strong>.25</strong> is rounded <strong>up</strong> to the next half band. 6.25 becomes 6.5.</li>
+      <li>An average ending in <strong>.75</strong> is rounded <strong>up</strong> to the next whole band. 6.75 becomes 7.</li>
+    </ul>
+    <p>Anything below .25 rounds down, so 6.125 becomes 6. That is why one extra half band in a single skill can lift your overall score: Listening 7, Reading 6.5, Writing 6 and Speaking 6 average 6.375, which rounds to 6.5. Drop Reading to 6 and the average is 6.25, which still rounds up to 6.5. Drop Listening to 6.5 as well and the average is 6.125, and the overall falls to 6.</p>
+
+    <h2>Listening and Reading: marks to bands</h2>
+    <p>Listening and Reading each have 40 questions, one mark each. The table below shows the usual conversion. The exact marks needed for each band vary slightly from one test version to another, so treat a result on the boundary as approximate.</p>
+    <div class="table-wrap">
+    <table class="compare plain">
+      <thead><tr><th scope="col">Band</th><th scope="col">Listening</th><th scope="col">Academic Reading</th><th scope="col">General Training Reading</th></tr></thead>
+      <tbody>
+        <tr><td>9</td><td>39–40</td><td>39–40</td><td>40</td></tr>
+        <tr><td>8.5</td><td>37–38</td><td>37–38</td><td>39</td></tr>
+        <tr><td>8</td><td>35–36</td><td>35–36</td><td>37–38</td></tr>
+        <tr><td>7.5</td><td>32–34</td><td>33–34</td><td>36</td></tr>
+        <tr><td>7</td><td>30–31</td><td>30–32</td><td>34–35</td></tr>
+        <tr><td>6.5</td><td>26–29</td><td>27–29</td><td>32–33</td></tr>
+        <tr><td>6</td><td>23–25</td><td>23–26</td><td>30–31</td></tr>
+        <tr><td>5.5</td><td>18–22</td><td>19–22</td><td>27–29</td></tr>
+        <tr><td>5</td><td>16–17</td><td>15–18</td><td>23–26</td></tr>
+        <tr><td>4.5</td><td>13–15</td><td>13–14</td><td>19–22</td></tr>
+        <tr><td>4</td><td>10–12</td><td>10–12</td><td>15–18</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Notice the difference in Reading. General Training needs more correct answers for the same band, because its texts are easier. 30 marks is band 7 in Academic but band 6 in General Training. If you aren't sure which test you need, see <a href="/guides/ielts-academic-vs-general-training-which-one-do-you-need">IELTS Academic or General Training</a>.</p>
+
+    <h2>Writing and Speaking</h2>
+    <p>Writing and Speaking have no raw marks. Examiners give a band for each of four criteria, and these are combined into your band for the skill. In Writing, Task 2 counts twice as much as Task 1. <a href="/guides/how-ielts-writing-is-marked-the-four-criteria-in-plain">How IELTS Writing is marked</a> explains the four criteria in plain English, and <a href="/guides/ielts-speaking-pronunciation-and-what-the-examiner-listens">what the Speaking examiner listens for</a> covers Speaking.</p>
+
+    <h2>Overall band or band per skill?</h2>
+    <p>Check exactly what your university, employer or visa asks for. Many ask for an overall band <em>and</em> a minimum in each skill, such as "overall 6.5 with no skill below 6". UK visas usually set a minimum for every skill rather than an overall score, so a high overall band won't help if one skill is too low. <a href="/guides/ielts-for-uk-visas-which-test-and-which-score-you-need">IELTS for UK visas</a> lists the score each route needs.</p>
+
+    <h2>What to do with your result</h2>
+    <p>If you're half a band short overall, look at your two weakest skills. Raising one of them by half a band is often enough to change the rounding. Writing is usually the slowest to move, so if Listening or Reading is close to the next band, that can be the quicker win. For realistic timescales, read <a href="/guides/how-long-does-it-take-to-raise-your-ielts-score-by-one-band">how long it takes to raise your IELTS score by one band</a>, and for a plan, <a href="/guides/a-four-week-ielts-study-plan-for-working-professionals">a four-week IELTS study plan for working professionals</a>. Every IELTS topic on this site is listed in the <a href="/guides/ielts-guide">IELTS guide</a>.</p>
+    <p>This calculator is an independent tool and is not affiliated with IELTS. Your official result always comes from your test centre.</p>
+
+    <aside class="guide-cta">
+      <p><strong>Need half a band more in Writing or Speaking?</strong> In IELTS lessons we mark your real answers against the official criteria and fix the points that hold your score down.</p>
+      <p><a class="button" href="{{booking}}" data-booking="guide">Book a free {{call_minutes}}-minute call</a> or see <a href="/ielts">IELTS preparation</a>.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    {{signup}}
+  </div>
+</section>
+
+<script>
+(function () {
+  var TABLES = {
+    listening: [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [10, 4]],
+    academic: [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4]],
+    general: [[40, 9], [39, 8.5], [37, 8], [36, 7.5], [34, 7], [32, 6.5], [30, 6], [27, 5.5], [23, 5], [19, 4.5], [15, 4]]
+  };
+  function band(marks, table) {
+    for (var i = 0; i < table.length; i++) { if (marks >= table[i][0]) return table[i][1]; }
+    return null;
+  }
+  function overall(avg) {
+    var whole = Math.floor(avg), frac = avg - whole;
+    if (frac < 0.25) return whole;
+    if (frac < 0.75) return whole + 0.5;
+    return whole + 1;
+  }
+  function fmt(n) { return n % 1 === 0 ? n.toFixed(0) : n.toFixed(1); }
+  var form = document.getElementById("ielts-calc");
+  ["writing", "speaking"].forEach(function (id) {
+    var sel = document.getElementById(id);
+    var blank = document.createElement("option");
+    blank.value = ""; blank.textContent = "Choose";
+    sel.appendChild(blank);
+    for (var b = 9; b >= 1; b -= 0.5) {
+      var o = document.createElement("option");
+      o.value = String(b); o.textContent = fmt(b);
+      sel.appendChild(o);
+    }
+  });
+  function update() {
+    var test = form.querySelector("input[name=test]:checked").value;
+    var l = document.getElementById("listening").value;
+    var r = document.getElementById("reading").value;
+    var w = document.getElementById("writing").value;
+    var s = document.getElementById("speaking").value;
+    var out = document.getElementById("calc-result");
+    var parts = [];
+    var bands = [];
+    var low = false;
+    if (l !== "") { var lb = band(Math.min(40, Math.max(0, +l)), TABLES.listening); if (lb === null) { low = true; parts.push("Listening below 4"); } else { bands.push(lb); parts.push("Listening " + fmt(lb)); } }
+    if (r !== "") { var rb = band(Math.min(40, Math.max(0, +r)), TABLES[test]); if (rb === null) { low = true; parts.push("Reading below 4"); } else { bands.push(rb); parts.push("Reading " + fmt(rb)); } }
+    if (w !== "") { bands.push(+w); parts.push("Writing " + fmt(+w)); }
+    if (s !== "") { bands.push(+s); parts.push("Speaking " + fmt(+s)); }
+    if (!parts.length) { out.innerHTML = "<p>Fill in your four scores to see your overall band.</p>"; return; }
+    var html = "<p>" + parts.join(" · ") + "</p>";
+    if (bands.length === 4) {
+      var avg = (bands[0] + bands[1] + bands[2] + bands[3]) / 4;
+      html += '<p class="calc-overall">Overall band: <strong>' + fmt(overall(avg)) + "</strong></p>";
+      html += "<p>Average of the four: " + avg.toFixed(3).replace(/0+$/, "").replace(/\.$/, "") + ", rounded with the official rule.</p>";
+    } else if (low) {
+      html += "<p>This calculator covers bands 4 to 9, so it can't give an overall band for a skill below 4.</p>";
+    } else {
+      html += "<p>Add all four scores to see your overall band.</p>";
+    }
+    out.innerHTML = html;
+  }
+  form.addEventListener("input", update);
+  form.addEventListener("change", update);
+})();
+</script>

@@ -146,6 +146,7 @@ def render_jsonld(meta, path):
         "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg",
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Goldsmiths, University of London"},
         "knowsLanguage": "en-GB",
+        "sameAs": list(SITE.get("social", {}).values()),
     }
     business = {
         "@type": "ProfessionalService",
@@ -158,6 +159,7 @@ def render_jsonld(meta, path):
         "areaServed": "Worldwide",
         "availableLanguage": ["en"],
         "description": "One-to-one online English lessons with a British tutor: Business English, IELTS and ECL exam preparation.",
+        "sameAs": list(SITE.get("social", {}).values()),
     }
     graph = [business, tutor]
     services = meta.get("services")
@@ -203,6 +205,37 @@ def render_jsonld(meta, path):
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
 
 
+MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+
+
+def long_date(iso):
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} {MONTHS[m - 1]} {y}"
+
+
+def add_byline(content, meta):
+    """Put 'By Lawrence Drew · Updated <date>' under the lead of an English guide."""
+    if meta.get("type") != "guide" or meta.get("lang", "en") != "en":
+        return content
+    when = meta.get("updated") or meta["published"]
+    word = "Updated" if meta.get("updated") else "Published"
+    line = (f'<p class="byline">By <a href="/about" rel="author">{html.escape(SITE["owner"])}</a>, '
+            f'British English tutor · {word} <time datetime="{when}">{long_date(when)}</time></p>')
+    m = re.search(r'(<p class="lead">.*?</p>)', content, re.S)
+    if not m:
+        return content
+    return content[:m.end()] + "\n    " + line + content[m.end():]
+
+
+def share_image(rel):
+    """A page's own share picture if one has been made, otherwise the site's."""
+    slug = rel.replace("/", "--")
+    if (SRC / "static" / "og" / f"{slug}.jpg").exists():
+        return f"{SITE['site_url']}/og/{slug}.jpg"
+    return f"{SITE['site_url']}/assets/img/share.png"
+
+
 def render_nav(current):
     links = []
     for href, label in NAV:
@@ -223,6 +256,7 @@ def fill(text, extra):
         "lesson_minutes": str(SITE["lesson_minutes"]),
         "site_url": SITE["site_url"],
         "owner": SITE["owner"],
+        "x_url": SITE.get("social", {}).get("x", ""),
         "year": str(date.today().year),
     }
     values.update(extra)
@@ -285,12 +319,13 @@ def main():
             "robots": robots,
             "lang": meta.get("lang", "en-GB"),
             "jsonld": render_jsonld(meta, path),
+            "share_image": share_image(p["rel"]),
             "guides_list": render_guides_list(guides),
             "lang_list": render_lang_list(pages, meta.get("lang", "en"), path),
         }
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
-        content = fill(p["body"], extra)
+        content = add_byline(fill(p["body"], extra), meta)
         if 'ml-subscribe-form-48738236' in content:
             extra["signup_scripts"] = (
                 '<script>function ml_webform_success_48738236(){var $=ml_jQuery||jQuery;'
@@ -307,10 +342,13 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(out, encoding="utf-8")
         if not meta.get("noindex"):
-            sitemap.append(SITE["site_url"] + path)
+            sitemap.append((SITE["site_url"] + path, meta.get("updated") or meta.get("published")))
 
-    today = date.today().isoformat()
-    urls = "".join(f"<url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in sitemap)
+    # lastmod only where a page has a real date, so Google can trust it.
+    urls = "".join(
+        f"<url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
+        for u, d in sitemap
+    )
     (OUT / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
         encoding="utf-8",

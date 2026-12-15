@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Build the site
         run: python3 build.py
@@ -22,3 +24,7 @@ jobs:
       - run: npm install -g firebase-tools
 
       - run: firebase deploy --only hosting
+
+      - name: Tell Bing which pages changed (IndexNow)
+        continue-on-error: true
+        run: python3 tools/indexnow.py "${{ github.event.before }}" "${{ github.sha }}"
