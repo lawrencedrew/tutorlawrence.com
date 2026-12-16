@@ -23,7 +23,12 @@
         "A review at lesson 5 and lesson 10"
       ],
       "page": "/business-english",
-      "payment_link": "https://buy.stripe.com/00wcN66qJgXedFb9w2abK00"
+      "payment_link": "https://buy.stripe.com/00wcN66qJgXedFb9w2abK00",
+      "split": {
+        "amount": 175,
+        "link": "https://buy.stripe.com/aFafZibL3gXe1Wt5fMabK05",
+        "second_before": "lesson 6"
+      }
     },
     "interview": {
       "name": "Interview intensive",
@@ -48,7 +53,12 @@
         "A study plan for each week"
       ],
       "page": "/ielts",
-      "payment_link": "https://buy.stripe.com/7sY14o5mF8qI1Wt8rYabK02"
+      "payment_link": "https://buy.stripe.com/7sY14o5mF8qI1Wt8rYabK02",
+      "split": {
+        "amount": 150,
+        "link": "https://buy.stripe.com/5kQ6oIeXf8qI44B5fMabK06",
+        "second_before": "lesson 5"
+      }
     },
     "ecl": {
       "name": "ECL C1 course",
@@ -61,7 +71,12 @@
         "A plan for each of the five weeks"
       ],
       "page": "/exam-prep",
-      "payment_link": "https://buy.stripe.com/fZueVe2at8qI8kRfUqabK03"
+      "payment_link": "https://buy.stripe.com/fZueVe2at8qI8kRfUqabK03",
+      "split": {
+        "amount": 187.5,
+        "link": "https://buy.stripe.com/aFa9AU8yR5ew1Wt37EabK07",
+        "second_before": "lesson 6"
+      }
     }
   },
   "reviews": {
