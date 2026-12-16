@@ -35,7 +35,8 @@
         "Real accents, slang and fast speech explained",
         "Written notes after every lesson"
       ],
-      "page": "/conversational-english"
+      "page": "/conversational-english",
+      "payment_link": "https://buy.stripe.com/eVqcN6cP75ewgRndMiabK0d"
     },
     "business": {
       "name": "Business English programme",
