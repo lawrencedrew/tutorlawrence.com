@@ -118,6 +118,8 @@
     }
   },
   "social": {
-    "x": "https://x.com/TutorLawrenceUK"
-  }
+    "x": "https://x.com/TutorLawrenceUK",
+    "trustpilot": "https://uk.trustpilot.com/review/tutorlawrence.com"
+  },
+  "trustpilot_review_url": "https://uk.trustpilot.com/evaluate/tutorlawrence.com"
 }

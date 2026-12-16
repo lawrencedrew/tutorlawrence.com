@@ -80,7 +80,13 @@ def render_reviews(keys):
             f'<span class="review-meta">{html.escape(r["context"])}, {html.escape(r["date"])}</span></figcaption>'
             '</figure>'
         )
-    return '<div class="reviews">' + "".join(items) + '</div><p class="reviews-note">From reviews my students left on Preply, quoted in their own words.</p>'
+    tp = SITE.get("trustpilot_review_url")
+    invite = f' Had lessons with me? <a href="{html.escape(tp)}">Leave a review on Trustpilot</a>.' if tp else ""
+    return (
+        '<div class="reviews">' + "".join(items)
+        + '</div><p class="reviews-note">From reviews my students left on Preply, quoted in their own words.'
+        + invite + '</p>'
+    )
 
 
 TOPIC_ORDER = ["Business emails", "Meetings and speaking at work", "Job interviews", "IELTS", "ECL exam",
@@ -264,6 +270,7 @@ def fill(text, extra):
         "site_url": SITE["site_url"],
         "owner": SITE["owner"],
         "x_url": SITE.get("social", {}).get("x", ""),
+        "trustpilot_url": SITE.get("social", {}).get("trustpilot", ""),
         "year": str(date.today().year),
     }
     values.update(extra)
