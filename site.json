@@ -12,6 +12,19 @@
   "since": "2024",
   "currency": "£",
   "packages": {
+    "starter": {
+      "name": "Starter pack",
+      "price": 50,
+      "length": "2 lessons, used within 3 weeks",
+      "includes": [
+        "A first lesson on your goals, your level and what is holding you back",
+        "A second lesson built on what we find",
+        "Written corrections after both lessons",
+        "A clear suggestion for what to do next, with no obligation to continue"
+      ],
+      "page": "/packages",
+      "payment_link": "https://buy.stripe.com/00w3cwg1j4as30x8rYabK0b"
+    },
     "business": {
       "name": "Business English programme",
       "price": 350,
