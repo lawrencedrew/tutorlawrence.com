@@ -25,6 +25,18 @@
       "page": "/packages",
       "payment_link": "https://buy.stripe.com/00w3cwg1j4as30x8rYabK0b"
     },
+    "conversation": {
+      "name": "Conversational English",
+      "price": 180,
+      "length": "8 lessons, once or twice a week, used within 8 weeks",
+      "includes": [
+        "Lessons built on your week: the phrases you heard and the situations you met",
+        "Small talk, phone calls and everyday situations practised out loud",
+        "Real accents, slang and fast speech explained",
+        "Written notes after every lesson"
+      ],
+      "page": "/conversational-english"
+    },
     "business": {
       "name": "Business English programme",
       "price": 350,

@@ -20,6 +20,7 @@ SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 
 NAV = [
     ("/business-english", "Business English"),
+    ("/conversational-english", "Conversation"),
     ("/ielts", "IELTS"),
     ("/exam-prep", "ECL exam prep"),
     ("/packages", "Packages"),
