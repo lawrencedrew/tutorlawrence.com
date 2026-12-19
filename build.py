@@ -123,11 +123,11 @@ def render_lang_list(pages, lang, here):
     lis = "".join(
         f'<li class="guide-item"><a href="{p["path"]}"><span class="guide-title">{html.escape(p["meta"].get("heading", p["meta"]["title"]))}</span>'
         f'<span class="guide-summary">{html.escape(p["meta"]["description"])}</span></a></li>' for p in sorted(items, key=lambda p: p["path"]))
-    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages"}.get(lang, "More")
+    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages", "zh-Hans": "更多页面", "ar": "صفحات أخرى"}.get(lang, "More")
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
 
 
-ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr"}
+ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/in"}
 
 
 def render_announcement(path, lang):
@@ -142,7 +142,7 @@ def render_announcement(path, lang):
             f'{html.escape(text)}</a></div></div>')
 
 
-LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français"}
+LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français", "zh": "中文", "ar": "العربية", "in": "India"}
 
 
 def slugify(t):
