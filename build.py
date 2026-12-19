@@ -342,12 +342,19 @@ def main():
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = add_byline(fill(p["body"], extra), meta)
         if 'ml-subscribe-form-48738236' in content:
+            # The form's third-party scripts (Google reCAPTCHA, MailerLite) load only
+            # once a visitor starts using the form, so reading a page stores nothing
+            # on their device. See /cookies.
             extra["signup_scripts"] = (
                 '<script>function ml_webform_success_48738236(){var $=ml_jQuery||jQuery;'
-                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}</script>\n'
-                '<script src="https://www.google.com/recaptcha/api.js" async defer></script>\n'
-                '<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>\n'
-                '<script>fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel")</script>'
+                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}\n'
+                '(function(){var done=false;function load(){if(done)return;done=true;'
+                '["https://www.google.com/recaptcha/api.js","https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"]'
+                '.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=true;document.body.appendChild(s);});'
+                'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel").catch(function(){});}'
+                'document.querySelectorAll(".ml-subscribe-form-48738236 form").forEach(function(f){'
+                '["focusin","pointerdown"].forEach(function(e){f.addEventListener(e,load,{once:true});});'
+                'f.addEventListener("submit",function(ev){if(!window.grecaptcha){ev.preventDefault();load();}});});})();</script>\n'
             )
         out = fill(layout, {**extra, "content": content})
         leftover = re.findall(r"\{\{[^}]+\}\}", out)
