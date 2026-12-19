@@ -356,3 +356,11 @@ a:hover { color: var(--pen-dark); }
 .calc-result { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
 .calc-overall { font-size: var(--step-2); color: var(--ink); }
 .calc-overall strong { background: linear-gradient(transparent 55%, var(--highlighter) 55%); padding: 0 .15em; }
+
+/* Right-to-left pages (Arabic) */
+[dir="rtl"] .prose ol, [dir="rtl"] .prose ul { padding-left: 0; padding-right: 1.25rem; }
+[dir="rtl"] .ticks li, [dir="rtl"] .package-includes li { padding-left: 0; padding-right: 1.6rem; }
+[dir="rtl"] .ticks li::before, [dir="rtl"] .package-includes li::before { left: auto; right: 0; }
+[dir="rtl"] .faq summary { padding-right: 0; padding-left: 2rem; }
+[dir="rtl"] .faq summary::after { right: auto; left: 0.25rem; }
+[dir="rtl"] .compare th, [dir="rtl"] .compare td { text-align: right; }
