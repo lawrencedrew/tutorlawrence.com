@@ -10,27 +10,32 @@
   {
    "min": 0,
    "label": "Around A2 (elementary)",
-   "msg": "You have the basics. Focus next on past tenses, the present perfect and everyday phrases."
+   "msg": "You have the basics. Focus next on past tenses, the present perfect and everyday phrases.",
+   "code": "A2"
   },
   {
    "min": 10,
    "label": "Around B1 (intermediate)",
-   "msg": "You can handle most everyday English. The next step is conditionals, the passive and more precise vocabulary."
+   "msg": "You can handle most everyday English. The next step is conditionals, the passive and more precise vocabulary.",
+   "code": "B1"
   },
   {
    "min": 17,
    "label": "Around B2 (upper intermediate)",
-   "msg": "Strong, working English. To reach C1, work on advanced structures, collocations and sounding natural rather than correct."
+   "msg": "Strong, working English. To reach C1, work on advanced structures, collocations and sounding natural rather than correct.",
+   "code": "B2"
   },
   {
    "min": 24,
    "label": "Around C1 (advanced)",
-   "msg": "Advanced grammar and vocabulary. What usually holds C1 learners back now is speed and confidence when speaking."
+   "msg": "Advanced grammar and vocabulary. What usually holds C1 learners back now is speed and confidence when speaking.",
+   "code": "C1"
   },
   {
    "min": 28,
    "label": "C1 or above",
-   "msg": "Excellent. Your grammar is unlikely to be the problem; fluency, nuance and pronunciation are where lessons help most."
+   "msg": "Excellent. Your grammar is unlikely to be the problem; fluency, nuance and pronunciation are where lessons help most.",
+   "code": "C1"
   }
  ],
  "questions": [

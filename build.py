@@ -285,6 +285,42 @@ def render_quizzes_list(quizzes):
         + "".join(render_quiz_card(q) for q in groups[t]) + "</ul></section>" for t in order)
 
 
+def render_level_signup(ls):
+    e, f = ls["embed_id"], ls["form_id"]
+    return f"""
+        <div id="mlb2-{e}" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-{e} level-signup" hidden>
+          <div class="row-form">
+            <p class="level-signup-title">Get a free 4-week study plan for your level</p>
+            <p>One email with a week-by-week plan, using the free quizzes and guides on this site. Now and then you'll also get a short English tip. Unsubscribe any time.</p>
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/{ls['account']}/forms/{f}/subscribe" data-code="" method="post" target="_blank">
+              <div class="signup-fields">
+                <div class="ml-field-group ml-field-name">
+                  <label for="lvl-name">First name</label>
+                  <input id="lvl-name" type="text" name="fields[name]" autocomplete="given-name">
+                </div>
+                <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                  <label for="lvl-email">Email</label>
+                  <input id="lvl-email" type="email" name="fields[email]" autocomplete="email" required aria-required="true">
+                </div>
+              </div>
+              <input type="hidden" name="fields[english_level]" value="" class="level-field">
+              <div class="ml-form-recaptcha ml-validate-required"><div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div></div>
+              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="anticsrf" value="true">
+              <div class="ml-form-embedSubmit">
+                <button type="submit" class="button primary">Send me my plan</button>
+                <button disabled type="button" class="button loading" style="display:none">Sending…</button>
+              </div>
+              <p class="signup-small">When you click into this form, it loads Google reCAPTCHA to stop spam sign-ups and MailerLite to send you the plan. Both store a small amount of data on your device. Details: <a href="/privacy">privacy policy</a> and <a href="/cookies">cookies</a>.</p>
+            </form>
+          </div>
+          <div class="row-success" style="display:none" role="status">
+            <p class="level-signup-title">Check your inbox</p>
+            <p>Your plan is on its way. If it isn't there in a few minutes, look in your spam folder.</p>
+          </div>
+        </div>"""
+
+
 def render_quiz(q, quizzes):
     import random
     n = len(q["questions"])
@@ -323,6 +359,10 @@ def render_quiz(q, quizzes):
             f'{ctx}{prompt}{hint}{body}'
             f'<div class="q-feedback" hidden><p class="q-verdict" aria-live="polite"></p>{answer_line}'
             f'<p class="q-explain">{item["explain"]}</p>{note}</div></div></div></li>')
+    level_box = ""
+    ls = SITE.get("level_signup", {})
+    if q.get("bands") and ls.get("embed_id") and ls.get("form_id"):
+        level_box = render_level_signup(ls)
     bands = ""
     if q.get("bands"):
         bands = ' data-bands="' + html.escape(json.dumps(q["bands"], ensure_ascii=False), quote=True) + '"'
@@ -357,7 +397,7 @@ def render_quiz(q, quizzes):
         <p class="quiz-result-label">Your score</p>
         <p class="quiz-result-score"></p>
         <p class="quiz-result-level" hidden></p>
-        <p class="quiz-result-msg"></p>
+        <p class="quiz-result-msg"></p>{level_box}
         <p class="actions"><button type="button" class="button" data-act="missed">Practise the ones I missed</button>
         <button type="button" class="button button-ghost" data-act="again">Start again</button></p>
         <p class="quiz-result-cta">Want to fix these for good? In a free {{{{call_minutes}}}}-minute call we can look at where your English needs work. <a href="{{{{booking}}}}" data-booking="quiz-{q["slug"]}">Book a free call</a></p>
@@ -551,18 +591,28 @@ def main():
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = add_quiz_link(add_byline(fill(p["body"], extra), meta), meta, path, quizzes)
-        if 'ml-subscribe-form-48738236' in content:
-            # The form's third-party scripts (Google reCAPTCHA, MailerLite) load only
-            # once a visitor starts using the form, so reading a page stores nothing
-            # on their device. See /cookies.
+        # The forms' third-party scripts (Google reCAPTCHA, MailerLite) load only
+        # once a visitor starts using a form, so reading a page stores nothing
+        # on their device. See /cookies.
+        forms = [("48738236", "204499188840399998")]
+        ls = SITE.get("level_signup", {})
+        if ls.get("embed_id") and ls.get("form_id"):
+            forms.append((ls["embed_id"], ls["form_id"]))
+        forms = [(e, f) for e, f in forms if f"ml-subscribe-form-{e}" in content]
+        if forms:
+            succ = "".join(
+                f'function ml_webform_success_{e}(){{var $=ml_jQuery||jQuery;'
+                f'$(".ml-subscribe-form-{e} .row-success").show();$(".ml-subscribe-form-{e} .row-form").hide();}}\n'
+                for e, f in forms)
+            takel = "".join(f'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/{f}/takel").catch(function(){{}});' for e, f in forms)
+            sel = ",".join(f".ml-subscribe-form-{e} form" for e, f in forms)
             extra["signup_scripts"] = (
-                '<script>function ml_webform_success_48738236(){var $=ml_jQuery||jQuery;'
-                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}\n'
+                '<script>' + succ +
                 '(function(){var done=false;function load(){if(done)return;done=true;'
                 '["https://www.google.com/recaptcha/api.js","https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"]'
                 '.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=true;document.body.appendChild(s);});'
-                'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel").catch(function(){});}'
-                'document.querySelectorAll(".ml-subscribe-form-48738236 form").forEach(function(f){'
+                + takel + '}'
+                f'document.querySelectorAll("{sel}").forEach(function(f){{'
                 '["focusin","pointerdown"].forEach(function(e){f.addEventListener(e,load,{once:true});});'
                 'f.addEventListener("submit",function(ev){if(!window.grecaptcha){ev.preventDefault();load();}});});})();</script>\n'
             )

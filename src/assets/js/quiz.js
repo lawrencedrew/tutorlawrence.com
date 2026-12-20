@@ -75,10 +75,17 @@
     result.querySelector(".quiz-result-score").textContent = right + " out of " + shown;
     if (bands && levelEl) {
       levelEl.hidden = true;
+      var lb = quiz.querySelector(".level-signup");
+      if (lb && shown !== total) lb.hidden = true;
       if (shown === total) {
         var band = bands[0];
         bands.forEach(function (b) { if (right >= b.min) band = b; });
         levelEl.textContent = "Your rough level: " + band.label;
+        var box = quiz.querySelector(".level-signup");
+        if (box) {
+          box.querySelector(".level-field").value = band.code || "";
+          box.hidden = false;
+        }
         levelEl.hidden = false;
         msg = band.msg;
       }
