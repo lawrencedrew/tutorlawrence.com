@@ -1,0 +1,255 @@
+{
+ "slug": "travel-english",
+ "title": "Travel English vocabulary quiz: 20 questions",
+ "description": "A free travel English quiz: airports, trains, driving, hotels, sightseeing and what to say when things go wrong, with the common mistakes learners make.",
+ "level": "A2–B1",
+ "topic": "Everyday English",
+ "minutes": 8,
+ "intro": "Twenty questions for your next trip: airports, trains, driving, hotels, sightseeing and problems. Many of them cover direct-translation mistakes, like <i>traffic cork</i> and <i>a camping</i>.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "At the airport",
+   "explain": "<b>Hand luggage</b> (American English: <i>carry-on</i>) is the bag you take on the plane with you.",
+   "options": [
+    "hand",
+    "handy",
+    "carry",
+    "cabin-sized"
+   ],
+   "context": "Please make sure your ___ luggage fits in the overhead locker.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "At the airport",
+   "explain": "At an airport you board from a <b>gate</b>. Trains leave from a <i>platform</i>.",
+   "options": [
+    "gate",
+    "door",
+    "platform",
+    "exit"
+   ],
+   "context": "Passengers for flight BA 402, please go to ___ 14.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "At the airport",
+   "explain": "A flight is <b>delayed</b> (by an amount of time). <i>Late</i> is an adjective: <i>the flight was three hours late</i>.",
+   "options": [
+    "delayed",
+    "late",
+    "postponed for",
+    "cancelled by"
+   ],
+   "context": "Our flight was ___ by three hours because of fog.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "type",
+   "part": "At the airport",
+   "explain": "A <b>boarding pass</b> shows your seat and gate.",
+   "context": "Before you board, you have to go through security and show your ___ pass.",
+   "answers": [
+    "boarding"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "On the road",
+   "explain": "A <b>traffic jam</b> is a long line of slow or stopped cars. <i>Traffic cork</i> is a direct translation and isn't English.",
+   "options": [
+    "traffic jam",
+    "traffic cork",
+    "car queue",
+    "road block"
+   ],
+   "context": "There was a long ___ on the motorway, so we were two hours late.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "On the road",
+   "explain": "A car or machine that stops working <b>breaks down</b>. Couples <i>break up</i>; fires and wars <i>break out</i>.",
+   "options": [
+    "broke down",
+    "broke up",
+    "broke out",
+    "broke off"
+   ],
+   "context": "Our car ___ on the way to the coast, so we called a recovery service.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "On the road",
+   "explain": "You <b>get on</b> buses, trains, planes and bikes, and <b>get into</b> (or <i>in</i>) cars and taxis. A useful test: can you stand up inside it?",
+   "options": [
+    "get on a bus / get into a car",
+    "get in a bus / get on a car",
+    "get into a bus / get on a car",
+    "get on a bus / get on a car"
+   ],
+   "prompt": "Which is correct?"
+  },
+  {
+   "type": "type",
+   "part": "On the road",
+   "explain": "<b>Could you tell me the way to…?</b> is the polite, natural way to ask for directions.",
+   "context": "Excuse me, could you tell me the ___ to the station?",
+   "answers": [
+    "way"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Trains",
+   "explain": "In British English it's a <b>return</b> ticket (American English: <i>round-trip</i>). A one-way ticket is a <i>single</i>.",
+   "options": [
+    "return",
+    "round",
+    "back",
+    "double"
+   ],
+   "context": "I'd like a ___ ticket to Manchester, please. I'm coming back tonight.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Trains",
+   "explain": "On trains you <b>change</b> at a station to catch another train.",
+   "options": [
+    "change",
+    "exchange",
+    "switch over",
+    "transfer at"
+   ],
+   "context": "The 9.15 to Leeds is running ten minutes late. Passengers may ___ at York for Scarborough.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Hotels",
+   "explain": "<b>Half board</b> = breakfast and dinner. <i>Full board</i> = all three meals. <i>Self-catering</i> = you cook for yourself.",
+   "options": [
+    "half board",
+    "full board",
+    "self-catering",
+    "bed only"
+   ],
+   "context": "We booked a room with ___: breakfast and dinner are included.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Hotels",
+   "explain": "A <b>twin</b> room has two single beds. A <i>double</i> room has one bed for two people.",
+   "options": [
+    "twin",
+    "double",
+    "single",
+    "family"
+   ],
+   "context": "Two single beds in one room is a ___ room.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Hotels",
+   "explain": "You <b>check in</b> when you arrive at a hotel and <b>check out</b> when you leave.",
+   "options": [
+    "check out",
+    "check off",
+    "leave out",
+    "sign out of"
+   ],
+   "context": "What time do we have to ___ on Sunday?",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "type",
+   "part": "Hotels",
+   "explain": "The place is a <b>campsite</b>. <i>Camping</i> is the activity, so <i>a camping</i> is a common mistake.",
+   "context": "We stayed at a ___ by the lake. It was cheaper than a hotel and we had our own tent pitch.",
+   "answers": [
+    "campsite",
+    "camp site",
+    "camping site"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Sightseeing",
+   "explain": "<b>Touristy</b> describes a place full of tourists (often negative). <i>Touristic</i> is rarely used in English.",
+   "options": [
+    "touristy",
+    "touristic",
+    "tourist",
+    "tourism"
+   ],
+   "context": "The old town was beautiful, but very ___: full of souvenir shops and tour groups.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Sightseeing",
+   "explain": "Activities ending in -ing use <b>go</b>: go hiking, go skiing, go sightseeing.",
+   "options": [
+    "go",
+    "make",
+    "do",
+    "take"
+   ],
+   "context": "We ___ hiking in the mountains every summer.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Sightseeing",
+   "explain": "<b>Trip</b> is a countable noun for a visit somewhere. <i>Travel</i> is the general activity and is usually uncountable.",
+   "options": [
+    "How was your trip?",
+    "How was your travel?",
+    "How was your travels?",
+    "How was your journey travel?"
+   ],
+   "prompt": "Which is correct?"
+  },
+  {
+   "type": "mc",
+   "part": "Problems",
+   "explain": "In English it's a <b>police station</b>.",
+   "options": [
+    "police station",
+    "police office",
+    "police house",
+    "police point"
+   ],
+   "context": "Someone stole my wallet. Where's the nearest ___?",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Problems",
+   "explain": "In the UK it's the <b>lost property</b> office. In the US it's <i>lost and found</i>.",
+   "options": [
+    "lost property",
+    "lost things",
+    "found objects",
+    "missing items"
+   ],
+   "context": "I left my jacket on the train. I'll ask at the ___ office.",
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "type",
+   "part": "Problems",
+   "explain": "To <b>keep an eye on</b> something is to watch it to make sure it's safe.",
+   "context": "Keep an ___ on my bag while I buy a coffee, would you?",
+   "answers": [
+    "eye"
+   ]
+  }
+ ]
+}

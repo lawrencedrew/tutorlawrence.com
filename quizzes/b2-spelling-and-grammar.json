@@ -1,0 +1,351 @@
+{
+ "slug": "b2-spelling-and-grammar",
+ "title": "B2 English spelling and grammar test: 30 questions",
+ "description": "A free B2 English test: 20 commonly misspelled words (address, accommodation, definitely…) and 10 grammar questions on conditionals, reported speech and wish, with explanations.",
+ "level": "B2",
+ "topic": "Grammar",
+ "minutes": 12,
+ "intro": "Twenty words that learners often misspell, including some that look like German words, then ten B2 grammar questions. Spelling answers must be exact.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "address",
+    "adress",
+    "addres"
+   ],
+   "explain": "German has <i>Adresse</i> with one d. English has double d and double s."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "accommodation",
+    "acommodation",
+    "accomodation"
+   ],
+   "explain": "Double c and double m: a<b>cc</b>o<b>mm</b>odation."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "necessary",
+    "neccessary",
+    "necesary"
+   ],
+   "explain": "One c, double s. Remember: one Collar, two Sleeves."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "responsibility",
+    "responsability",
+    "responsibilaty"
+   ],
+   "explain": "The ending is <i>-ibility</i>, as in possibility."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "independent",
+    "independant",
+    "indipendent"
+   ],
+   "explain": "It ends in <i>-ent</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "recommend",
+    "reccomend",
+    "recomend"
+   ],
+   "explain": "One c, double m: re + commend."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "committee",
+    "comittee",
+    "commitee"
+   ],
+   "explain": "Three doubles: co<b>mm</b>i<b>tt</b>e<b>e</b>."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the correct spelling",
+   "prompt": "Which spelling is correct?",
+   "options": [
+    "definitely",
+    "definately",
+    "definitly"
+   ],
+   "explain": "It comes from <i>finite</i>: de-FINITE-ly. There is no a."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "The ___ of the food in this restaurant is excellent.",
+   "hint": "German: Qualität",
+   "answers": [
+    "quality"
+   ],
+   "exact": true,
+   "explain": "German <i>-ität</i> often becomes English <i>-ity</i>: quality, university, activity."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "We bought tickets for a rock ___ in Berlin.",
+   "hint": "German: Konzert",
+   "answers": [
+    "concert"
+   ],
+   "exact": true,
+   "explain": "English uses c where German has k and z."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "Living abroad helps you understand a different ___.",
+   "hint": "German: Kultur",
+   "answers": [
+    "culture"
+   ],
+   "exact": true,
+   "explain": "c, not k, and the ending is <i>-ure</i>."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "These shoes are designed for ___, not for style.",
+   "hint": "German: Komfort",
+   "answers": [
+    "comfort"
+   ],
+   "exact": true,
+   "explain": "Same word, but English starts with c."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "She studied English ___ at university.",
+   "hint": "German: Literatur",
+   "answers": [
+    "literature"
+   ],
+   "exact": true,
+   "explain": "German <i>-ur</i> often becomes English <i>-ure</i>: literature, nature, culture."
+  },
+  {
+   "type": "type",
+   "part": "Words that look like German",
+   "context": "The main ___ in the film is a young doctor.",
+   "hint": "German: Charakter",
+   "answers": [
+    "character"
+   ],
+   "exact": true,
+   "explain": "The k becomes c: chara<b>c</b>ter."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "We need to make an <s>apointment</s> with the bank manager.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "appointment"
+   ],
+   "exact": true,
+   "explain": "Double p: a<b>pp</b>ointment."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "Her English has improved a lot, especially her <s>pronounciation</s>.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "pronunciation"
+   ],
+   "exact": true,
+   "explain": "The verb is <i>pronounce</i>, but the noun drops the o: pro<b>nun</b>ciation."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "I <s>recieved</s> your email this morning.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "received"
+   ],
+   "exact": true,
+   "explain": "i before e, except after c: rec<b>ei</b>ved."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "The <s>goverment</s> announced new rules for public transport.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "government"
+   ],
+   "exact": true,
+   "explain": "There is a silent n: gover<b>n</b>ment."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "Falling over on stage was a very <s>embarassing</s> moment.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "embarrassing"
+   ],
+   "exact": true,
+   "explain": "Double r and double s: emba<b>rr</b>a<b>ss</b>ing."
+  },
+  {
+   "type": "type",
+   "part": "Correct the spelling mistake",
+   "context": "Moving to London was a great <s>oportunity</s> for my career.",
+   "prompt": "Type the crossed-out word with the correct spelling.",
+   "answers": [
+    "opportunity"
+   ],
+   "exact": true,
+   "explain": "Double p: o<b>pp</b>ortunity."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "If I ___ more time, I would learn Spanish.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "had",
+    "have",
+    "would have"
+   ],
+   "explain": "Second conditional: <i>if</i> + past simple, <i>would</i> + verb."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "I ___ in Munich since 2019.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "have lived",
+    "live",
+    "am living"
+   ],
+   "explain": "With <i>since</i>, English needs the present perfect. German says <i>Ich wohne seit 2019</i>."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "She told me she ___ the film the day before.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "had seen",
+    "saw",
+    "has seen"
+   ],
+   "explain": "Reported speech moves the past simple back to the past perfect."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "I wish I ___ to the party last night.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "had gone",
+    "went",
+    "would go"
+   ],
+   "explain": "A regret about the past: <i>wish</i> + past perfect."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "The new bridge ___ next year.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "will be built",
+    "will build",
+    "is building"
+   ],
+   "explain": "The bridge doesn't build itself: future passive, <i>will be</i> + past participle."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "I'm not used to ___ on the left.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "driving",
+    "drive",
+    "drove"
+   ],
+   "explain": "<i>be used to</i> + -ing means be familiar with something."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "If it hadn't rained, we ___ to the beach.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "would have gone",
+    "would go",
+    "went"
+   ],
+   "explain": "Third conditional: <i>if</i> + past perfect, <i>would have</i> + past participle."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "The man ___ car was stolen called the police.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "explain": "<i>whose</i> shows possession: the man's car."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "I'll call you when I ___ home.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "get",
+    "will get",
+    "got"
+   ],
+   "explain": "After <i>when</i> about the future, English uses the present simple, not will."
+  },
+  {
+   "type": "mc",
+   "part": "B2 grammar",
+   "context": "I'm looking forward to ___ you next week.",
+   "prompt": "Choose the correct form.",
+   "options": [
+    "seeing",
+    "see",
+    "seen"
+   ],
+   "explain": "Here <i>to</i> is a preposition, so the verb takes -ing."
+  }
+ ]
+}

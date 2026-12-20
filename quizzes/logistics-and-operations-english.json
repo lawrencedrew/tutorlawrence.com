@@ -1,0 +1,277 @@
+{
+ "slug": "logistics-and-operations-english",
+ "title": "English for logistics and operations: 21 questions",
+ "description": "A free English quiz for logistics, supply chain and operations staff: bottleneck, ballpark figure, false economy, skeleton staff, loop in, follow up, with explanations.",
+ "level": "B2–C1",
+ "topic": "English for work",
+ "minutes": 10,
+ "intro": "Twenty-one questions on the expressions people use in warehouses, transport and operations teams: meanings that are easy to mix up, formal and informal register, and the right reply to a client.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Register",
+   "prompt": "You need to tell an important client in writing that you can't take any extra pallets this month. Which sentence is most appropriate?",
+   "options": [
+    "Our facility is at full capacity until 30 November.",
+    "We're totally snowed under until the end of November.",
+    "Things have gone a bit pear-shaped here this month.",
+    "We're firefighting at the moment, sorry."
+   ],
+   "explain": "<b>At full capacity</b> is neutral and professional. The other three are informal idioms: fine with colleagues, but too casual for a written message to an important client."
+  },
+  {
+   "type": "mc",
+   "part": "Fill both gaps",
+   "prompt": "Which pair completes the sentence?",
+   "options": [
+    "stay on top of / fall behind",
+    "fall behind / stay on top of",
+    "iron out / ramp up",
+    "loop in / push back"
+   ],
+   "explain": "To <b>stay on top of</b> something is to keep it under control. To <b>fall behind</b> is to fail to keep up with a schedule.",
+   "context": "Daily cycle counts help us ______ inventory accuracy, so we don't ______ at month end."
+  },
+  {
+   "type": "mc",
+   "part": "Close meanings",
+   "prompt": "Which expression describes this best?",
+   "options": [
+    "a perfect storm",
+    "a knock-on effect",
+    "a bottleneck",
+    "a stopgap"
+   ],
+   "explain": "A <b>perfect storm</b> is several problems arriving at the same time. A <i>knock-on effect</i> is a chain that starts from one cause.",
+   "context": "A driver shortage, a ferry strike and Black Friday all hit in the same week."
+  },
+  {
+   "type": "mc",
+   "part": "Close meanings",
+   "prompt": "Which pair of expressions is closest in meaning?",
+   "options": [
+    "down to the wire / cut it fine",
+    "a stopgap / a belt-and-braces approach",
+    "firefighting / run like clockwork",
+    "iron out / move the goalposts"
+   ],
+   "explain": "Both are about the last possible moment. A <i>stopgap</i> is a temporary fix, while <i>belt-and-braces</i> means using two safeguards."
+  },
+  {
+   "type": "mc",
+   "part": "Collocation",
+   "prompt": "Which words complete the sentence?",
+   "options": [
+    "off on",
+    "up for",
+    "out of",
+    "in on"
+   ],
+   "explain": "To <b>sign off on</b> something is to give formal approval. To <i>sign up for</i> something is to register for it.",
+   "context": "Finance still needs to sign ______ ______ the budget before we order the new racking."
+  },
+  {
+   "type": "mc",
+   "part": "Collocation",
+   "prompt": "Which words complete the sentence?",
+   "options": [
+    "looped … in",
+    "signed … off",
+    "followed … up",
+    "flagged … up"
+   ],
+   "explain": "To <b>loop someone in</b> is to include them in a conversation or email chain. You flag up a problem, not a person.",
+   "context": "I've ______ my manager ______ so she can see the whole customs thread."
+  },
+  {
+   "type": "mc",
+   "part": "Register",
+   "prompt": "A carrier has missed four deliveries in a row. You are writing a formal complaint. Which sentence fits best?",
+   "options": [
+    "As this is the fourth missed delivery, I am escalating the matter to your regional director.",
+    "Let's touch base about your drivers sometime this week.",
+    "Just a heads-up: your drivers keep missing our slots.",
+    "Everything's gone pear-shaped with your deliveries."
+   ],
+   "explain": "<b>Escalate</b> is neutral and formal, and it shows the matter is serious. The other options sound too relaxed for a formal complaint."
+  },
+  {
+   "type": "mc",
+   "part": "Meaning in context",
+   "prompt": "What does the manager mean?",
+   "options": [
+    "She will return to the question later.",
+    "She wants to discuss it outside this meeting with fewer people.",
+    "She is passing the question to someone more senior.",
+    "She disagrees with the question."
+   ],
+   "explain": "To <b>circle back</b> is to come back to a topic later. Discussing it separately is to <i>take it offline</i>.",
+   "context": "“Good question, but I don't have the figures with me. Can I circle back to you after lunch?”"
+  },
+  {
+   "type": "mc",
+   "part": "Meaning in context",
+   "prompt": "What is the speaker asking for?",
+   "options": [
+    "That everyone shares the same understanding of the plan",
+    "That everyone reads the same version of the contract",
+    "That everyone briefly contacts the client first",
+    "That everyone signs the same document"
+   ],
+   "explain": "Being <b>on the same page</b> means sharing the same understanding.",
+   "context": "“Before we call the client, let's make sure we're all on the same page.”"
+  },
+  {
+   "type": "mc",
+   "part": "Correct usage",
+   "prompt": "Which sentence uses <i>flag up</i> correctly?",
+   "options": [
+    "I want to flag up that the delivery note doesn't match what we received.",
+    "Let's flag up the meeting to next Friday.",
+    "Please flag me up the stock report by noon.",
+    "We flagged up the backlog in just two days."
+   ],
+   "explain": "To <b>flag up</b> means to draw attention to a problem or risk."
+  },
+  {
+   "type": "mc",
+   "part": "Close meanings",
+   "prompt": "For the retailer, switching carrier was…",
+   "options": [
+    "a false economy",
+    "cutting corners",
+    "an economy of scale",
+    "the bottom line"
+   ],
+   "explain": "A <b>false economy</b> saves money at first but costs more later.",
+   "context": "A retailer switches to a carrier that is 10% cheaper, then loses two damaged loads a month."
+  },
+  {
+   "type": "mc",
+   "part": "Which one is it?",
+   "prompt": "Which situation is an example of economies of scale?",
+   "options": [
+    "The cost per pallet falls from €38 to €29 after our volumes double.",
+    "We buy cheaper pallets, but they break after two trips.",
+    "We add a fuel surcharge to every client invoice.",
+    "We agree 45-day payment terms instead of 60."
+   ],
+   "explain": "<b>Economies of scale</b> are savings per unit that come from operating at a larger volume."
+  },
+  {
+   "type": "mc",
+   "part": "Best fit",
+   "prompt": "What did we do with the cost increase?",
+   "options": [
+    "We passed it on.",
+    "We drove a hard bargain.",
+    "We shopped around.",
+    "We met them halfway."
+   ],
+   "explain": "To <b>pass on</b> a cost is to make your customer pay for an increase in your own costs.",
+   "context": "Our fuel costs rose 12%, so we added a surcharge to every client invoice."
+  },
+  {
+   "type": "mc",
+   "part": "British or American",
+   "prompt": "What would a British colleague usually say?",
+   "options": [
+    "Read the small print.",
+    "Read the bottom line.",
+    "Read the fine lines.",
+    "Read the hard copy."
+   ],
+   "explain": "British English usually says <b>the small print</b>; American English says <i>the fine print</i>.",
+   "context": "An American colleague writes: “Read the fine print before you sign.”"
+  },
+  {
+   "type": "mc",
+   "part": "Which one is it?",
+   "prompt": "Which is an example of moving the goalposts?",
+   "options": [
+    "After the contract is signed, the client changes the delivery window from 48 hours to 24.",
+    "At the start of the year, a manager sets a tough target of 99% on-time delivery.",
+    "The carrier postpones a collection from Wednesday to Friday.",
+    "The warehouse moves its racking to make space for a new product line."
+   ],
+   "explain": "<b>Moving the goalposts</b> means changing the requirements after work has already started."
+  },
+  {
+   "type": "mc",
+   "part": "Spot the error",
+   "prompt": "Which sentence uses its idiom INCORRECTLY?",
+   "options": [
+    "We added a second scan as a stopgap, just to be extra safe.",
+    "Supermarket deliveries are our bread and butter.",
+    "We still need to iron out a few problems with the new scanners.",
+    "Since we introduced booking slots, goods-in has run like clockwork."
+   ],
+   "explain": "A <b>stopgap</b> is a temporary fix. Adding a second check to be extra safe is a <i>belt-and-braces</i> approach."
+  },
+  {
+   "type": "mc",
+   "part": "Best reply",
+   "prompt": "Which reply fits best?",
+   "options": [
+    "Roughly €4,000 to €4,500. I'll confirm once I have the exact weights.",
+    "The final price is €4,182.60 including all charges, valid for 30 days.",
+    "I'll take it offline.",
+    "We can meet you halfway at €4,000."
+   ],
+   "explain": "A <b>ballpark figure</b> is a rough estimate, so a range with a promise to confirm later is right.",
+   "context": "Client: “Before we go further, can you give me a ballpark figure for 40 pallets to Rotterdam?”"
+  },
+  {
+   "type": "mc",
+   "part": "Logical follow-on",
+   "prompt": "Which advice follows logically?",
+   "options": [
+    "Prepare your numbers and know your lowest acceptable price.",
+    "Don't worry, they usually accept the first offer.",
+    "Expect them to cut corners on safety.",
+    "They always pay their invoices early."
+   ],
+   "explain": "Someone who <b>drives a hard bargain</b> negotiates firmly and gives little away.",
+   "context": "“Watch out: their procurement team drives a hard bargain.”"
+  },
+  {
+   "type": "mc",
+   "part": "Fill the gap",
+   "prompt": "Which expression fits?",
+   "options": [
+    "firefighting",
+    "running like clockwork",
+    "cutting it fine",
+    "meeting halfway"
+   ],
+   "explain": "<b>Firefighting</b> means spending all your time on urgent problems instead of planned work.",
+   "context": "I still haven't opened the Q4 forecast. I've been ______ all week."
+  },
+  {
+   "type": "mc",
+   "part": "Best opening",
+   "prompt": "How should you start your next email?",
+   "options": [
+    "I'm following up on my email of Tuesday about the damaged consignment.",
+    "Just a heads-up about my email of Tuesday.",
+    "I'm looping you in on my email of Tuesday.",
+    "I'm pushing back my email of Tuesday."
+   ],
+   "explain": "To <b>follow up on</b> something is to contact someone again about it. A <i>heads-up</i> is an advance warning.",
+   "context": "On Tuesday you emailed a carrier about a damaged consignment. It's now Friday and they haven't replied."
+  },
+  {
+   "type": "mc",
+   "part": "Fill both gaps",
+   "prompt": "Which pair completes the sentence?",
+   "options": [
+    "ramp up / a skeleton staff",
+    "push back / a stopgap",
+    "fall behind / full capacity",
+    "iron out / a skeleton staff"
+   ],
+   "explain": "To <b>ramp up</b> is to increase staffing or activity. A <b>skeleton staff</b> is the minimum number of people needed to keep things running.",
+   "context": "Ahead of the Christmas peak we ______ from 40 to 65 pickers, then run with ______ over the holidays."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "slug": "business-english-essentials",
+ "title": "Business English essentials: 15 questions",
+ "description": "A free 15-question business English quiz for B1–B2 learners: touch base, ballpark figure, in the loop, stakeholder, follow up, and polite phrases for emails and meetings.",
+ "level": "B1–B2",
+ "topic": "Business idioms",
+ "minutes": 6,
+ "intro": "A short warm-up on the business English you hear every week: common idioms, key words and polite phrases for emails and meetings. A good place to start before the longer idiom quizzes.",
+ "questions": [
+  {
+   "type": "mc",
+   "prompt": "“Let's touch base next week.” What does <i>touch base</i> mean?",
+   "options": [
+    "Contact each other briefly for an update",
+    "Meet to play sport",
+    "Close the project",
+    "Visit head office"
+   ],
+   "explain": "To <b>touch base</b> is to make brief contact to share updates, by a quick call or email. It comes from baseball."
+  },
+  {
+   "type": "mc",
+   "prompt": "“We need to think outside the box.” What does this mean?",
+   "options": [
+    "Think creatively and differently",
+    "Work from home",
+    "Reduce packaging",
+    "Follow the rules strictly"
+   ],
+   "explain": "To <b>think outside the box</b> is to think in an original, unconventional way."
+  },
+  {
+   "type": "mc",
+   "prompt": "“The new software is a real game changer.” A <i>game changer</i> is…",
+   "options": [
+    "something that greatly changes how things are done",
+    "a computer game",
+    "a temporary fix",
+    "a failed idea"
+   ],
+   "explain": "A <b>game changer</b> is an idea, product or event that changes a situation significantly."
+  },
+  {
+   "type": "mc",
+   "prompt": "“Shall we get the ball rolling?” What is the speaker suggesting?",
+   "options": [
+    "Starting something",
+    "Taking a break",
+    "Postponing the meeting",
+    "Finishing early"
+   ],
+   "explain": "To <b>get the ball rolling</b> is to start an activity. You often hear it at the start of meetings."
+  },
+  {
+   "type": "mc",
+   "prompt": "“Don't worry, I'll keep you in the loop.” This means…",
+   "options": [
+    "I'll keep you informed",
+    "I'll keep you waiting",
+    "I'll leave you out",
+    "I'll repeat the task"
+   ],
+   "explain": "To be <b>in the loop</b> is to be informed about what is happening. The opposite is <i>out of the loop</i>."
+  },
+  {
+   "type": "mc",
+   "prompt": "“Can you give me a ballpark figure?” What is being asked for?",
+   "options": [
+    "A rough estimate",
+    "An exact number",
+    "A sports score",
+    "The final price"
+   ],
+   "explain": "A <b>ballpark figure</b> is an approximate number, useful early in discussions about costs."
+  },
+  {
+   "type": "mc",
+   "prompt": "“The client rejected the design, so we're back to square one.” This means…",
+   "options": [
+    "We're back at the start",
+    "We're in first place",
+    "We're back in the office",
+    "We're on budget"
+   ],
+   "explain": "<b>Back to square one</b> means returning to the beginning because an attempt failed."
+  },
+  {
+   "type": "mc",
+   "prompt": "“We must never cut corners on safety.” To <i>cut corners</i> is to…",
+   "options": [
+    "do something cheaply or badly to save time or money",
+    "redesign the office",
+    "reduce staff",
+    "take a shorter route"
+   ],
+   "explain": "<b>Cutting corners</b> means skipping steps or lowering standards to save time or money."
+  },
+  {
+   "type": "mc",
+   "prompt": "“It sounds like we're all on the same page.” This means…",
+   "options": [
+    "We agree and share the same understanding",
+    "We're reading the same report",
+    "We're in the same department",
+    "We're running late"
+   ],
+   "explain": "Being <b>on the same page</b> means having the same understanding."
+  },
+  {
+   "type": "mc",
+   "prompt": "“Unfortunately, the deal fell through.” What happened?",
+   "options": [
+    "It failed or didn't happen",
+    "It was completed",
+    "It was signed early",
+    "It was renegotiated"
+   ],
+   "explain": "If a plan or deal <b>falls through</b>, it fails to happen."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which word means “a person or group with an interest in a project”?",
+   "options": [
+    "Stakeholder",
+    "Deliverable",
+    "Invoice",
+    "Agenda"
+   ],
+   "explain": "A <b>stakeholder</b> is anyone affected by or interested in a project: clients, staff, investors."
+  },
+  {
+   "type": "mc",
+   "prompt": "“If I haven't heard back by Friday, I'll ______ with the client.”",
+   "options": [
+    "follow up",
+    "follow on",
+    "follow along",
+    "follow out"
+   ],
+   "explain": "To <b>follow up</b> with someone is to contact them again to check on progress."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which is the most professional way to say “the report's gonna be late”?",
+   "options": [
+    "I'm writing to let you know that the report will be slightly delayed.",
+    "The report won't be on time, sorry.",
+    "Report's late, stuff came up.",
+    "The report is delayed because of reasons."
+   ],
+   "explain": "This uses a polite, formal opener and softens the news with <i>slightly</i>."
+  },
+  {
+   "type": "mc",
+   "prompt": "You want to disagree politely in a meeting. Which phrase is best?",
+   "options": [
+    "I see what you mean, but…",
+    "That's wrong.",
+    "No way.",
+    "You don't understand."
+   ],
+   "explain": "<b>I see what you mean, but…</b> acknowledges the other person before giving a different view."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which phrase is used to summarise at the end of a meeting?",
+   "options": [
+    "So, to sum up…",
+    "Sorry to interrupt, but…",
+    "Could you clarify…?",
+    "What if we…?"
+   ],
+   "explain": "<b>So, to sum up…</b> signals a summary. The others are for interrupting, clarifying and suggesting."
+  }
+ ]
+}

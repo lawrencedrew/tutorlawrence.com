@@ -204,6 +204,8 @@ def render_jsonld(meta, path):
     crumbs = None
     if path.startswith("/guides/"):
         crumbs = [("Home", "/"), ("Guides", "/guides"), (meta.get("heading", meta["title"]), path)]
+    elif path.startswith("/quizzes/"):
+        crumbs = [("Home", "/"), ("Quizzes", "/quizzes"), (meta.get("heading", meta["title"]), path)]
     elif re.match(r"^/(hu|pl|es|it|fr)/", path):
         lang = path.split("/")[1]
         crumbs = [("Home", "/"), (LANG_NAMES.get(lang, lang), "/" + lang), (meta.get("heading", meta["title"]), path)]
@@ -217,6 +219,128 @@ def render_jsonld(meta, path):
         })
     data = {"@context": "https://schema.org", "@graph": graph}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
+
+QUIZ_TOPICS = ["Business idioms", "English for work", "Grammar", "Everyday English"]
+
+
+def load_quizzes():
+    quizzes = []
+    for f in sorted((ROOT / "quizzes").glob("*.json")):
+        q = json.loads(f.read_text(encoding="utf-8"))
+        q.setdefault("published", "2026-12-20")
+        quizzes.append(q)
+    return quizzes
+
+
+def gap(text):
+    return re.sub(r"_{3,}", '<span class="gap" aria-label="gap">______</span>', text)
+
+
+def render_quiz_card(q):
+    return (f'<li class="guide-item quiz-item"><a href="/quizzes/{q["slug"]}"><span class="guide-title">{html.escape(re.sub(r": \d+ questions$", "", q["title"]))}</span>'
+            f'<span class="guide-summary">{len(q["questions"])} questions · about {q["minutes"]} minutes · level {html.escape(q["level"])}</span></a></li>')
+
+
+def render_quizzes_list(quizzes):
+    groups = {}
+    for q in quizzes:
+        groups.setdefault(q["topic"], []).append(q)
+    order = [t for t in QUIZ_TOPICS if t in groups] + [t for t in groups if t not in QUIZ_TOPICS]
+    return "".join(
+        f'<section class="guide-group" id="{slugify(t)}"><h2>{html.escape(t)}</h2><ul class="guide-list">'
+        + "".join(render_quiz_card(q) for q in groups[t]) + "</ul></section>" for t in order)
+
+
+def render_quiz(q, quizzes):
+    import random
+    n = len(q["questions"])
+    rows, last_part = [], None
+    for i, item in enumerate(q["questions"]):
+        part = item.get("part")
+        head = f'<p class="q-part">{html.escape(part)}</p>' if part and part != last_part else ""
+        last_part = part or last_part
+        ctx = f'<p class="q-context">{gap(item["context"])}</p>' if item.get("context") else ""
+        prompt = f'<p class="q-prompt">{gap(item["prompt"])}</p>' if item.get("prompt") else ""
+        hint = f'<p class="q-hint">{html.escape(item["hint"])}</p>' if item.get("hint") else ""
+        note = f'<p class="q-note">{item["note"]}</p>' if item.get("note") else ""
+        if item["type"] == "mc":
+            opts = item["options"]
+            correct = item.get("answer", 0)
+            order = list(range(len(opts)))
+            if len(opts) > 2:
+                random.Random(f'{q["slug"]}-{i}').shuffle(order)
+            answer = order.index(correct)
+            body = (f'<div class="q-options" role="group" aria-label="Question {i + 1}">'
+                    + "".join(f'<button type="button" class="q-opt" data-i="{k}">{opts[o]}</button>' for k, o in enumerate(order))
+                    + "</div>")
+            attrs = f'data-type="mc" data-answer="{answer}"'
+            answer_line = ""
+        else:
+            answers = html.escape(json.dumps(item["answers"], ensure_ascii=False), quote=True)
+            exact = ' data-exact="1"' if item.get("exact") else ""
+            label = html.escape(item.get("prompt") or "Type your answer")
+            body = (f'<form class="q-type" data-answers="{answers}"{exact}>'
+                    f'<input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="{label}" placeholder="Type your answer">'
+                    f'<button type="submit" class="button button-small">Check</button></form>')
+            attrs = 'data-type="type"'
+            answer_line = '<p class="q-answer" hidden></p>'
+        rows.append(
+            f'<li class="q" {attrs}>{head}<div class="q-card"><span class="q-num">{i + 1}</span><div class="q-body">'
+            f'{ctx}{prompt}{hint}{body}'
+            f'<div class="q-feedback" hidden><p class="q-verdict" aria-live="polite"></p>{answer_line}'
+            f'<p class="q-explain">{item["explain"]}</p>{note}</div></div></div></li>')
+    others = [o for o in quizzes if o["slug"] != q["slug"]]
+    others.sort(key=lambda o: (o["topic"] != q["topic"], o["title"]))
+    more = "".join(render_quiz_card(o) for o in others[:4])
+    return f"""
+<section class="hero page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="/quizzes">Free English quizzes</a> · {html.escape(q["topic"])}</p>
+    <h1>{html.escape(q["title"])}</h1>
+    <p class="lead">{q["intro"]}</p>
+    <p class="quiz-meta">{n} questions · about {q["minutes"]} minutes · level {html.escape(q["level"])} · free, no sign-up</p>
+  </div>
+</section>
+
+<section class="band-sheet">
+  <div class="wrap">
+    <div class="quiz" data-quiz="{q["slug"]}">
+      <div class="quiz-bar">
+        <span class="quiz-count">0 of {n} answered</span><span class="quiz-score">Score 0</span>
+        <span class="quiz-track" aria-hidden="true"><i></i><b></b></span>
+      </div>
+      <noscript><p class="quiz-noscript">Turn on JavaScript in your browser to check your answers.</p></noscript>
+      <ol class="quiz-list">{"".join(rows)}</ol>
+      <div class="quiz-result" hidden>
+        <p class="quiz-result-label">Your score</p>
+        <p class="quiz-result-score"></p>
+        <p class="quiz-result-msg"></p>
+        <p class="actions"><button type="button" class="button" data-act="missed">Practise the ones I missed</button>
+        <button type="button" class="button button-ghost" data-act="again">Start again</button></p>
+        <p class="quiz-result-cta">Want to fix these for good? In a free {{{{call_minutes}}}}-minute call we can look at where your English needs work. <a href="{{{{booking}}}}" data-booking="quiz-{q["slug"]}">Book a free call</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>More quizzes</h2>
+    <ul class="guide-list">{more}</ul>
+    <p class="more-link"><a href="/quizzes">All free English quizzes</a></p>
+  </div>
+</section>
+
+<section class="band-ink closing">
+  <div class="wrap">
+    <h2>Want lessons built around your own English?</h2>
+    <p>I write quizzes like this for each student, based on the mistakes they actually make. Start with a free {{{{call_minutes}}}}-minute call.</p>
+    <p class="actions"><a class="button" href="{{{{booking}}}}" data-booking="quiz-footer">Book a free call</a></p>
+  </div>
+</section>
+<script src="/assets/js/quiz.js?v={{{{version}}}}" defer></script>
+"""
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
@@ -294,6 +418,7 @@ def main():
 
     css = (OUT / "assets/css/site.css").read_bytes()
     js = (OUT / "assets/js/site.js").read_bytes()
+    js += (OUT / "assets/js/quiz.js").read_bytes()
     version = hashlib.sha1(css + js).hexdigest()[:8]
 
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
@@ -312,6 +437,14 @@ def main():
         else:
             path = "/" + rel
         pages.append({"meta": meta, "body": raw[m.end():], "rel": rel, "path": path})
+
+    quizzes = load_quizzes()
+    for q in quizzes:
+        pages.append({
+            "meta": {"title": f'{q["title"]} | Tutor Lawrence', "description": q["description"], "type": "quiz",
+                     "heading": q["title"], "published": q["published"], "lang": "en"},
+            "body": render_quiz(q, quizzes), "rel": f'quizzes/{q["slug"]}', "path": f'/quizzes/{q["slug"]}',
+        })
 
     guides = sorted(
         (p for p in pages if p["meta"].get("type") == "guide" and not p["meta"].get("draft")),
@@ -336,6 +469,7 @@ def main():
             "jsonld": render_jsonld(meta, path),
             "share_image": share_image(p["rel"]),
             "guides_list": render_guides_list(guides),
+            "quizzes_list": render_quizzes_list(quizzes),
             "lang_list": render_lang_list(pages, meta.get("lang", "en"), path),
         }
         extra["signup_scripts"] = ""
