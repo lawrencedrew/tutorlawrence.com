@@ -123,11 +123,11 @@ def render_lang_list(pages, lang, here):
     lis = "".join(
         f'<li class="guide-item"><a href="{p["path"]}"><span class="guide-title">{html.escape(p["meta"].get("heading", p["meta"]["title"]))}</span>'
         f'<span class="guide-summary">{html.escape(p["meta"]["description"])}</span></a></li>' for p in sorted(items, key=lambda p: p["path"]))
-    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages"}.get(lang, "More")
+    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages", "zh-Hans": "更多页面", "ar": "صفحات أخرى"}.get(lang, "More")
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
 
 
-ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr"}
+ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/in"}
 
 
 def render_announcement(path, lang):
@@ -142,7 +142,7 @@ def render_announcement(path, lang):
             f'{html.escape(text)}</a></div></div>')
 
 
-LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français"}
+LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français", "zh": "中文", "ar": "العربية", "in": "India"}
 
 
 def slugify(t):
@@ -342,12 +342,19 @@ def main():
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = add_byline(fill(p["body"], extra), meta)
         if 'ml-subscribe-form-48738236' in content:
+            # The form's third-party scripts (Google reCAPTCHA, MailerLite) load only
+            # once a visitor starts using the form, so reading a page stores nothing
+            # on their device. See /cookies.
             extra["signup_scripts"] = (
                 '<script>function ml_webform_success_48738236(){var $=ml_jQuery||jQuery;'
-                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}</script>\n'
-                '<script src="https://www.google.com/recaptcha/api.js" async defer></script>\n'
-                '<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"></script>\n'
-                '<script>fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel")</script>'
+                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}\n'
+                '(function(){var done=false;function load(){if(done)return;done=true;'
+                '["https://www.google.com/recaptcha/api.js","https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"]'
+                '.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=true;document.body.appendChild(s);});'
+                'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel").catch(function(){});}'
+                'document.querySelectorAll(".ml-subscribe-form-48738236 form").forEach(function(f){'
+                '["focusin","pointerdown"].forEach(function(e){f.addEventListener(e,load,{once:true});});'
+                'f.addEventListener("submit",function(ev){if(!window.grecaptcha){ev.preventDefault();load();}});});})();</script>\n'
             )
         out = fill(layout, {**extra, "content": content})
         leftover = re.findall(r"\{\{[^}]+\}\}", out)
