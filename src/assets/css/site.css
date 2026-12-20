@@ -364,3 +364,8 @@ a:hover { color: var(--pen-dark); }
 [dir="rtl"] .faq summary { padding-right: 0; padding-left: 2rem; }
 [dir="rtl"] .faq summary::after { right: auto; left: 0.25rem; }
 [dir="rtl"] .compare th, [dir="rtl"] .compare td { text-align: right; }
+
+/* Employer note on /packages */
+.forward { max-width: 38rem; margin-top: 2.5rem; }
+.forward-label { font-family: var(--hand); font-size: 1.5rem; color: var(--pen); transform: rotate(-1deg); transform-origin: left; margin-bottom: 0.5rem; }
+.forward-note p + p { margin-top: 0.8rem; }
