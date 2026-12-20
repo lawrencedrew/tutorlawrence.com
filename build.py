@@ -25,6 +25,7 @@ NAV = [
     ("/exam-prep", "ECL exam prep"),
     ("/packages", "Packages"),
     ("/guides", "Guides"),
+    ("/quizzes", "Quizzes"),
     ("/about", "About"),
 ]
 
@@ -201,6 +202,33 @@ def render_jsonld(meta, path):
             "mainEntityOfPage": url,
             "inLanguage": meta.get("lang", "en-GB"),
         })
+    if meta.get("type") == "quiz":
+        qz = meta["quiz"]
+        graph.append({
+            "@type": "Quiz",
+            "name": meta["heading"],
+            "description": meta["description"],
+            "url": url,
+            "educationalLevel": "CEFR " + qz["level"],
+            "about": {"@type": "Thing", "name": "English language: " + qz["topic"]},
+            "learningResourceType": "Quiz",
+            "educationalUse": "Self-assessment",
+            "timeRequired": f'PT{qz["minutes"]}M',
+            "isAccessibleForFree": True,
+            "inLanguage": "en-GB",
+            "author": {"@id": tutor["@id"]},
+            "publisher": {"@id": business["@id"]},
+            "datePublished": meta["published"],
+        })
+    if path == "/quizzes" and QUIZ_INDEX:
+        graph.append({
+            "@type": "ItemList",
+            "name": "Free English quizzes",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": SITE["site_url"] + "/quizzes/" + q["slug"], "name": q["title"]}
+                for i, q in enumerate(QUIZ_INDEX)
+            ],
+        })
     crumbs = None
     if path.startswith("/guides/"):
         crumbs = [("Home", "/"), ("Guides", "/guides"), (meta.get("heading", meta["title"]), path)]
@@ -221,7 +249,10 @@ def render_jsonld(meta, path):
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
 
 
-QUIZ_TOPICS = ["Business idioms", "English for work", "Grammar", "Everyday English"]
+QUIZ_TOPICS = ["Level test", "Grammar", "English for work", "Business idioms", "IELTS", "Everyday English"]
+
+
+QUIZ_INDEX = []
 
 
 def load_quizzes():
@@ -245,6 +276,8 @@ def render_quiz_card(q):
 def render_quizzes_list(quizzes):
     groups = {}
     for q in quizzes:
+        if q["topic"] == "Level test":
+            continue  # featured at the top of the hub instead
         groups.setdefault(q["topic"], []).append(q)
     order = [t for t in QUIZ_TOPICS if t in groups] + [t for t in groups if t not in QUIZ_TOPICS]
     return "".join(
@@ -290,6 +323,9 @@ def render_quiz(q, quizzes):
             f'{ctx}{prompt}{hint}{body}'
             f'<div class="q-feedback" hidden><p class="q-verdict" aria-live="polite"></p>{answer_line}'
             f'<p class="q-explain">{item["explain"]}</p>{note}</div></div></div></li>')
+    bands = ""
+    if q.get("bands"):
+        bands = ' data-bands="' + html.escape(json.dumps(q["bands"], ensure_ascii=False), quote=True) + '"'
     others = [o for o in quizzes if o["slug"] != q["slug"]]
     others.sort(key=lambda o: (o["topic"] != q["topic"], o["title"]))
     more = "".join(render_quiz_card(o) for o in others[:4])
@@ -305,7 +341,7 @@ def render_quiz(q, quizzes):
 
 <section class="band-sheet">
   <div class="wrap">
-    <div class="quiz" data-quiz="{q["slug"]}">
+    <div class="quiz" data-quiz="{q["slug"]}"{bands}>
       <div class="quiz-bar">
         <span class="quiz-count">0 of {n} answered</span><span class="quiz-score">Score 0</span>
         <span class="quiz-track" aria-hidden="true"><i></i><b></b></span>
@@ -315,6 +351,7 @@ def render_quiz(q, quizzes):
       <div class="quiz-result" hidden>
         <p class="quiz-result-label">Your score</p>
         <p class="quiz-result-score"></p>
+        <p class="quiz-result-level" hidden></p>
         <p class="quiz-result-msg"></p>
         <p class="actions"><button type="button" class="button" data-act="missed">Practise the ones I missed</button>
         <button type="button" class="button button-ghost" data-act="again">Start again</button></p>
@@ -364,6 +401,37 @@ def add_byline(content, meta):
     if not m:
         return content
     return content[:m.end()] + "\n    " + line + content[m.end():]
+
+
+QUIZ_FOR_GUIDE = [
+    ("ielts", "ielts-vocabulary"),
+    ("interview", "job-interview-english"),
+    ("email", "business-email-english"),
+    ("idiom", "business-idioms-in-context"),
+    ("phrasal", "phrasal-verbs-for-work"),
+    ("british", "british-vs-american-english"),
+    ("american", "british-vs-american-english"),
+    ("tense", "present-perfect-or-past-simple"),
+    ("grammar", "c1-grammar-and-vocabulary"),
+    ("ecl", "c1-grammar-and-vocabulary"),
+    ("travel", "travel-english"),
+]
+
+
+def add_quiz_link(content, meta, path, quizzes):
+    """Point every English guide at a matching quiz and the level test."""
+    if meta.get("type") != "guide" or meta.get("lang", "en") != "en" or '<aside class="guide-cta">' not in content:
+        return content
+    by_slug = {q["slug"]: q for q in quizzes}
+    slug = next((s for k, s in QUIZ_FOR_GUIDE if k in path and s in by_slug), "business-english-essentials")
+    q = by_slug.get(slug)
+    if not q:
+        return content
+    name = html.escape(re.sub(r": \d+ questions$|,? ?\d+-question quiz$", "", q["title"]))
+    block = (f'<aside class="guide-quiz"><p><strong>Test yourself:</strong> <a href="/quizzes/{slug}">{name}</a>, '
+             f'{len(q["questions"])} questions with instant answers.</p>'
+             f'<p>Not sure of your level? Try the <a href="/quizzes/english-level-test">free English level test</a>.</p></aside>\n\n    ')
+    return content.replace('<aside class="guide-cta">', block + '<aside class="guide-cta">', 1)
 
 
 def share_image(rel):
@@ -439,10 +507,12 @@ def main():
         pages.append({"meta": meta, "body": raw[m.end():], "rel": rel, "path": path})
 
     quizzes = load_quizzes()
+    QUIZ_INDEX[:] = quizzes
     for q in quizzes:
         pages.append({
             "meta": {"title": f'{q["title"]} | Tutor Lawrence', "description": q["description"], "type": "quiz",
-                     "heading": q["title"], "published": q["published"], "lang": "en"},
+                     "heading": q["title"], "published": q["published"], "lang": "en",
+                     "quiz": {"level": q["level"], "minutes": q["minutes"], "topic": q["topic"], "count": len(q["questions"])}},
             "body": render_quiz(q, quizzes), "rel": f'quizzes/{q["slug"]}', "path": f'/quizzes/{q["slug"]}',
         })
 
@@ -470,11 +540,12 @@ def main():
             "share_image": share_image(p["rel"]),
             "guides_list": render_guides_list(guides),
             "quizzes_list": render_quizzes_list(quizzes),
+            "quiz_count": str(len(quizzes)),
             "lang_list": render_lang_list(pages, meta.get("lang", "en"), path),
         }
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
-        content = add_byline(fill(p["body"], extra), meta)
+        content = add_quiz_link(add_byline(fill(p["body"], extra), meta), meta, path, quizzes)
         if 'ml-subscribe-form-48738236' in content:
             # The form's third-party scripts (Google reCAPTCHA, MailerLite) load only
             # once a visitor starts using the form, so reading a page stores nothing

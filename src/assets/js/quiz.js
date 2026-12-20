@@ -12,6 +12,8 @@
   var result = quiz.querySelector(".quiz-result");
   var RIGHT = ["Yes!", "That's it.", "Correct.", "Spot on.", "Well done."];
   var WRONG = "Not quite.";
+  var bands = quiz.dataset.bands ? JSON.parse(quiz.dataset.bands) : null;
+  var levelEl = quiz.querySelector(".quiz-result-level");
 
   function norm(s) {
     return s.toLowerCase()
@@ -71,6 +73,16 @@
       : pct >= 0.6 ? "A good result. Go back over the questions marked in red, then practise the ones you missed."
       : "These are worth working on. Read the explanations, then try the ones you missed again.";
     result.querySelector(".quiz-result-score").textContent = right + " out of " + shown;
+    if (bands && levelEl) {
+      levelEl.hidden = true;
+      if (shown === total) {
+        var band = bands[0];
+        bands.forEach(function (b) { if (right >= b.min) band = b; });
+        levelEl.textContent = "Your rough level: " + band.label;
+        levelEl.hidden = false;
+        msg = band.msg;
+      }
+    }
     result.querySelector(".quiz-result-msg").textContent = msg;
     var missed = items.filter(function (it) { return !it.hidden && it.dataset.done === "wrong"; }).length;
     var retry = result.querySelector("[data-act=missed]");
