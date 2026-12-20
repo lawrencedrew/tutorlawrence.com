@@ -1,0 +1,400 @@
+{
+ "slug": "c1-grammar-and-vocabulary",
+ "title": "C1 English grammar and vocabulary: 30 questions",
+ "description": "A free C1 English quiz: inversion, mixed conditionals, the subjunctive, false friends, collocations and word formation, with explanations and tips for German speakers.",
+ "level": "C1",
+ "topic": "Grammar",
+ "minutes": 15,
+ "intro": "Twelve grammar questions, twelve vocabulary questions and six mixed ones, at the level of Cambridge C1 Advanced and similar exams. Some answers include a tip for German speakers, who often make these mistakes.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "Not only ___ late, but he also forgot the tickets.",
+   "explain": "After a negative or limiting word at the start of a sentence (<i>Not only, Never, Rarely</i>), English uses question-style inversion with an auxiliary.",
+   "options": [
+    "did he arrive",
+    "he arrived",
+    "he did arrive",
+    "arrived he"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: German inverts the verb after any fronted element (<i>Nicht nur kam er…</i>), but English needs <i>do/did</i>: did he arrive, not arrived he."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "Hardly had I sat down ___ the phone rang.",
+   "explain": "<i>Hardly / Scarcely / Barely … when</i>. <i>No sooner … than</i>. Mixing the pairs is a classic C1 exam trap.",
+   "options": [
+    "when",
+    "than",
+    "then",
+    "that"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Kaum hatte ich mich hingesetzt, als…</i>: here <i>als</i> is <b>when</b>, not than."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "If I had accepted that job offer, I ___ in Hamburg now.",
+   "explain": "A mixed conditional: past condition (<i>had accepted</i>), present result (<i>now</i>).",
+   "options": [
+    "would be living",
+    "would live",
+    "would have lived",
+    "will be living"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: German uses <i>würde/wäre</i> for both. English separates the time of the condition from the time of the result."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "I ___ for this company since 2019.",
+   "explain": "For an action that started in the past and continues now, use the present perfect (continuous) with <i>since/for</i>.",
+   "options": [
+    "have been working",
+    "work",
+    "am working",
+    "worked"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Ich arbeite seit 2019</i> uses the present tense, but English never does."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "___ I really need is a long holiday somewhere warm.",
+   "explain": "A pseudo-cleft sentence: <i>What</i> + clause + <i>be</i> + focus. It puts emphasis on the thing you need.",
+   "options": [
+    "What",
+    "That",
+    "Which",
+    "It"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Was ich wirklich brauche…</i> → What, never That or Which."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "It's high time we ___ a decision about the budget.",
+   "explain": "<i>It's (high) time</i> + past simple describes something that should already be happening.",
+   "options": [
+    "made",
+    "make",
+    "will make",
+    "have made"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Es wird höchste Zeit, dass wir…</i> uses the present; English shifts back to the past."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "The former CEO is believed ___ the country last month.",
+   "explain": "Reporting passive: subject + <i>be believed/said/thought</i> + perfect infinitive when the action happened earlier.",
+   "options": [
+    "to have left",
+    "to leave",
+    "having left",
+    "that he left"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: Compare <i>soll … verlassen haben</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "I wish you ___ interrupting me when I'm speaking.",
+   "explain": "<i>wish + would</i> expresses irritation about someone else's repeated behaviour.",
+   "options": [
+    "would stop",
+    "stop",
+    "stopped",
+    "had stopped"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Ich wünschte, du würdest…</i> is close, but you can't say <i>I wish I would…</i> about yourself."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "By the time you get here, we ___ dinner.",
+   "explain": "Future perfect: an action that will be complete before a point in the future.",
+   "options": [
+    "will have finished",
+    "will finish",
+    "are finishing",
+    "finish"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: German often uses the present here; English needs <i>will have</i> + past participle."
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "The board insisted that he ___ with immediate effect.",
+   "explain": "After <i>insist, demand, recommend, suggest that</i>, formal English uses the base form: <i>he resign</i>. British English also accepts <i>should resign</i>.",
+   "options": [
+    "resign",
+    "resigns",
+    "resigned",
+    "will resign"
+   ],
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "type",
+   "part": "Grammar",
+   "context": "No sooner ___ (she / leave) the house than it started to pour with rain.",
+   "explain": "<i>No sooner</i> + inverted past perfect + <i>than</i>. The auxiliary comes before the subject.",
+   "answers": [
+    "had she left"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Grammar",
+   "context": "Which sentence is correct?",
+   "explain": "Present perfect continuous + <i>for</i> (a period). <i>Since</i> goes with a point in time (since 2020).",
+   "options": [
+    "I have been living in Munich for five years.",
+    "I am living in Munich since five years.",
+    "I live in Munich for five years.",
+    "I have been living in Munich since five years."
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>seit</i> covers both: <i>seit fünf Jahren</i> = for five years; <i>seit 2020</i> = since 2020."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "If you're free, we could ___ meet on Friday instead.",
+   "explain": "<i>possibly</i> = maybe. <i>eventually</i> means in the end, after a long time.",
+   "options": [
+    "possibly",
+    "eventually",
+    "actually",
+    "currently"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>eventuell</i> ≠ eventually."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "What is the ___ exchange rate between the euro and the pound?",
+   "explain": "<i>current</i> = existing now. <i>actual</i> means real, as opposed to estimated.",
+   "options": [
+    "current",
+    "actual",
+    "topical",
+    "present-day"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>aktuell</i> = current; actual = <i>tatsächlich</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "She's quite ___ to criticism, so phrase your feedback carefully.",
+   "explain": "<i>sensitive</i> = easily hurt or upset. <i>sensible</i> = reasonable.",
+   "options": [
+    "sensitive",
+    "sensible",
+    "sensational",
+    "sensory"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>sensibel</i> = sensitive."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "He has been very ___ in applying the rules to everyone equally.",
+   "explain": "<i>consistent</i> = always behaving the same way. <i>consequent</i> means following as a result.",
+   "options": [
+    "consistent",
+    "consequent",
+    "constant",
+    "conservative"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>konsequent</i> is usually <i>consistent</i> in English."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "After the argument, he tried to ___ amends by apologising publicly.",
+   "explain": "Fixed collocation: <b>make amends</b> (to repair harm you caused).",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>machen</i> splits into make and do in English; learn the collocations one by one."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "The new findings stand in ___ contrast to the earlier research.",
+   "explain": "<b>Stark contrast</b> is the standard collocation (<i>sharp contrast</i> is also used).",
+   "options": [
+    "stark",
+    "strong",
+    "hard",
+    "sharp-edged"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: In English, <i>stark</i> means harsh or very obvious, not strong."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "We'll have to ___ the bullet and cut costs this quarter.",
+   "explain": "<b>Bite the bullet</b> = accept something unpleasant because it's necessary.",
+   "options": [
+    "bite",
+    "chew",
+    "take",
+    "swallow"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: Close to <i>in den sauren Apfel beißen</i>."
+  },
+  {
+   "type": "type",
+   "part": "Vocabulary",
+   "context": "The proposal was rejected as completely ___ (PRACTICE).",
+   "explain": "<i>impractical</i> = not realistic to carry out. The prefix <i>im-</i> goes before p, b and m.",
+   "answers": [
+    "impractical",
+    "unpractical"
+   ]
+  },
+  {
+   "type": "type",
+   "part": "Vocabulary",
+   "context": "There has been a ___ (SIGNIFY) increase in online sales this year.",
+   "explain": "<i>significant</i> = large or important enough to notice.",
+   "answers": [
+    "significant"
+   ]
+  },
+  {
+   "type": "type",
+   "part": "Vocabulary",
+   "context": "Her ___ (RELY) has never been in question; she always delivers on time.",
+   "explain": "rely → reliable → <b>reliability</b>. Change y to i before <i>-able</i> and <i>-ity</i>.",
+   "answers": [
+    "reliability"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "The negotiations ___ when neither side was willing to compromise.",
+   "explain": "<i>break down</i> = fail or collapse. <i>break off</i> = end suddenly. <i>break out</i> = start (a war, a fire).",
+   "options": [
+    "broke down",
+    "broke up",
+    "broke off",
+    "broke out"
+   ],
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Vocabulary",
+   "context": "Congratulations ___ your promotion!",
+   "explain": "congratulate someone <b>on</b> something → congratulations on.",
+   "options": [
+    "on",
+    "to",
+    "for",
+    "at"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>Glückwunsch zu…</i> pulls learners towards <i>to</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Mixed challenge",
+   "context": "I'll ___ the report to you by Friday, so you can review it over the weekend.",
+   "explain": "<i>send</i> = <i>schicken</i>. You <i>receive</i> or <i>get</i> something; you <i>become</i> something.",
+   "options": [
+    "send",
+    "become",
+    "get",
+    "receive"
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: <i>bekommen</i> = get or receive, never become."
+  },
+  {
+   "type": "mc",
+   "part": "Mixed challenge",
+   "context": "Which sentence has natural word order?",
+   "explain": "Frequency adverbs go before the main verb but after <i>be</i> and auxiliaries.",
+   "options": [
+    "I always have breakfast at seven.",
+    "I have always breakfast at seven.",
+    "I have breakfast always at seven.",
+    "Always I have breakfast at seven."
+   ],
+   "prompt": "Choose the best answer.",
+   "note": "German speakers: German puts the adverb after the verb (<i>Ich frühstücke immer…</i>)."
+  },
+  {
+   "type": "type",
+   "part": "Mixed challenge",
+   "context": "Despite ___ (be) exhausted, she finished the marathon.",
+   "explain": "<i>despite / in spite of</i> + -ing or a noun, never a full clause.",
+   "answers": [
+    "being"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Mixed challenge",
+   "context": "Hardly anyone turned up to the meeting, ___?",
+   "explain": "<i>Hardly, nobody, never</i> are negative in meaning, so the tag is positive. Indefinite pronouns take <i>they</i>.",
+   "options": [
+    "did they",
+    "didn't they",
+    "didn't he",
+    "did anyone"
+   ],
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "mc",
+   "part": "Mixed challenge",
+   "context": "I look forward to ___ from you at your earliest convenience.",
+   "explain": "In <i>look forward to</i>, <i>to</i> is a preposition, so it takes -ing. The same goes for <i>object to</i> and <i>be used to</i>.",
+   "options": [
+    "hearing",
+    "hear",
+    "have heard",
+    "be hearing"
+   ],
+   "prompt": "Choose the best answer."
+  },
+  {
+   "type": "type",
+   "part": "Mixed challenge",
+   "context": "The police ___ (investigate) the incident at the moment.",
+   "explain": "<i>Police</i> is plural in English: the police <b>are</b>.",
+   "answers": [
+    "are investigating",
+    "are currently investigating"
+   ],
+   "note": "German speakers: <i>die Polizei ist</i> is singular; English treats police as plural."
+  }
+ ]
+}

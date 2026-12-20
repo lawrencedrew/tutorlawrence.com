@@ -1,0 +1,293 @@
+{
+ "slug": "web-development-english",
+ "title": "English for web developers: 25 questions",
+ "description": "A free English vocabulary quiz for web developers and coding students: front end, deploy, refactor, repository, plus phrasal verbs and phrases for teamwork and presentations.",
+ "level": "B1–B2",
+ "topic": "English for work",
+ "minutes": 10,
+ "intro": "For anyone learning to code or working in a tech team in English: core vocabulary, a word-bank exercise, and the phrases you need to ask for help, describe a problem and present your work.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "prompt": "Which part of a web app do users see and interact with?",
+   "options": [
+    "the front end",
+    "the back end",
+    "the database",
+    "the server"
+   ],
+   "explain": "The <b>front end</b> is everything users see: pages, buttons and menus. The back end runs on the server."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "prompt": "Which language gives a web page its structure?",
+   "options": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Git"
+   ],
+   "explain": "HTML gives a page its structure. CSS adds style, JavaScript adds interaction, and Git is for version control."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "A site that changes to fit phones, tablets and laptops is ___.",
+   "options": [
+    "responsive",
+    "encrypted",
+    "deployed",
+    "merged"
+   ],
+   "explain": "A <b>responsive</b> site changes its layout to fit the screen size."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "prompt": "What is a bug?",
+   "options": [
+    "a mistake in the code that causes a problem",
+    "a new feature",
+    "a note in the code",
+    "a type of server"
+   ],
+   "explain": "A <b>bug</b> is a mistake in the code. Finding and fixing bugs is called debugging."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "Checking who a user is, for example with a password, is called ___.",
+   "options": [
+    "authentication",
+    "authorisation",
+    "encryption",
+    "hosting"
+   ],
+   "explain": "<b>Authentication</b> checks who you are. <i>Authorisation</i> checks what you are allowed to do."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "prompt": "Which one lets two programs talk to each other?",
+   "options": [
+    "an API",
+    "a URL",
+    "a layout",
+    "a loop"
+   ],
+   "explain": "An <b>API</b> is a set of rules that lets two programs exchange data."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "When you put your app live so people can use it, you ___ it.",
+   "options": [
+    "deploy",
+    "debug",
+    "refactor",
+    "comment"
+   ],
+   "explain": "To <b>deploy</b> means to put an app live on a server."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "A request for data from a database is called a ___.",
+   "options": [
+    "query",
+    "branch",
+    "tag",
+    "loop"
+   ],
+   "explain": "A <b>query</b> asks a database for data, for example all the orders from last month."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "When you refactor code, you ___.",
+   "options": [
+    "improve its structure without changing what it does",
+    "delete it",
+    "translate it into another language",
+    "add a new feature"
+   ],
+   "explain": "<b>Refactoring</b> makes code cleaner and easier to read. The app still works the same way."
+  },
+  {
+   "type": "mc",
+   "part": "Meanings",
+   "context": "UX is about ___.",
+   "options": [
+    "how easy and pleasant the app is to use",
+    "how fast the server is",
+    "the colour of the logo",
+    "the size of the database"
+   ],
+   "explain": "<b>UX</b> means user experience: how easy and pleasant an app is to use."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "The site looks different in Safari, so test it in more than one ___.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "browser"
+   ],
+   "explain": "Chrome, Safari and Firefox are all <b>browsers</b>."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "Before you start a new feature, create a new ___ so you don't change the main code.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "branch"
+   ],
+   "explain": "A <b>branch</b> is a separate copy of the code where you work on one thing."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "The app ___ when 500 users logged in at the same time.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "crashed"
+   ],
+   "explain": "To <b>crash</b> is to stop working suddenly. The sentence is in the past: crashed."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "Save the user's name in a ___ so you can use it later in the code.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "variable"
+   ],
+   "explain": "A <b>variable</b> is a named container that stores a value."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "All the code for our project is in one ___ on GitHub.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "repository"
+   ],
+   "explain": "A <b>repository</b> (repo) stores a project's code and its history."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "We pay £5 a month for ___, so the site stays online.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "hosting"
+   ],
+   "explain": "<b>Hosting</b> is the service that keeps your site on a server and online."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "When you ___ your changes, write a short message that explains them.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "commit"
+   ],
+   "explain": "When you <b>commit</b>, you save a set of changes in version control with a short message."
+  },
+  {
+   "type": "type",
+   "part": "Complete the sentence",
+   "context": "We can't fix the bug today, but refreshing the page is a ___ for now.",
+   "hint": "Word bank: branch, browser, commit, crashed, hosting, repository, variable, workaround",
+   "answers": [
+    "workaround"
+   ],
+   "explain": "A <b>workaround</b> is a temporary way around a problem until it is fixed properly."
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "Please log in to your account.",
+    "Please login to your account."
+   ],
+   "explain": "<b>Log in</b> (two words) is the verb. <i>Login</i> (one word) is the noun, as in <i>your login details</i>.",
+   "prompt": "Choose the correct sentence."
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "look into",
+    "look after",
+    "look forward to",
+    "look like"
+   ],
+   "explain": "<b>Look into</b> means investigate. <i>Look after</i> means take care of.",
+   "context": "“I don't know why the page is slow yet, but I'll ___ it this afternoon.”"
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "sign up",
+    "back up",
+    "roll back",
+    "set off"
+   ],
+   "explain": "<b>Sign up</b> means create a new account.",
+   "context": "“You need to ___ before you can use the app. It only takes a minute.”"
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "“Could you have a look at my code?”",
+    "“You fix my code.”",
+    "“Do you look my code?”",
+    "“Check my code now.”"
+   ],
+   "explain": "<b>Could you have a look at…?</b> is polite and natural. <i>Look my code</i> is missing <i>at</i>.",
+   "prompt": "Your code isn't working and you want a classmate to check it. What do you say?"
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "“The submit button doesn't do anything when I click it.”",
+    "“It doesn't work.”",
+    "“Bad button.”",
+    "“Something is wrong, I think.”"
+   ],
+   "explain": "A clear description says what you did and what happened. <i>It doesn't work</i> is too vague.",
+   "prompt": "Which is the clearest way to describe a problem?"
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "“It's still in progress.”",
+    "“It's on progress.”",
+    "“It's in the progress.”",
+    "“It's progressing still.”"
+   ],
+   "explain": "<b>In progress</b> is a fixed phrase: use <i>in</i> and no <i>the</i>.",
+   "prompt": "Someone asks about a feature that isn't finished yet. What do you say?"
+  },
+  {
+   "type": "mc",
+   "part": "Phrases you'll need",
+   "options": [
+    "“One challenge I faced was making the site responsive. I solved it by using a flexible layout.”",
+    "“Challenge was responsive, I solved it.”",
+    "“The responsive gave me a challenge to solving.”",
+    "“I had challenge with responsive and I was solving.”"
+   ],
+   "explain": "A useful pattern: <b>One challenge I faced was… I solved it by</b> + -ing.",
+   "prompt": "You are presenting your project and want to talk about a difficulty. What do you say?"
+  }
+ ]
+}

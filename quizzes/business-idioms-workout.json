@@ -1,0 +1,338 @@
+{
+ "slug": "business-idioms-workout",
+ "title": "Business idioms workout: 30 questions",
+ "description": "A free 30-question business English idioms quiz: true or false, missing words, meanings, best replies and spot the mistake, with an explanation for every answer.",
+ "level": "B2–C1",
+ "topic": "Business idioms",
+ "minutes": 12,
+ "intro": "Thirty questions on idioms you will hear at work, in five kinds of exercise. You get the answer and a short explanation straight away.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "The client got cold feet and pulled out of the trial the day before it started.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "To <b>get cold feet</b> is to become nervous and want to back out."
+  },
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "My hands are full, so I'm not allowed to approve the refund.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "<i>My hands are full</i> means I'm busy. For not being allowed, say <b>my hands are tied</b>.",
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "Thanks for the feedback on the new layout. We'll take it on board.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "To <b>take something on board</b> is to accept an idea or criticism and act on it."
+  },
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "Getting a truck to Oslo by tonight is a long shot, so it will definitely happen.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "A <b>long shot</b> has only a small chance of success, so it can't <i>definitely</i> happen. For something likely, say <b>on the cards</b>.",
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "The deal fell short at the last minute, so there's no contract.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "To <b>fall short</b> is to miss a target. A deal that doesn't happen <b>falls through</b>.",
+   "answer": 1
+  },
+  {
+   "type": "mc",
+   "part": "True or false: is the idiom used correctly?",
+   "context": "I put my foot down by telling the client about the price rise before my manager did.",
+   "prompt": "Is the idiom used correctly?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "explain": "Saying something embarrassing or tactless is <b>putting your foot in it</b>. To <b>put your foot down</b> is to insist firmly.",
+   "answer": 1
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "Let's not jump the ___ and order the trucks before the contract is signed.",
+   "answers": [
+    "gun"
+   ],
+   "explain": "<b>Jump the gun</b>: to act too early."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "I'll cut to the ___: we need two more drivers by Monday.",
+   "answers": [
+    "chase"
+   ],
+   "explain": "<b>Cut to the chase</b>: to go straight to the main point."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "The supplier keeps dragging its ___ over our refund.",
+   "answers": [
+    "feet"
+   ],
+   "explain": "<b>Drag your feet</b>: to delay because you don't want to do something."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "He's only been here a week, so he doesn't want to rock the ___.",
+   "answers": [
+    "boat"
+   ],
+   "explain": "<b>Rock the boat</b>: to cause trouble by challenging a situation others want to leave alone."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "We pulled out all the ___ to deliver everything before Christmas.",
+   "answers": [
+    "stops"
+   ],
+   "explain": "<b>Pull out all the stops</b>: to make every possible effort."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "From January, prices are rising 5% across the ___.",
+   "answers": [
+    "board"
+   ],
+   "explain": "<b>Across the board</b>: affecting everyone or everything equally."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "She already knew our systems, so she hit the ground ___.",
+   "answers": [
+    "running"
+   ],
+   "explain": "<b>Hit the ground running</b>: to start working effectively straight away."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing word",
+   "context": "Everyone could see the ___ in the room, but nobody mentioned the job cuts.",
+   "answers": [
+    "elephant"
+   ],
+   "explain": "<b>The elephant in the room</b>: an obvious, serious problem that everyone avoids talking about."
+  },
+  {
+   "type": "mc",
+   "part": "What does it mean?",
+   "prompt": "What is <b>a red herring</b>?",
+   "options": [
+    "Something that distracts attention from the real issue",
+    "A situation where the rules are unclear",
+    "A practice before the real thing",
+    "An issue the two sides can't agree on"
+   ],
+   "explain": "A <b>red herring</b> pulls attention away from the real cause or question."
+  },
+  {
+   "type": "mc",
+   "part": "What does it mean?",
+   "prompt": "What is <b>a grey area</b>?",
+   "options": [
+    "A situation where the rules are unclear",
+    "Something that distracts attention from the real issue",
+    "Small problems at the start of something new",
+    "A practice before the real thing"
+   ],
+   "explain": "In a <b>grey area</b>, it isn't clear what is allowed and what isn't."
+  },
+  {
+   "type": "mc",
+   "part": "What does it mean?",
+   "prompt": "What are <b>teething problems</b>?",
+   "options": [
+    "Small problems at the start of something new",
+    "An issue the two sides can't agree on",
+    "A situation where the rules are unclear",
+    "Serious problems nobody talks about"
+   ],
+   "explain": "<b>Teething problems</b> are small problems that appear when something is new, like a baby's first teeth."
+  },
+  {
+   "type": "mc",
+   "part": "What does it mean?",
+   "prompt": "To <b>get wind of</b> something means…",
+   "options": [
+    "to hear about something that was meant to be secret",
+    "to delay on purpose so you can prepare",
+    "to make an offer more attractive",
+    "to stop and review a situation"
+   ],
+   "explain": "To <b>get wind of</b> something is to hear about it, usually unofficially."
+  },
+  {
+   "type": "mc",
+   "part": "What does it mean?",
+   "prompt": "To <b>follow suit</b> means…",
+   "options": [
+    "to do the same as someone else has just done",
+    "to stop and review a situation",
+    "to delay on purpose so you can prepare",
+    "to wear formal clothes to a meeting"
+   ],
+   "explain": "If one company cuts prices and its rivals <b>follow suit</b>, they do the same."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the best reply",
+   "context": "Manager: “Could you take over the Berlin account as well?”",
+   "prompt": "Which reply is best?",
+   "options": [
+    "I'd like to, but I'm already spread too thin.",
+    "I'd like to, but I'm already on the cards.",
+    "I'd like to, but I'm already in the black.",
+    "I'd like to, but I'm already off the hook."
+   ],
+   "explain": "Being <b>spread too thin</b> means having too many responsibilities to do them all well, which is a polite reason to say no."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the best reply",
+   "context": "Colleague: “I heard the director is resigning next month.”",
+   "prompt": "Which reply is best?",
+   "options": [
+    "Really? Where did you get wind of that?",
+    "Really? Where did you get to grips with that?",
+    "Really? Where did you get cold feet about that?",
+    "Really? Where did you get the ball rolling on that?"
+   ],
+   "explain": "To <b>get wind of</b> something is to hear about it, especially something meant to be secret."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the best reply",
+   "context": "New colleague: “I've never used this system before.”",
+   "prompt": "Which reply is best?",
+   "options": [
+    "Don't worry, I'll bring you up to speed this afternoon.",
+    "Don't worry, I'll throw you in at the deep end this afternoon.",
+    "Don't worry, I'll keep you under wraps this afternoon.",
+    "Don't worry, I'll call it a day with you this afternoon."
+   ],
+   "explain": "To <b>bring someone up to speed</b> is to give them the information they need. Throwing them in at the deep end would be the opposite of <i>don't worry</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the best reply",
+   "context": "Client: “Have you decided on the new delivery schedule?”",
+   "prompt": "Which reply is best?",
+   "options": [
+    "Not yet. It's still up in the air.",
+    "Not yet. It's a done deal.",
+    "Not yet. It's across the board.",
+    "Not yet. It's plain sailing."
+   ],
+   "explain": "<b>Up in the air</b> means undecided. <i>A done deal</i> would contradict <i>not yet</i>."
+  },
+  {
+   "type": "mc",
+   "part": "Choose the best reply",
+   "context": "Colleague: “Should we accept a 2% discount if they sign for three years?”",
+   "prompt": "Which reply is best?",
+   "options": [
+    "Definitely. It's a no-brainer.",
+    "Definitely. It's a long shot.",
+    "Definitely. It's a red herring.",
+    "Definitely. It's a grey area."
+   ],
+   "explain": "A <b>no-brainer</b> is a decision so obvious that you hardly need to think about it."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "<s>Bare</s> with me while I find your order number.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "bear"
+   ],
+   "explain": "<b>Bear</b> means tolerate or be patient. <i>Bare</i> means uncovered."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "The plan is good, but please flesh <s>up</s> the budget section.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "out"
+   ],
+   "explain": "To <b>flesh out</b> a plan is to add more detail."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "Thanks for covering the shift <s>in</s> such short notice.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "at"
+   ],
+   "explain": "British English says <b>at</b> short notice. American English says <i>on</i> short notice."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "The new project never got off the <s>floor</s>.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "ground"
+   ],
+   "explain": "To get something <b>off the ground</b> is to start it successfully."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "Let's drill <s>up</s> into the figures to find the cause.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "down"
+   ],
+   "explain": "To <b>drill down</b> into data is to look at it in more and more detail."
+  },
+  {
+   "type": "type",
+   "part": "Spot the mistake: type the correct word",
+   "context": "He refused to change his mind and stuck to his <s>weapons</s>.",
+   "prompt": "Type the word that should replace the crossed-out one.",
+   "answers": [
+    "guns"
+   ],
+   "explain": "The idiom is fixed: <b>stick to your guns</b>, meaning refuse to change your position."
+  }
+ ]
+}

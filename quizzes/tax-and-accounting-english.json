@@ -1,0 +1,292 @@
+{
+ "slug": "tax-and-accounting-english",
+ "title": "Tax and accounting English: 26 questions",
+ "description": "A free English quiz for accountants and finance teams: 20 key tax and accounting terms plus 6 false friends for Spanish speakers, with explanations.",
+ "level": "B1–B2",
+ "topic": "English for work",
+ "minutes": 10,
+ "intro": "Twenty terms you will use with an English-speaking finance team, then six false friends that catch out Spanish speakers. Type the missing term; small spelling slips are accepted.",
+ "questions": [
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "I’ve posted the adjustment to the ___.",
+   "hint": "Spanish: libro mayor",
+   "answers": [
+    "general ledger",
+    "ledger"
+   ],
+   "explain": "<b>general ledger</b> = libro mayor."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The tax payable appears as a liability on the ___.",
+   "hint": "Spanish: balance de situación",
+   "answers": [
+    "balance sheet"
+   ],
+   "explain": "<b>balance sheet</b> = balance de situación."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "We booked an ___ for the December electricity bill.",
+   "hint": "Spanish: periodificación",
+   "answers": [
+    "accrual"
+   ],
+   "explain": "<b>accrual</b> = periodificación."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "___ on the new machinery is €2,000 a month.",
+   "hint": "Spanish: amortización del inmovilizado",
+   "answers": [
+    "depreciation"
+   ],
+   "explain": "<b>depreciation</b> = amortización del inmovilizado."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The bank ___ for November is complete.",
+   "hint": "Spanish: conciliación",
+   "answers": [
+    "reconciliation"
+   ],
+   "explain": "<b>reconciliation</b> = conciliación."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The supplier will issue a ___ for the wrong amount.",
+   "hint": "Spanish: factura rectificativa, abono",
+   "answers": [
+    "credit note"
+   ],
+   "explain": "<b>credit note</b> = factura rectificativa, abono."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "___ will process the payment on Friday.",
+   "hint": "Spanish: cuentas a pagar, proveedores",
+   "answers": [
+    "accounts payable"
+   ],
+   "explain": "<b>accounts payable</b> = cuentas a pagar, proveedores."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "There is an ___ of €4,300 on this account.",
+   "hint": "Spanish: saldo pendiente",
+   "answers": [
+    "outstanding balance"
+   ],
+   "explain": "<b>outstanding balance</b> = saldo pendiente."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The ___ for this invoice is 30 days after issue.",
+   "hint": "Spanish: fecha de vencimiento",
+   "answers": [
+    "due date"
+   ],
+   "explain": "<b>due date</b> = fecha de vencimiento."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The invoice doesn’t match the ___.",
+   "hint": "Spanish: pedido de compra",
+   "answers": [
+    "purchase order",
+    "po"
+   ],
+   "explain": "<b>purchase order (PO)</b> = pedido de compra."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "I’ve attached the ___ for your records.",
+   "hint": "Spanish: aviso de pago",
+   "answers": [
+    "remittance advice"
+   ],
+   "explain": "<b>remittance advice</b> = aviso de pago."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "I’m preparing the Q4 ___ this week.",
+   "hint": "Spanish: declaración de IVA",
+   "answers": [
+    "vat return"
+   ],
+   "explain": "<b>VAT return</b> = declaración de IVA."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "We can deduct the ___ on these purchases.",
+   "hint": "Spanish: IVA soportado",
+   "answers": [
+    "input vat"
+   ],
+   "explain": "<b>input VAT</b> = IVA soportado."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "This invoice should say “___ applies”.",
+   "hint": "Spanish: inversión del sujeto pasivo",
+   "answers": [
+    "reverse charge"
+   ],
+   "explain": "<b>reverse charge</b> = inversión del sujeto pasivo."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "We deducted 15% ___ from the consultant’s invoice.",
+   "hint": "Spanish: retención",
+   "answers": [
+    "withholding tax",
+    "withholding"
+   ],
+   "explain": "<b>withholding tax</b> = retención."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The second ___ is due on 20 October.",
+   "hint": "Spanish: pago fraccionado",
+   "answers": [
+    "payment on account"
+   ],
+   "explain": "<b>payment on account</b> = pago fraccionado."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "The ___ is 20 January, so I need the figures by the 15th.",
+   "hint": "Spanish: plazo de presentación",
+   "answers": [
+    "filing deadline",
+    "deadline"
+   ],
+   "explain": "<b>filing deadline</b> = plazo de presentación."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "I’m busy with the ___ until Wednesday.",
+   "hint": "Spanish: cierre mensual",
+   "answers": [
+    "month-end close",
+    "month end close",
+    "month-end",
+    "month end"
+   ],
+   "explain": "<b>month-end close</b> = cierre mensual."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "Please send the ___ for these expenses.",
+   "hint": "Spanish: justificantes",
+   "answers": [
+    "supporting documents",
+    "supporting documentation"
+   ],
+   "explain": "<b>supporting documents</b> = justificantes."
+  },
+  {
+   "type": "type",
+   "part": "Type the missing term",
+   "context": "Can you ___ the figures by Thursday?",
+   "hint": "Spanish: dar el visto bueno",
+   "answers": [
+    "sign off",
+    "approve"
+   ],
+   "explain": "<b>to sign off</b> = dar el visto bueno."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>ejercicio</i>?",
+   "options": [
+    "financial year",
+    "exercise",
+    "exercise year",
+    "practice year"
+   ],
+   "explain": "In accounting, <i>ejercicio</i> is the <b>financial year</b> (or tax year). An exercise is physical activity or a task."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>beneficio</i>?",
+   "options": [
+    "profit",
+    "benefit",
+    "gain",
+    "winning"
+   ],
+   "explain": "<i>Beneficio</i> in a set of accounts is <b>profit</b>. A benefit is an advantage."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>facturación (the total)</i>?",
+   "options": [
+    "turnover",
+    "invoicing",
+    "billing total",
+    "facturation"
+   ],
+   "explain": "Total <i>facturación</i> is <b>turnover</b> (or revenue). Invoicing is the process of sending invoices."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>actual</i>?",
+   "options": [
+    "current",
+    "actual",
+    "present-day",
+    "topical"
+   ],
+   "explain": "<i>Actual</i> means <b>current</b>. In English, actual means real, as opposed to estimated."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>contabilizar</i>?",
+   "options": [
+    "post (record)",
+    "count",
+    "account",
+    "compute"
+   ],
+   "explain": "To <i>contabilizar</i> a transaction is to <b>post</b> or record it in the books."
+  },
+  {
+   "type": "mc",
+   "part": "False friends",
+   "prompt": "What is the English accounting term for <i>cobrar</i>?",
+   "options": [
+    "collect (payment)",
+    "charge",
+    "cobble",
+    "cash out"
+   ],
+   "explain": "<i>Cobrar</i> from a customer is to <b>collect</b> payment. To charge is to ask for a price."
+  }
+ ]
+}
