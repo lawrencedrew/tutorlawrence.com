@@ -316,7 +316,7 @@ def render_level_signup(ls):
           </div>
           <div class="row-success" style="display:none" role="status">
             <p class="level-signup-title">Check your inbox</p>
-            <p>Your plan is on its way. If it isn't there in a few minutes, look in your spam folder.</p>
+            <p>I've sent you a short email to confirm your address. Click the button in it and your study plan will follow straight away. If it isn't there in a few minutes, look in your spam folder.</p>
           </div>
         </div>"""
 
