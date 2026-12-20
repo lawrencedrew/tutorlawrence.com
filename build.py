@@ -329,6 +329,11 @@ def render_quiz(q, quizzes):
     others = [o for o in quizzes if o["slug"] != q["slug"]]
     others.sort(key=lambda o: (o["topic"] != q["topic"], o["title"]))
     more = "".join(render_quiz_card(o) for o in others[:4])
+    guides = ""
+    if q.get("guides"):
+        guides = ('<section class="band-sheet"><div class="wrap prose"><h2>Read more in the free guides</h2><ul>'
+                  + "".join(f'<li><a href="{html.escape(g["href"])}">{html.escape(g["title"])}</a></li>' for g in q["guides"])
+                  + "</ul></div></section>\n\n")
     return f"""
 <section class="hero page-hero">
   <div class="wrap">
@@ -361,7 +366,7 @@ def render_quiz(q, quizzes):
   </div>
 </section>
 
-<section class="band">
+{guides}<section class="band">
   <div class="wrap">
     <h2>More quizzes</h2>
     <ul class="guide-list">{more}</ul>

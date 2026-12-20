@@ -196,5 +196,19 @@
    "explain": "<b>Decide → decision</b>. Using a range of word forms is part of the Lexical Resource score.",
    "part": "Word forms"
   }
+ ],
+ "guides": [
+  {
+   "href": "/guides/ielts-for-uk-visas-which-test-and-which-score-you-need",
+   "title": "Minimum IELTS score for a UK work visa (2026 rules)"
+  },
+  {
+   "href": "/guides/how-to-go-from-band-6-5-to-7-in-ielts-writing",
+   "title": "How to go from band 6.5 to 7 in IELTS Writing"
+  },
+  {
+   "href": "/guides/ielts-band-score-calculator",
+   "title": "IELTS band score calculator"
+  }
  ]
 }
