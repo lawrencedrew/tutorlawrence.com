@@ -585,6 +585,48 @@ def main():
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
         encoding="utf-8",
     )
+    # A plain summary for AI assistants and other tools (llmstxt.org format).
+    pk = SITE["packages"]
+    lines = [
+        f"# {SITE['site_name']}",
+        "",
+        f"> One-to-one online English lessons with {SITE['owner']}, a British tutor teaching from England: "
+        "Business English, job interview English, IELTS (including IELTS for UKVI), ECL C1 and B2 exam preparation, "
+        f"and conversational English. {SITE['lessons']} lessons taught. Every lesson is with Lawrence; no agency.",
+        "",
+        f"- Lessons: one-to-one by video, {SITE['lesson_minutes']} minutes, evenings and weekends available (UK time), written corrections after every lesson.",
+        "- Best for adults from intermediate level (B1) upwards who use English at work or need an exam score.",
+        f"- Start with a free {SITE['call_minutes']}-minute call: {SITE['booking_url']}",
+        f"- Contact: {SITE['email']}",
+        "",
+        "## Packages (fixed prices in GBP, no subscription)",
+        "",
+    ]
+    for key in ["starter", "conversation", "business", "interview", "ielts", "ecl"]:
+        lines.append(f"- {pk[key]['name']}: {price(pk[key]['price'])}, {pk[key]['length']}. {SITE['site_url']}{pk[key]['page']}")
+    lines += [
+        "",
+        "## Key pages",
+        "",
+        f"- [At a glance]({SITE['site_url']}/at-a-glance): facts, prices and how lessons work",
+        f"- [Business English]({SITE['site_url']}/business-english)",
+        f"- [IELTS preparation]({SITE['site_url']}/ielts)",
+        f"- [ECL exam preparation]({SITE['site_url']}/exam-prep)",
+        f"- [Conversational English]({SITE['site_url']}/conversational-english)",
+        f"- [English training for teams]({SITE['site_url']}/english-training-for-teams): employer-paid lessons, invoices, no VAT",
+        f"- [Packages and prices]({SITE['site_url']}/packages)",
+        f"- [Free English quizzes]({SITE['site_url']}/quizzes), including a [free English level test]({SITE['site_url']}/quizzes/english-level-test)",
+        f"- [Free guides]({SITE['site_url']}/guides) on work emails, meetings, interviews, IELTS and the ECL",
+        f"- [About Lawrence]({SITE['site_url']}/about)",
+        f"- [Reviews on Trustpilot]({SITE['social']['trustpilot']})",
+        "",
+        "## Notes",
+        "",
+        "- Independent tutor, not affiliated with IELTS or the ECL Examination Centre.",
+        "- Lessons are taught in English; overview pages exist in Hungarian, Polish, Spanish, Italian, French, Chinese and Arabic, and for learners in India.",
+        "",
+    ]
+    (OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     (OUT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE['site_url']}/sitemap.xml\n", encoding="utf-8"
     )
