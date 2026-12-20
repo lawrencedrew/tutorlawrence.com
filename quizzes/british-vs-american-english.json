@@ -1,0 +1,172 @@
+{
+ "slug": "british-vs-american-english",
+ "title": "British vs American English quiz: 15 questions",
+ "description": "A free quiz on British and American English: everyday words like flat, lift, biscuit, queue and petrol, plus British spellings, with explanations from a British tutor.",
+ "level": "B1–C1",
+ "topic": "Everyday English",
+ "minutes": 5,
+ "intro": "Learned American English and moving to the UK, or working with British colleagues? Find the British word for fifteen everyday American ones.",
+ "questions": [
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>apartment</i> in British English?",
+   "options": [
+    "flat",
+    "lodge",
+    "terrace",
+    "cottage"
+   ],
+   "explain": "In Britain, an <b>apartment</b> is usually called a <b>flat</b>."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>elevator</i> in British English?",
+   "options": [
+    "lift",
+    "hoist",
+    "raise",
+    "climb"
+   ],
+   "explain": "Americans take the <b>elevator</b>; the British take the <b>lift</b>."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>cookie</i> in British English?",
+   "options": [
+    "biscuit",
+    "scone",
+    "cracker",
+    "bun"
+   ],
+   "explain": "A sweet American <b>cookie</b> is a <b>biscuit</b> in Britain."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is the season <i>fall</i> in British English?",
+   "options": [
+    "autumn",
+    "harvest",
+    "winter",
+    "spring"
+   ],
+   "explain": "The season Americans call <b>fall</b> is <b>autumn</b> in British English."
+  },
+  {
+   "type": "mc",
+   "prompt": "An American says <i>pants</i>. What does a British person say?",
+   "options": [
+    "trousers",
+    "pants",
+    "knickers",
+    "shorts"
+   ],
+   "explain": "In Britain, <b>pants</b> are underwear. Say <b>trousers</b>, or you might get some strange looks."
+  },
+  {
+   "type": "mc",
+   "prompt": "In a restaurant, Americans ask for <i>the check</i>. What do the British ask for?",
+   "options": [
+    "the bill",
+    "the check",
+    "the note",
+    "the receipt"
+   ],
+   "explain": "In a British restaurant, ask for <b>the bill</b>."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>line</i> of people in British English?",
+   "options": [
+    "queue",
+    "row",
+    "file",
+    "chain"
+   ],
+   "explain": "The British <b>queue</b>; Americans stand in <b>line</b>."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>sidewalk</i> in British English?",
+   "options": [
+    "pavement",
+    "footway",
+    "path road",
+    "walkside"
+   ],
+   "explain": "You walk on the <b>pavement</b> in Britain and the <b>sidewalk</b> in the US."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>vacation</i> in British English?",
+   "options": [
+    "holiday",
+    "leave day",
+    "travel",
+    "trip off"
+   ],
+   "explain": "Americans go on <b>vacation</b>; the British go on <b>holiday</b>."
+  },
+  {
+   "type": "mc",
+   "prompt": "An American fills the car with <i>gas</i>. What does a British driver use?",
+   "options": [
+    "petrol",
+    "diesel oil",
+    "fuel gas",
+    "benzine"
+   ],
+   "explain": "British drivers fill up with <b>petrol</b>. In Britain, <i>gas</i> usually means the gas for heating and cooking."
+  },
+  {
+   "type": "mc",
+   "prompt": "In an American building you enter on the <i>first floor</i>. What is it called in Britain?",
+   "options": [
+    "the ground floor",
+    "the first floor",
+    "the basement",
+    "the second floor"
+   ],
+   "explain": "The American <b>first floor</b> is the British <b>ground floor</b>; the British first floor is one level up."
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>zip code</i> in British English?",
+   "options": [
+    "postcode",
+    "mail number",
+    "zip number",
+    "post number"
+   ],
+   "explain": "A US <b>zip code</b> is a <b>postcode</b> in the UK."
+  },
+  {
+   "type": "type",
+   "prompt": "Write the British spelling of <i>color</i>.",
+   "answers": [
+    "colour"
+   ],
+   "explain": "British English keeps the <b>-our</b> ending: <i>colour, favour, neighbour, behaviour</i>.",
+   "exact": true
+  },
+  {
+   "type": "type",
+   "prompt": "Write the British spelling of <i>center</i>.",
+   "answers": [
+    "centre"
+   ],
+   "explain": "British English uses <b>-re</b>: <i>centre, theatre, metre</i>.",
+   "exact": true
+  },
+  {
+   "type": "mc",
+   "prompt": "What is an American <i>trash can</i> in British English?",
+   "options": [
+    "bin",
+    "can",
+    "basket",
+    "box"
+   ],
+   "explain": "Americans throw rubbish in the <b>trash can</b>; the British use the <b>bin</b>."
+  }
+ ]
+}

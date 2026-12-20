@@ -1,0 +1,188 @@
+{
+ "slug": "phrasal-verbs-for-work",
+ "title": "Phrasal verbs for work quiz: 15 questions",
+ "description": "A free quiz on 15 phrasal verbs you hear at work every week: put off, look into, fall through, take over, turn down and more, with meanings and examples.",
+ "level": "B1–B2",
+ "topic": "Business idioms",
+ "minutes": 6,
+ "intro": "Native speakers use phrasal verbs constantly at work, in meetings, calls and emails. Choose the right particle for fifteen of the most common.",
+ "questions": [
+  {
+   "type": "mc",
+   "context": "Can we ___ the meeting until Thursday?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "put off",
+    "put out",
+    "put up",
+    "put on"
+   ],
+   "explain": "To <b>put off</b> = to postpone."
+  },
+  {
+   "type": "mc",
+   "context": "I'll ___ the problem and get back to you.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "look into",
+    "look after",
+    "look up to",
+    "look out"
+   ],
+   "explain": "To <b>look into</b> something = to investigate it."
+  },
+  {
+   "type": "mc",
+   "context": "The deal ___ at the last minute.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "fell through",
+    "fell out",
+    "fell off",
+    "fell over"
+   ],
+   "explain": "If a plan or deal <b>falls through</b>, it fails to happen."
+  },
+  {
+   "type": "mc",
+   "context": "Could you ___ the main points for anyone who missed the call?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "go over",
+    "go off",
+    "go out",
+    "go by"
+   ],
+   "explain": "To <b>go over</b> something = to review or explain it again."
+  },
+  {
+   "type": "mc",
+   "context": "We need to ___ travel costs this year.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "cut down on",
+    "cut out of",
+    "cut up",
+    "cut in"
+   ],
+   "explain": "To <b>cut down on</b> something = to reduce it."
+  },
+  {
+   "type": "mc",
+   "context": "I'll ___ to you by the end of the day.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "get back",
+    "get on",
+    "get over",
+    "get by"
+   ],
+   "explain": "To <b>get back to</b> someone = to reply to them later."
+  },
+  {
+   "type": "mc",
+   "context": "She ___ a great idea in the meeting.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "came up with",
+    "came across",
+    "came down with",
+    "came round to"
+   ],
+   "explain": "To <b>come up with</b> an idea = to think of it."
+  },
+  {
+   "type": "mc",
+   "context": "Please ___ the form and return it to HR.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "fill in",
+    "fill up",
+    "fill on",
+    "fill over"
+   ],
+   "explain": "To <b>fill in</b> a form (British English; <i>fill out</i> is also used)."
+  },
+  {
+   "type": "mc",
+   "context": "The printer has ___ again.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "broken down",
+    "broken up",
+    "broken out",
+    "broken off"
+   ],
+   "explain": "Machines <b>break down</b> = stop working."
+  },
+  {
+   "type": "mc",
+   "context": "Let's ___ the details later.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "sort out",
+    "sort in",
+    "sort up",
+    "sort over"
+   ],
+   "explain": "To <b>sort out</b> = to organise or solve."
+  },
+  {
+   "type": "mc",
+   "context": "He ___ the project when his manager left.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "took over",
+    "took off",
+    "took up",
+    "took after"
+   ],
+   "explain": "To <b>take over</b> = to take control or responsibility."
+  },
+  {
+   "type": "mc",
+   "context": "We've ___ printer paper.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "run out of",
+    "run off",
+    "run over",
+    "run into"
+   ],
+   "explain": "To <b>run out of</b> something = to have none left."
+  },
+  {
+   "type": "mc",
+   "context": "IT will ___ your laptop before your first day.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "set up",
+    "set off",
+    "set out",
+    "set in"
+   ],
+   "explain": "To <b>set up</b> equipment = to prepare it for use."
+  },
+  {
+   "type": "mc",
+   "context": "The client ___ our offer.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "turned down",
+    "turned off",
+    "turned up",
+    "turned over"
+   ],
+   "explain": "To <b>turn down</b> an offer = to refuse it."
+  },
+  {
+   "type": "type",
+   "prompt": "Complete: <i>Hold ___, I'll put you through.</i> (= wait on the phone)",
+   "answers": [
+    "on"
+   ],
+   "explain": "<b>Hold on</b> = wait. <i>Put you through</i> = connect your call.",
+   "exact": true
+  }
+ ]
+}

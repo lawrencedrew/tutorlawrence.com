@@ -1,0 +1,159 @@
+{
+ "slug": "present-perfect-or-past-simple",
+ "title": "Present perfect or past simple? 15-question quiz",
+ "description": "A free quiz on the present perfect and the past simple in British English: since and for, yet and already, finished time words and news, with clear explanations.",
+ "level": "B1–B2",
+ "topic": "Grammar",
+ "minutes": 6,
+ "intro": "The most common grammar mistake I hear from intermediate learners. Choose between <i>I did</i> and <i>I have done</i> fifteen times, and read why after each answer.",
+ "questions": [
+  {
+   "type": "mc",
+   "context": "I ___ him yesterday.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "saw",
+    "have seen"
+   ],
+   "explain": "<i>Yesterday</i> is a finished time: <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "I ___ here since 2020.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'ve worked",
+    "worked"
+   ],
+   "explain": "From a past point up to now: <b>present perfect</b> with <i>since</i>."
+  },
+  {
+   "type": "mc",
+   "context": "When ___ you start this job?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "did",
+    "have"
+   ],
+   "explain": "<i>When</i> asks about a specific past time, so use the <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "She ___ three reports so far this week.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'s written",
+    "wrote"
+   ],
+   "explain": "<i>So far this week</i> = a period that isn't finished: <b>present perfect</b>."
+  },
+  {
+   "type": "mc",
+   "context": "We ___ the contract last Tuesday.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "signed",
+    "have signed"
+   ],
+   "explain": "<i>Last Tuesday</i> is a finished time: <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "Shakespeare ___ about 39 plays.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "wrote",
+    "has written"
+   ],
+   "explain": "Shakespeare's life is finished, so use the <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "We met at university and we're still friends. How long ___ each other?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "have you known",
+    "did you know"
+   ],
+   "explain": "The friendship continues now: <b>present perfect</b>."
+  },
+  {
+   "type": "mc",
+   "context": "Look! Someone ___ the window.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "has broken",
+    "broke"
+   ],
+   "explain": "Recent news with a result you can see now: <b>present perfect</b> in British English."
+  },
+  {
+   "type": "mc",
+   "context": "In 2019 I ___ to London.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "moved",
+    "have moved"
+   ],
+   "explain": "<i>In 2019</i> is a finished time: <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "The meeting ___ yet.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "hasn't started",
+    "didn't start"
+   ],
+   "explain": "<i>Yet</i> goes with the <b>present perfect</b> in British English."
+  },
+  {
+   "type": "mc",
+   "context": "I ___ at a bank for five years, but then I left.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "worked",
+    "have worked"
+   ],
+   "explain": "The job is finished: <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "This is the first time I ___ here.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'ve been",
+    "was"
+   ],
+   "explain": "<i>This is the first time</i> is followed by the <b>present perfect</b>."
+  },
+  {
+   "type": "type",
+   "prompt": "Complete with <i>go</i>: <i>Where's Anna? She ___ to lunch.</i>",
+   "answers": [
+    "has gone",
+    "'s gone",
+    "s gone"
+   ],
+   "explain": "<b>Has gone</b> = she went and is still there. <i>Has been</i> would mean she went and came back."
+  },
+  {
+   "type": "type",
+   "prompt": "Complete with <i>finish</i>: <i>We ___ the project last month.</i>",
+   "answers": [
+    "finished"
+   ],
+   "explain": "<i>Last month</i> is a finished time: <b>past simple</b>."
+  },
+  {
+   "type": "mc",
+   "context": "I ___ the new James Bond film. Have you?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'ve seen",
+    "saw"
+   ],
+   "explain": "Experience without a time, connected to now: <b>present perfect</b>."
+  }
+ ]
+}

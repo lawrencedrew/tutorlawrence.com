@@ -1,0 +1,428 @@
+{
+ "slug": "english-level-test",
+ "title": "Free English level test: 30 questions, A2 to C1",
+ "description": "A free online English level test for adults: 30 grammar and vocabulary questions from A2 to C1, with instant answers, explanations and a rough CEFR level at the end.",
+ "level": "A2–C1",
+ "topic": "Level test",
+ "minutes": 12,
+ "intro": "Thirty questions that get harder as you go, from elementary (A2) to advanced (C1). Answer every question without a dictionary, then see a rough CEFR level for your grammar and vocabulary. It can't test your speaking or listening, so treat the result as a starting point, not a certificate.",
+ "bands": [
+  {
+   "min": 0,
+   "label": "Around A2 (elementary)",
+   "msg": "You have the basics. Focus next on past tenses, the present perfect and everyday phrases."
+  },
+  {
+   "min": 10,
+   "label": "Around B1 (intermediate)",
+   "msg": "You can handle most everyday English. The next step is conditionals, the passive and more precise vocabulary."
+  },
+  {
+   "min": 17,
+   "label": "Around B2 (upper intermediate)",
+   "msg": "Strong, working English. To reach C1, work on advanced structures, collocations and sounding natural rather than correct."
+  },
+  {
+   "min": 24,
+   "label": "Around C1 (advanced)",
+   "msg": "Advanced grammar and vocabulary. What usually holds C1 learners back now is speed and confidence when speaking."
+  },
+  {
+   "min": 28,
+   "label": "C1 or above",
+   "msg": "Excellent. Your grammar is unlikely to be the problem; fluency, nuance and pronunciation are where lessons help most."
+  }
+ ],
+ "questions": [
+  {
+   "type": "mc",
+   "context": "She ___ to work by bus every day.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "goes",
+    "go",
+    "is go",
+    "going"
+   ],
+   "explain": "A habit with <i>he/she/it</i>: present simple with <b>-s</b>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "There ___ any milk in the fridge.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "isn't",
+    "aren't",
+    "not",
+    "no is"
+   ],
+   "explain": "<i>Milk</i> is uncountable, so it takes a singular verb: <b>there isn't any milk</b>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "I ___ to Spain last summer.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "went",
+    "go",
+    "have gone",
+    "was go"
+   ],
+   "explain": "<i>Last summer</i> is a finished time, so use the <b>past simple</b>: <i>went</i>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "How ___ does this jacket cost?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "much",
+    "many",
+    "long",
+    "price"
+   ],
+   "explain": "Ask about prices with <b>how much</b>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "He's ___ than his brother.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "taller",
+    "more tall",
+    "tallest",
+    "the taller"
+   ],
+   "explain": "Short adjectives add <b>-er</b> in comparisons: <i>taller than</i>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "We're meeting ___ Monday.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "explain": "Use <b>on</b> with days and dates: <i>on Monday, on 3 May</i>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "Look! It ___.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'s raining",
+    "rains",
+    "rain",
+    "rained"
+   ],
+   "explain": "<i>Look!</i> shows it is happening now: <b>present continuous</b>.",
+   "part": "Elementary (A2)"
+  },
+  {
+   "type": "mc",
+   "context": "I've lived here ___ 2019.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "explain": "<b>Since</b> + a point in time (2019, Monday); <b>for</b> + a period (three years).",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "If it rains tomorrow, we ___ the picnic.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "'ll cancel",
+    "would cancel",
+    "cancel",
+    "cancelled"
+   ],
+   "explain": "A real possibility in the future: <b>first conditional</b>, <i>if</i> + present, <i>will</i> + verb.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "I was cooking when the phone ___.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "rang",
+    "was ringing",
+    "rings",
+    "has rung"
+   ],
+   "explain": "A longer action (<i>was cooking</i>) interrupted by a short one: <b>past simple</b> for the interruption.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "You ___ wear a suit. It's a casual office.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "haven't to",
+    "needn't to"
+   ],
+   "explain": "<b>Don't have to</b> = it isn't necessary. <i>Mustn't</i> means it is forbidden.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "This report ___ by Friday.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "must be finished",
+    "must finish",
+    "must be finish",
+    "must finished"
+   ],
+   "explain": "The report doesn't finish itself, so use the <b>passive</b>: <i>must be</i> + past participle.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "She asked me where ___.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "I lived",
+    "did I live",
+    "do I live",
+    "I do live"
+   ],
+   "explain": "In reported questions the word order is like a statement: <b>where I lived</b>, with no <i>do/did</i>.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "I'm not used to ___ up so early.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "getting",
+    "get",
+    "got",
+    "be getting"
+   ],
+   "explain": "<b>Be used to</b> is followed by a noun or <b>-ing</b> form.",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "Have you ___ been to London?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "ever",
+    "yet",
+    "already",
+    "still"
+   ],
+   "explain": "<b>Ever</b> asks about any time in your life: <i>Have you ever been…?</i>",
+   "part": "Intermediate (B1)"
+  },
+  {
+   "type": "mc",
+   "context": "If I ___ about the traffic, I would have left earlier.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "had known",
+    "knew",
+    "would know",
+    "have known"
+   ],
+   "explain": "An imaginary past: <b>third conditional</b>, <i>if</i> + past perfect, <i>would have</i> + past participle.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "By the time we arrived, the meeting ___.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "had already started",
+    "already started",
+    "has already started",
+    "was already starting"
+   ],
+   "explain": "One past action before another: <b>past perfect</b>.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "I'd rather you ___ smoke in here.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "didn't",
+    "don't",
+    "won't",
+    "not"
+   ],
+   "explain": "<b>I'd rather</b> + another person takes the <b>past simple</b>, even though it means now.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "The project was delayed. ___, we finished within budget.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "Nevertheless",
+    "Therefore",
+    "Moreover",
+    "Because"
+   ],
+   "explain": "<b>Nevertheless</b> introduces a contrast. <i>Therefore</i> shows a result and <i>moreover</i> adds a point.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "She denied ___ the email.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "sending",
+    "to send",
+    "send",
+    "to sending"
+   ],
+   "explain": "<b>Deny</b> is followed by the <b>-ing</b> form.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "Could you ___ me a favour?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "explain": "The fixed phrase is <b>do someone a favour</b>.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "He's the man ___ car was stolen.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "whose",
+    "who's",
+    "which",
+    "that his"
+   ],
+   "explain": "<b>Whose</b> shows possession in a relative clause. <i>Who's</i> means <i>who is</i>.",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "The new manager is very easy to get ___ with.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "on",
+    "up",
+    "over",
+    "by"
+   ],
+   "explain": "<b>Get on with</b> someone = have a good relationship with them (British English).",
+   "part": "Upper intermediate (B2)"
+  },
+  {
+   "type": "mc",
+   "context": "Not only ___ late, but he also forgot the documents.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "was he",
+    "he was",
+    "did he",
+    "he did"
+   ],
+   "explain": "After <b>not only</b> at the start of a sentence, the subject and verb swap: <i>not only was he…</i>",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "Hardly ___ sat down when the fire alarm went off.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "had we",
+    "we had",
+    "did we",
+    "have we"
+   ],
+   "explain": "<b>Hardly… when</b> uses the past perfect with inversion: <i>hardly had we sat down</i>.",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "It's high time we ___ a new supplier.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "found",
+    "find",
+    "will find",
+    "have found"
+   ],
+   "explain": "<b>It's high time</b> + past simple, to say something should already have happened.",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "Had I known about the delay, I ___ the client.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "would have warned",
+    "would warn",
+    "had warned",
+    "will have warned"
+   ],
+   "explain": "<b>Had I known</b> is a formal third conditional without <i>if</i>, so the result is <i>would have</i> + past participle.",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "The proposal was turned down, ___ came as no surprise.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "which",
+    "what",
+    "that",
+    "it"
+   ],
+   "explain": "<b>Which</b> can refer back to a whole clause. <i>That</i> can't be used after a comma.",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "The figures don't ___ up. There must be a mistake.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "add",
+    "sum",
+    "count",
+    "make"
+   ],
+   "explain": "If figures <b>don't add up</b>, the totals are wrong. It is also used to mean a story doesn't make sense.",
+   "part": "Advanced (C1)"
+  },
+  {
+   "type": "mc",
+   "context": "I'd sooner ___ the meeting than sit through another two hours of slides.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "miss",
+    "to miss",
+    "missing",
+    "have missed"
+   ],
+   "explain": "<b>Would sooner</b>, like <i>would rather</i>, is followed by the bare infinitive.",
+   "part": "Advanced (C1)"
+  }
+ ]
+}
