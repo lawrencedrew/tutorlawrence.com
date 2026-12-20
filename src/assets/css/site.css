@@ -434,3 +434,7 @@ a:hover { color: var(--pen-dark); }
 .quiz-result-cta { margin-top: 1.25rem; font-size: var(--step--1); color: var(--ink-soft); }
 .more-link { margin-top: 1.25rem; }
 @media (prefers-reduced-motion: reduce) { .quiz-track i, .quiz-track b { transition: none; } }
+/* Employer note on /packages */
+.forward { max-width: 38rem; margin-top: 2.5rem; }
+.forward-label { font-family: var(--hand); font-size: 1.5rem; color: var(--pen); transform: rotate(-1deg); transform-origin: left; margin-bottom: 0.5rem; }
+.forward-note p + p { margin-top: 0.8rem; }
