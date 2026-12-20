@@ -157,7 +157,7 @@ def render_jsonld(meta, path):
         "name": SITE["owner"],
         "jobTitle": "English tutor",
         "url": SITE["site_url"] + "/about",
-        "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg",
+        "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg?v=2",
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Goldsmiths, University of London"},
         "knowsLanguage": "en-GB",
         "sameAs": list(SITE.get("social", {}).values()),
@@ -168,7 +168,7 @@ def render_jsonld(meta, path):
         "name": SITE["site_name"],
         "url": SITE["site_url"] + "/",
         "email": SITE["email"],
-        "image": SITE["site_url"] + "/assets/img/share.png",
+        "image": SITE["site_url"] + "/assets/img/share.png?v=2",
         "founder": {"@id": tutor["@id"]},
         "areaServed": "Worldwide",
         "availableLanguage": ["en"],
@@ -371,7 +371,7 @@ def share_image(rel):
     slug = rel.replace("/", "--")
     if (SRC / "static" / "og" / f"{slug}.jpg").exists():
         return f"{SITE['site_url']}/og/{slug}.jpg"
-    return f"{SITE['site_url']}/assets/img/share.png"
+    return f"{SITE['site_url']}/assets/img/share.png?v=2"
 
 
 def render_nav(current):
