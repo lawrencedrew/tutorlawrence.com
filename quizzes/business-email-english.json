@@ -1,0 +1,214 @@
+{
+ "slug": "business-email-english",
+ "title": "Business email English quiz: 15 questions",
+ "description": "A free quiz on English for work emails: formal openings and closings, polite requests, attachments, apologies and reminders, with British English explanations.",
+ "level": "B1–B2",
+ "topic": "English for work",
+ "minutes": 6,
+ "intro": "Fifteen questions on the phrases you use in every work email, from the first line to the sign-off. Each answer explains what sounds natural in British business English.",
+ "questions": [
+  {
+   "type": "mc",
+   "prompt": "Which is the best opening for a formal email to someone whose name you don't know?",
+   "options": [
+    "Dear Sir or Madam,",
+    "Hi guys,",
+    "Hey,",
+    "Hello dear,"
+   ],
+   "explain": "When you don't know the name of a formal reader, use <b>Dear Sir or Madam</b>. Better still, find their name.",
+   "part": "Openings"
+  },
+  {
+   "type": "mc",
+   "context": "I'm writing ___ your email of 3 March.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "regarding",
+    "regard",
+    "regards to",
+    "in regard of"
+   ],
+   "explain": "Use <b>regarding</b>, <i>with regard to</i> or <i>about</i>. <i>Regards</i> is for signing off.",
+   "part": "Openings"
+  },
+  {
+   "type": "mc",
+   "context": "Please find ___ the invoice for May.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "attached",
+    "attaching",
+    "attach",
+    "the attach"
+   ],
+   "explain": "The standard phrase is <b>please find attached</b>. In less formal emails: <i>I've attached the invoice</i>.",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "mc",
+   "context": "I look forward to ___ you on Monday.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "seeing",
+    "see",
+    "seen",
+    "saw"
+   ],
+   "explain": "<b>Look forward to</b> + -ing.",
+   "part": "Closings"
+  },
+  {
+   "type": "mc",
+   "context": "Could you ___ me know by Friday?",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "let",
+    "make",
+    "tell",
+    "say"
+   ],
+   "explain": "The phrase is <b>let me know</b>. With <i>tell</i>, there's no <i>know</i>: <i>could you tell me by Friday?</i>",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which request sounds polite and professional?",
+   "options": [
+    "Could you send me the report by the end of today, please?",
+    "Send me the report today.",
+    "I want the report today.",
+    "You must send me the report today."
+   ],
+   "explain": "Polite requests in English are usually questions: <b>Could you…?</b> or <b>Would you mind…?</b>",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which apology is the most formal?",
+   "options": [
+    "Please accept my apologies for the delay in responding.",
+    "Sorry, sorry, sorry for the late reply!",
+    "I am sorry for my late answer to you.",
+    "Excuse me for the delay of the answer."
+   ],
+   "explain": "<b>Please accept my apologies</b> is the formal version of <i>sorry for the late reply</i>, which is fine for colleagues.",
+   "part": "Apologies and bad news"
+  },
+  {
+   "type": "mc",
+   "context": "I'm afraid we ___ able to meet the deadline.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "won't be",
+    "will be not",
+    "don't be",
+    "aren't be"
+   ],
+   "explain": "The negative of <i>will be</i> is <b>won't be</b>. <i>I'm afraid</i> softens bad news.",
+   "part": "Apologies and bad news"
+  },
+  {
+   "type": "mc",
+   "context": "Just a quick reminder ___ the meeting starts at 9 tomorrow.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "that",
+    "which",
+    "what",
+    "as"
+   ],
+   "explain": "<b>A reminder that</b> + a full sentence. <i>A reminder about</i> + a noun.",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "mc",
+   "context": "You opened with <i>Dear Sir or Madam</i>. Which ending is correct in British English?",
+   "options": [
+    "Yours faithfully,",
+    "Yours sincerely,",
+    "Cheers,",
+    "Love,"
+   ],
+   "explain": "<b>Yours faithfully</b> follows <i>Dear Sir or Madam</i>. Use <b>Yours sincerely</b> when you used the person's name.",
+   "part": "Closings"
+  },
+  {
+   "type": "mc",
+   "context": "I've ___ my manager on this email.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "copied in",
+    "copied at",
+    "copied to",
+    "copied with"
+   ],
+   "explain": "In British English you <b>copy someone in</b> (or <i>cc</i> them).",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "Following our call this morning, I've updated the figures.",
+    "Following to our call, I've updated the figures.",
+    "Following on our call, I've updated the figures.",
+    "Follow our call, I've updated the figures."
+   ],
+   "explain": "<b>Following</b> + noun, with no preposition, means <i>after</i>.",
+   "part": "Openings"
+  },
+  {
+   "type": "mc",
+   "context": "Please don't hesitate to ___ me if you have any questions.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "contact",
+    "contact with",
+    "contact to",
+    "contacting"
+   ],
+   "explain": "<b>Contact</b> is followed directly by the person: <i>contact me</i>, not <i>contact with me</i>.",
+   "part": "Closings"
+  },
+  {
+   "type": "mc",
+   "prompt": "What does ASAP mean?",
+   "options": [
+    "As soon as possible",
+    "As simple as possible",
+    "Answer something, a person",
+    "After some agreement"
+   ],
+   "explain": "<b>ASAP</b> = as soon as possible. In formal emails, give a date instead: <i>by Thursday</i>.",
+   "part": "Attachments and requests"
+  },
+  {
+   "type": "type",
+   "prompt": "Complete the opening line: <i>I hope this email ___ you well.</i>",
+   "answers": [
+    "finds"
+   ],
+   "explain": "<b>I hope this email finds you well</b> is a common, slightly formal opening line.",
+   "part": "Openings"
+  }
+ ],
+ "guides": [
+  {
+   "href": "/guides/how-to-apologise-for-a-mistake-in-a-work-email",
+   "title": "How to apologise for a mistake professionally in a work email"
+  },
+  {
+   "href": "/guides/how-to-ask-for-something-by-a-deadline-politely",
+   "title": "How to ask politely when something will be done (and set a deadline)"
+  },
+  {
+   "href": "/guides/how-to-chase-an-unpaid-invoice-in-english",
+   "title": "How to chase an invoice politely: 3 email templates"
+  },
+  {
+   "href": "/guides/how-to-write-a-professional-email-in-english",
+   "title": "How to write a professional email in English"
+  }
+ ]
+}

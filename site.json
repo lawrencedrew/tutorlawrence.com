@@ -9,7 +9,7 @@
   "lesson_minutes": 50,
   "lessons": "3,900+",
   "students": "800+",
-  "since": "2024",
+  "since": "2023",
   "currency": "£",
   "packages": {
     "starter": {
@@ -159,5 +159,10 @@
       "it": "Offerta di inizio anno: 10% di sconto su tutti i pacchetti fino al 31 gennaio con il codice NEWYEAR10. Le lezioni sono in inglese.",
       "fr": "Offre du Nouvel An : 10 % de réduction sur toutes les formules jusqu’au 31 janvier avec le code NEWYEAR10. Les cours ont lieu en anglais."
     }
+  },
+  "level_signup": {
+    "account": "2807138",
+    "embed_id": "50181112",
+    "form_id": "207396643056649282"
   }
 }

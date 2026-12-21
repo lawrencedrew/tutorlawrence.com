@@ -1,0 +1,370 @@
+{
+ "slug": "business-idioms-in-context",
+ "title": "Business idioms in context: 30 questions",
+ "description": "A free 30-question quiz on business English idioms and phrasal verbs in real workplace sentences, with an explanation for every answer. Level B2–C1.",
+ "level": "B2–C1",
+ "topic": "Business idioms",
+ "minutes": 12,
+ "intro": "Each question is a short workplace situation. Choose the idiom or phrasal verb that fits, and read why.",
+ "questions": [
+  {
+   "type": "mc",
+   "context": "In October they promised to hold their rates until June. Now they want 6% more. They've ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "gone back on their word",
+    "stuck to their guns",
+    "taken it on board",
+    "brought it to the table"
+   ],
+   "explain": "To <b>go back on your word</b> is to break a promise."
+  },
+  {
+   "type": "mc",
+   "context": "“Can you take this order?” “Sorry, I ______ with the year-end stock count.”",
+   "prompt": "Which phrase fits?",
+   "options": [
+    "have my hands full",
+    "am off the hook",
+    "am holding the fort",
+    "am on the back foot"
+   ],
+   "explain": "To <b>have your hands full</b> is to be very busy."
+  },
+  {
+   "type": "mc",
+   "context": "Demand is lower than expected, so instead of closing the Saturday service, we're ______ to two routes.",
+   "prompt": "Which phrasal verb fits?",
+   "options": [
+    "scaling it back",
+    "phasing it out",
+    "rolling it out",
+    "following suit"
+   ],
+   "explain": "To <b>scale something back</b> is to make it smaller. The service continues, so it isn't being phased out."
+  },
+  {
+   "type": "mc",
+   "context": "We blamed the software for the errors, but that was ______. The real cause was poor lighting in the warehouse.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "a red herring",
+    "the elephant in the room",
+    "a teething problem",
+    "a bone of contention"
+   ],
+   "explain": "A <b>red herring</b> is something that distracts attention from the real cause."
+  },
+  {
+   "type": "mc",
+   "context": "She'd done the same job for five years at another company, so she ______ in her new role.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "hit the ground running",
+    "got cold feet",
+    "was thrown in at the deep end",
+    "dragged her feet"
+   ],
+   "explain": "To <b>hit the ground running</b> is to start working effectively straight away, because you already have the right experience."
+  },
+  {
+   "type": "mc",
+   "context": "The rollout plan is too short. Can you ______?",
+   "prompt": "Which word order is correct?",
+   "options": [
+    "flesh it out",
+    "flesh out it",
+    "out flesh it",
+    "flesh it"
+   ],
+   "explain": "With a pronoun, the pronoun goes between the verb and the particle: <i>flesh it out</i>, <i>roll them out</i>, <i>scale it back</i>."
+  },
+  {
+   "type": "mc",
+   "context": "It's seven o'clock and everything is done. Let's ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "call it a day",
+    "call the shots",
+    "take stock",
+    "hold the fort"
+   ],
+   "explain": "To <b>call it a day</b> is to stop working. <i>Calling the shots</i> means making the decisions."
+  },
+  {
+   "type": "mc",
+   "context": "Before the real audit, the quality team did ______ to see where we might fail.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "a dry run",
+    "a done deal",
+    "a long shot",
+    "a red herring"
+   ],
+   "explain": "A <b>dry run</b> is a practice or rehearsal before the real thing."
+  },
+  {
+   "type": "mc",
+   "context": "If the auditor finds out we skipped the safety checks, we'll be ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "in hot water",
+    "off the hook",
+    "on the cards",
+    "in the black"
+   ],
+   "explain": "To be <b>in hot water</b> is to be in trouble."
+  },
+  {
+   "type": "mc",
+   "context": "The courier found the signed delivery note, so the missing parcel isn't our fault after all. We're ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "off the hook",
+    "in hot water",
+    "on the back foot",
+    "up in the air"
+   ],
+   "explain": "<b>Off the hook</b> means no longer in trouble or responsible. It's the opposite of being in hot water."
+  },
+  {
+   "type": "mc",
+   "context": "Costs have gone up, so we'll all have to ______: no new laptops and no team trips this year.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "tighten our belts",
+    "cut our losses",
+    "pull out all the stops",
+    "keep our options open"
+   ],
+   "explain": "To <b>tighten your belt</b> is to spend less money because times are hard."
+  },
+  {
+   "type": "mc",
+   "context": "The meeting was all about new uniforms. Nobody mentioned ______: half the team is leaving in January.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "the elephant in the room",
+    "a red herring",
+    "a grey area",
+    "a sticking point"
+   ],
+   "explain": "<b>The elephant in the room</b> is an obvious, serious problem that everyone avoids talking about."
+  },
+  {
+   "type": "mc",
+   "context": "Until the client confirms the January volumes, our staffing plan is still ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "up in the air",
+    "on the cards",
+    "a done deal",
+    "across the board"
+   ],
+   "explain": "<b>Up in the air</b> means undecided. <i>On the cards</i> means likely, and <i>a done deal</i> means already agreed."
+  },
+  {
+   "type": "mc",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "The ball has been in their court since Tuesday.",
+    "The ball is in their court since Tuesday.",
+    "The ball was in their court since Tuesday.",
+    "The ball is being in their court since Tuesday."
+   ],
+   "explain": "With <i>since</i> + a point in time, English uses the present perfect: <i>has been</i>. Many languages use the present tense here, so this is a very common mistake."
+  },
+  {
+   "type": "mc",
+   "context": "The partnership ______ when the other company was bought by a competitor.",
+   "prompt": "Which phrasal verb fits?",
+   "options": [
+    "fell through",
+    "fell short",
+    "scaled back",
+    "phased out"
+   ],
+   "explain": "A deal or plan that <b>falls through</b> fails to happen."
+  },
+  {
+   "type": "mc",
+   "context": "From January, the new tablets will be ______ across all our offices, one site a week.",
+   "prompt": "Which phrasal verb fits?",
+   "options": [
+    "rolled out",
+    "phased out",
+    "scaled back",
+    "fallen through"
+   ],
+   "explain": "To <b>roll something out</b> is to introduce it gradually. <i>One site a week</i> describes a gradual start."
+  },
+  {
+   "type": "mc",
+   "context": "If the ferry is cancelled, we'll cross that bridge when we ______ to it.",
+   "prompt": "Which form is correct?",
+   "options": [
+    "come",
+    "will come",
+    "would come",
+    "are coming"
+   ],
+   "explain": "After <i>when</i> talking about the future, English uses the present simple: <i>when we come to it</i>."
+  },
+  {
+   "type": "mc",
+   "context": "The client still wasn't sure, so to ______ we added two weeks of free support.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "sweeten the deal",
+    "cut to the chase",
+    "call the shots",
+    "stick to our guns"
+   ],
+   "explain": "To <b>sweeten the deal</b> is to make an offer more attractive by adding something extra."
+  },
+  {
+   "type": "mc",
+   "context": "The supplier has been promising our credit note for six weeks. They clearly don't want to pay. They're ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "dragging their feet",
+    "buying time",
+    "holding the fort",
+    "calling it a day"
+   ],
+   "explain": "To <b>drag your feet</b> is to delay because you don't <i>want</i> to do something."
+  },
+  {
+   "type": "mc",
+   "context": "I've been here a month and I'm still ______ the new invoicing system.",
+   "prompt": "Which phrase fits?",
+   "options": [
+    "getting to grips with",
+    "getting wind of",
+    "getting cold feet about",
+    "getting off the ground with"
+   ],
+   "explain": "To <b>get to grips with</b> something is to start to understand and deal with something difficult."
+  },
+  {
+   "type": "mc",
+   "context": "We forecast 12,000 orders for November, but we ______ by about 2,000.",
+   "prompt": "Which phrase fits?",
+   "options": [
+    "fell short",
+    "fell through",
+    "followed suit",
+    "raised the bar"
+   ],
+   "explain": "To <b>fall short</b> of a target is to fail to reach it. A plan <i>falls through</i> when it doesn't happen at all."
+  },
+  {
+   "type": "mc",
+   "context": "I said the meeting had moved to Monday, but he came to the office on Sunday.",
+   "prompt": "He…",
+   "options": [
+    "got the wrong end of the stick",
+    "got cold feet",
+    "was on the back foot",
+    "passed the buck"
+   ],
+   "explain": "To <b>get the wrong end of the stick</b> is to misunderstand something."
+  },
+  {
+   "type": "mc",
+   "context": "We've signed three new contracts, so extra night shifts are ______ for the spring.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "on the cards",
+    "a long shot",
+    "up in the air",
+    "off the record"
+   ],
+   "explain": "<b>On the cards</b> means likely to happen. <i>A long shot</i> is the opposite."
+  },
+  {
+   "type": "mc",
+   "context": "After two difficult years, the company is finally making a profit again. We're ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "in the black",
+    "in the red",
+    "in hot water",
+    "off the record"
+   ],
+   "explain": "<b>In the black</b> means making a profit; <i>in the red</i> means losing money."
+  },
+  {
+   "type": "mc",
+   "context": "She's running two departments and a new project, and nothing is getting done properly. She's ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "spread too thin",
+    "thrown in at the deep end",
+    "on the back foot",
+    "plain sailing"
+   ],
+   "explain": "If you're <b>spread too thin</b>, you have too many responsibilities to do any of them well."
+  },
+  {
+   "type": "mc",
+   "context": "When the order went missing, the planner blamed the driver, and the driver blamed the warehouse.",
+   "prompt": "They were both…",
+   "options": [
+    "passing the buck",
+    "rocking the boat",
+    "calling the shots",
+    "putting their foot down"
+   ],
+   "explain": "To <b>pass the buck</b> is to push responsibility onto someone else."
+  },
+  {
+   "type": "mc",
+   "context": "We've booked a backup supplier, a spare driver and extra stock. We've ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "covered all the bases",
+    "played it by ear",
+    "kept our options open",
+    "called the shots"
+   ],
+   "explain": "To <b>cover all the bases</b> is to prepare for every possibility. <i>Keeping your options open</i> means not committing, but here things have already been booked."
+  },
+  {
+   "type": "mc",
+   "context": "At the Christmas party, I ______ by asking the client about the contract they had just lost.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "put my foot in it",
+    "put my foot down",
+    "got cold feet",
+    "dragged my feet"
+   ],
+   "explain": "To <b>put your foot in it</b> is to say something embarrassing. To <i>put your foot down</i> is to insist firmly."
+  },
+  {
+   "type": "mc",
+   "context": "I can't approve the overtime myself. ______. It needs the regional manager's signature.",
+   "prompt": "Which phrase fits?",
+   "options": [
+    "My hands are tied",
+    "I have my hands full",
+    "I'm holding the fort",
+    "I'm off the hook"
+   ],
+   "explain": "<b>My hands are tied</b> means rules or someone else stop me from acting. <i>Having your hands full</i> just means being busy."
+  },
+  {
+   "type": "mc",
+   "context": "The weather forecast changes every hour, so let's not plan the order of the day yet. We'll ______.",
+   "prompt": "Which expression fits?",
+   "options": [
+    "play it by ear",
+    "cover all the bases",
+    "give it the green light",
+    "keep it under wraps"
+   ],
+   "explain": "To <b>play it by ear</b> is to decide as the situation develops instead of planning in advance."
+  }
+ ]
+}

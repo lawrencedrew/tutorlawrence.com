@@ -1,0 +1,261 @@
+{
+ "slug": "conditionals",
+ "title": "English conditionals quiz: 20 questions",
+ "description": "A free quiz on all five English conditionals (zero, first, second, third and mixed), plus unless, in case, as long as and if vs when, with explanations.",
+ "level": "B1–B2",
+ "topic": "Grammar",
+ "minutes": 8,
+ "intro": "Twenty questions covering the zero, first, second, third and mixed conditionals, the linking words that replace <i>if</i>, and the mistakes learners make most often.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Zero conditional",
+   "explain": "The <b>zero conditional</b> is for facts that are always true: <i>if</i> + present, present.",
+   "options": [
+    "melts",
+    "will melt",
+    "would melt",
+    "melted"
+   ],
+   "context": "If you heat ice, it ___.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Zero conditional",
+   "explain": "A general rule about how something works: <b>zero conditional</b>.",
+   "options": [
+    "comes on",
+    "would come on",
+    "came on",
+    "had come on"
+   ],
+   "context": "If the printer runs out of paper, a red light ___.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "First conditional",
+   "explain": "No <i>will</i> in the if-clause. <b>First conditional</b>: <i>if</i> + present, <i>will</i> + verb.",
+   "options": [
+    "rains",
+    "will rain",
+    "would rain",
+    "rained"
+   ],
+   "context": "If it ___ tomorrow, we'll have the meeting online.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "First conditional",
+   "explain": "A real, likely future situation: <b>first conditional</b>.",
+   "options": [
+    "will check",
+    "check",
+    "would have checked",
+    "checked"
+   ],
+   "context": "If you send me the file today, I ___ it by Friday.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "type",
+   "part": "First conditional",
+   "explain": "The if-clause takes the <b>present simple</b>, even though it refers to the future.",
+   "context": "I'll call you if I ___ (have) any questions.",
+   "answers": [
+    "have"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Second conditional",
+   "explain": "An imaginary present situation: <b>second conditional</b>, <i>if</i> + past simple, <i>would</i> + verb.",
+   "options": [
+    "had",
+    "have",
+    "would have",
+    "will have"
+   ],
+   "context": "If I ___ more time, I would learn another language.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Second conditional",
+   "explain": "<b>If I were you</b> is the standard way to give advice. <i>Was</i> is heard in casual speech.",
+   "options": [
+    "were",
+    "am",
+    "would be",
+    "will be"
+   ],
+   "context": "If I ___ you, I'd ask for a pay rise.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Second conditional",
+   "explain": "An unlikely future: <i>if</i> + <b>past simple</b>.",
+   "options": [
+    "won",
+    "win",
+    "will win",
+    "would win"
+   ],
+   "context": "What would you do if you ___ the lottery?",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Third conditional",
+   "explain": "An imaginary past: <i>if</i> + past perfect, <b>would have</b> + past participle.",
+   "options": [
+    "would have got",
+    "would get",
+    "will get",
+    "had got"
+   ],
+   "context": "If we had booked earlier, we ___ a cheaper hotel.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Third conditional",
+   "explain": "The if-clause of the third conditional takes the <b>past perfect</b>.",
+   "options": [
+    "had read",
+    "read",
+    "would read",
+    "has read"
+   ],
+   "context": "If she ___ the email, she would have known about the change.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "type",
+   "part": "Third conditional",
+   "explain": "Result in the imagined past: <b>would have</b> + past participle.",
+   "context": "If I'd known you were in town, I ___ (invite) you to dinner.",
+   "answers": [
+    "would have invited",
+    "would've invited"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Mixed conditional",
+   "explain": "A <b>mixed conditional</b>: past condition, present result (<i>now</i>).",
+   "options": [
+    "would be living",
+    "would have lived",
+    "will live",
+    "lived"
+   ],
+   "context": "If I had taken that job in Paris, I ___ in France now.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Mixed conditional",
+   "explain": "The other mixed type: a present situation (he isn't organised) with a past result.",
+   "options": [
+    "wouldn't have missed",
+    "wouldn't miss",
+    "didn't miss",
+    "won't miss"
+   ],
+   "context": "If he were more organised, he ___ the deadline last week.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Other linking words",
+   "explain": "<b>Unless</b> means <i>if … not</i>: you won't pass if you don't start.",
+   "options": [
+    "unless",
+    "if",
+    "in case",
+    "as long as"
+   ],
+   "context": "You won't pass the exam ___ you start studying now.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Other linking words",
+   "explain": "<b>In case</b> means as a precaution: take it now because it might rain.",
+   "options": [
+    "in case",
+    "if",
+    "unless",
+    "provided"
+   ],
+   "context": "Take an umbrella ___ it rains.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Other linking words",
+   "explain": "<b>As long as</b> (or <i>provided that</i>) means only on this condition.",
+   "options": [
+    "as long as",
+    "unless",
+    "in case",
+    "even though"
+   ],
+   "context": "You can work from home ___ you finish your tasks on time.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "If or when",
+   "explain": "Use <b>when</b> for something that will definitely happen, and <i>if</i> for something that might.",
+   "options": [
+    "when",
+    "if",
+    "unless",
+    "in case"
+   ],
+   "context": "I'll send you the contract ___ I get back to the office. I'm on my way now.",
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Common mistakes",
+   "explain": "Never use <i>will</i> in the if-clause of a first conditional.",
+   "options": [
+    "If you call me, I'll answer.",
+    "If you will call me, I'll answer.",
+    "If you would call me, I'll answer.",
+    "If you called me, I'll answer."
+   ],
+   "prompt": "Which sentence is correct?"
+  },
+  {
+   "type": "mc",
+   "part": "Common mistakes",
+   "explain": "Third conditional: <b>had</b> + past participle in the if-clause, never <i>would have</i>.",
+   "options": [
+    "If I had seen him, I would have said hello.",
+    "If I would have seen him, I would have said hello.",
+    "If I saw him, I would have said hello.",
+    "If I had seen him, I would say hello yesterday."
+   ],
+   "prompt": "Which sentence is correct?"
+  },
+  {
+   "type": "mc",
+   "part": "Common mistakes",
+   "explain": "When the if-clause comes first, put a <b>comma</b> after it. When it comes second, you usually don't need one.",
+   "options": [
+    "If you need help, just ask.",
+    "Just ask, if you need help.",
+    "If you need help just, ask.",
+    "If, you need help just ask."
+   ],
+   "prompt": "Which sentence uses a comma correctly?"
+  }
+ ]
+}

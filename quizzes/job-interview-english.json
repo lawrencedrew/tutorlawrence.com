@@ -1,0 +1,207 @@
+{
+ "slug": "job-interview-english",
+ "title": "Job interview English quiz: 15 questions",
+ "description": "A free quiz on English for job interviews: answering common questions, describing your experience, prepositions and false friends to avoid, with explanations.",
+ "level": "B1–C1",
+ "topic": "English for work",
+ "minutes": 6,
+ "intro": "Practise the English you need in a job interview: strong answers to the questions interviewers always ask, the phrases for describing your experience, and the small mistakes that stand out.",
+ "questions": [
+  {
+   "type": "mc",
+   "context": "Interviewer: <i>Tell me about yourself.</i>",
+   "prompt": "Which is the best way to begin?",
+   "options": [
+    "I'm a project coordinator with five years' experience in logistics, and I'm now looking to move into a team lead role.",
+    "I was born in 1990 in a small town, and when I was a child…",
+    "Well, what would you like to know?",
+    "I'm a hard worker and a team player."
+   ],
+   "explain": "Start with your current role, your experience and why you are here. Keep your life story for later.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "Interviewer: <i>What's your greatest weakness?</i>",
+   "prompt": "Which answer is strongest?",
+   "options": [
+    "I used to find it hard to delegate, so I've started handing over smaller tasks and checking in weekly.",
+    "I don't really have any weaknesses.",
+    "I'm a perfectionist.",
+    "I'm often late."
+   ],
+   "explain": "Name a real but manageable weakness, then show what you are doing about it.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "I have ___ experience in customer service.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "extensive",
+    "big",
+    "many",
+    "large"
+   ],
+   "explain": "<b>Experience</b> (meaning skill over time) is uncountable: <i>extensive/considerable experience</i>, not <i>many</i> or <i>big</i>.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "mc",
+   "context": "I'm responsible ___ a team of six.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "for",
+    "of",
+    "about",
+    "with"
+   ],
+   "explain": "<b>Responsible for</b> a team, a budget or a project.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "mc",
+   "context": "I'm good ___ solving problems under pressure.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "explain": "<b>Good at</b> + noun or -ing.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "mc",
+   "context": "Interviewer: <i>Why are you leaving your current job?</i>",
+   "prompt": "Which answer is best?",
+   "options": [
+    "I've learned a lot there, but I'm looking for a role with more responsibility.",
+    "My manager is impossible to work with.",
+    "I'm bored.",
+    "The pay is terrible."
+   ],
+   "explain": "Stay positive and look forward. Never criticise your current employer.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "I've been working here ___ three years.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "for",
+    "since",
+    "during",
+    "from"
+   ],
+   "explain": "<b>For</b> + a period of time. <i>Since</i> needs a starting point: <i>since 2023</i>.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "mc",
+   "context": "I ___ the project two weeks ahead of schedule.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "delivered",
+    "made",
+    "did",
+    "realised"
+   ],
+   "explain": "You <b>deliver</b> or <b>complete</b> a project. <i>Realise</i> is a false friend: in English it means to understand something.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "mc",
+   "prompt": "In interview answers, what does STAR stand for?",
+   "options": [
+    "Situation, Task, Action, Result",
+    "Skills, Training, Ability, Résumé",
+    "Start, Think, Act, Review",
+    "Strengths, Targets, Achievements, Results"
+   ],
+   "explain": "The <b>STAR</b> method helps you answer “Tell me about a time when…” questions with a clear story.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "Interviewer: <i>Do you have any questions for us?</i>",
+   "prompt": "Which reply makes the best impression?",
+   "options": [
+    "Yes. What would success look like in the first six months?",
+    "No, I think you've covered everything.",
+    "How much holiday do I get?",
+    "Can I leave early on Fridays?"
+   ],
+   "explain": "Always ask something. A question about the role and success shows interest; save holiday questions for the offer stage.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "I look forward to ___ from you.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "hearing",
+    "hear",
+    "heard",
+    "be hearing"
+   ],
+   "explain": "In <b>look forward to</b>, <i>to</i> is a preposition, so it is followed by <b>-ing</b>.",
+   "part": "After the interview"
+  },
+  {
+   "type": "mc",
+   "context": "I'm ___ working as a financial analyst.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "currently",
+    "actually",
+    "actual",
+    "eventually"
+   ],
+   "explain": "<b>Currently</b> = now. <i>Actually</i> is a false friend: it means <i>in fact</i>, not <i>at the moment</i>.",
+   "part": "False friends"
+  },
+  {
+   "type": "mc",
+   "context": "Interviewer: <i>What are your salary expectations?</i>",
+   "prompt": "Which answer is most professional?",
+   "options": [
+    "I'm looking for something in the region of £40,000, depending on the full package.",
+    "Give me £40,000.",
+    "As much as possible.",
+    "I don't care about money."
+   ],
+   "explain": "<b>In the region of</b> gives a figure politely while leaving room to negotiate.",
+   "part": "Common questions"
+  },
+  {
+   "type": "mc",
+   "context": "I ___ my previous company in 2023.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "joined",
+    "entered",
+    "integrated",
+    "went in"
+   ],
+   "explain": "You <b>join</b> a company or a team.",
+   "part": "Describing your experience"
+  },
+  {
+   "type": "type",
+   "prompt": "Complete: <i>I'm a quick ___</i> (= I learn new things fast).",
+   "answers": [
+    "learner"
+   ],
+   "explain": "<b>A quick learner</b> is a natural phrase for interviews, but back it up with an example.",
+   "part": "Describing your experience"
+  }
+ ],
+ "guides": [
+  {
+   "href": "/guides/common-job-interview-questions-in-english",
+   "title": "Common job interview questions in English, with short model answers"
+  }
+ ]
+}

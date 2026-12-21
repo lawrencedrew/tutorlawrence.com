@@ -126,8 +126,8 @@
   <div class="wrap split">
     <figure>
       <picture>
-        <source srcset="/assets/img/lawrence-480.webp 480w, /assets/img/lawrence-960.webp 960w" sizes="(min-width: 52rem) 20rem, 90vw" type="image/webp">
-        <img class="portrait" src="/assets/img/lawrence-480.jpg" width="480" height="488" alt="Lawrence, British English tutor" loading="lazy">
+        <source srcset="/assets/img/lawrence-480.webp?v=2 480w, /assets/img/lawrence-960.webp?v=2 960w" sizes="(min-width: 52rem) 20rem, 90vw" type="image/webp">
+        <img class="portrait" src="/assets/img/lawrence-480.jpg?v=2" width="480" height="488" alt="Lawrence, British English tutor" loading="lazy">
       </picture>
       <figcaption class="portrait-caption">Lawrence, your tutor</figcaption>
     </figure>
@@ -137,6 +137,30 @@
       <p>I will also tell you the truth about your level. If a goal is not realistic by your deadline, you will hear that on the free call, before you pay for anything.</p>
       <p><a href="/about">More about how I teach</a></p>
     </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Free English quizzes</h2>
+      <p>Check your level and practise with instant answers and explanations. No sign-up.</p>
+    </div>
+    <div class="quiz-start">
+      <div>
+        <p class="quiz-start-note">Start here</p>
+        <h2>What's your English level?</h2>
+        <p>A free 30-question test from A2 to C1, with a rough CEFR level at the end.</p>
+      </div>
+      <p><a class="button" href="/quizzes/english-level-test">Take the level test</a></p>
+    </div>
+    <ul class="quiz-pick">
+      <li><a href="/quizzes/job-interview-english">Job interview English<span>15 questions · about 6 minutes</span></a></li>
+      <li><a href="/quizzes/business-email-english">Business email English<span>15 questions · about 6 minutes</span></a></li>
+      <li><a href="/quizzes/present-perfect-or-past-simple">Present perfect or past simple?<span>15 questions · about 6 minutes</span></a></li>
+      <li><a href="/quizzes/ielts-vocabulary">IELTS vocabulary for band 7<span>15 questions · about 6 minutes</span></a></li>
+    </ul>
+    <p class="more-link"><a href="/quizzes">See all {{quiz_count}} free English quizzes</a></p>
   </div>
 </section>
 
@@ -171,7 +195,7 @@
   "@type": "ProfessionalService",
   "name": "Tutor Lawrence",
   "url": "{{site_url}}/",
-  "image": "{{site_url}}/assets/img/lawrence-960.webp",
+  "image": "{{site_url}}/assets/img/lawrence-960.webp?v=2",
   "description": "One-to-one online English lessons: Business English, IELTS preparation and ECL exam preparation.",
   "founder": { "@type": "Person", "name": "{{owner}}", "jobTitle": "English tutor" },
   "areaServed": "Worldwide",

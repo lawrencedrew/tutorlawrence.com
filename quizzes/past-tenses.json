@@ -1,0 +1,256 @@
+{
+ "slug": "past-tenses",
+ "title": "English past tenses quiz: 20 questions",
+ "description": "A free English past tenses quiz: past simple, past continuous, past perfect, used to and would, had to, the past passive and past modals, with the reason behind each answer.",
+ "level": "B1–B2",
+ "topic": "Grammar",
+ "minutes": 8,
+ "intro": "Twenty questions that go from the past simple to past modals, getting harder as you go. Each answer explains why that tense is needed.",
+ "questions": [
+  {
+   "type": "mc",
+   "part": "Past simple",
+   "context": "Yesterday I ___ three meetings and a client call.",
+   "explain": "A finished time (<i>yesterday</i>) needs the <b>past simple</b>. The present perfect can't go with a finished time.",
+   "options": [
+    "had",
+    "have had",
+    "was having",
+    "have"
+   ],
+   "prompt": "Choose the correct form.",
+   "note": "German speakers often say <i>I have had</i> here, because German uses the Perfekt for finished events."
+  },
+  {
+   "type": "mc",
+   "part": "Past simple",
+   "context": "When ___ you start working here?",
+   "explain": "Questions with <i>when</i> ask about a finished point in time, so use the <b>past simple</b>: <i>When did you start?</i>",
+   "options": [
+    "did",
+    "have",
+    "were",
+    "had"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past simple",
+   "prompt": "Which sentence is correct?",
+   "options": [
+    "I sent the report last Friday.",
+    "I have sent the report last Friday.",
+    "I had sent the report last Friday.",
+    "I was sending the report last Friday."
+   ],
+   "explain": "<i>Last Friday</i> is a finished time, so the <b>past simple</b> is the only natural choice."
+  },
+  {
+   "type": "type",
+   "part": "Past simple",
+   "context": "She ___ (not / come) to the meeting because she was ill.",
+   "explain": "Negative past simple: <b>didn't</b> + base verb. Never <i>didn't came</i>.",
+   "answers": [
+    "didn't come",
+    "did not come"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Past continuous",
+   "context": "I ___ an email when the fire alarm went off.",
+   "explain": "The <b>past continuous</b> describes an action in progress when something else interrupted it.",
+   "options": [
+    "was writing",
+    "wrote",
+    "have written",
+    "had written"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past continuous",
+   "context": "While we ___ the figures, we noticed a mistake.",
+   "explain": "<i>While</i> + <b>past continuous</b> sets the background; the past simple gives the short event that happened during it.",
+   "options": [
+    "were checking",
+    "checked",
+    "have checked",
+    "had been check"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past continuous",
+   "context": "At 10 o'clock last night I ___ for my exam.",
+   "explain": "An action in progress at a specific moment in the past takes the <b>past continuous</b>.",
+   "options": [
+    "was studying",
+    "studied",
+    "have studied",
+    "study"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past perfect",
+   "context": "When I arrived at the station, the train ___.",
+   "explain": "The <b>past perfect</b> shows that one past action happened before another past action.",
+   "options": [
+    "had already left",
+    "already left",
+    "has already left",
+    "was already leaving"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past perfect",
+   "context": "She was nervous because she ___ a presentation in English before.",
+   "explain": "Looking back from a point in the past to her experience before it: <b>past perfect</b>.",
+   "options": [
+    "had never given",
+    "never gave",
+    "has never given",
+    "was never giving"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "type",
+   "part": "Past perfect",
+   "context": "By the time the client called, we ___ (already / send) the invoice.",
+   "explain": "<i>By the time</i> + past simple, then the <b>past perfect</b> for the earlier action.",
+   "answers": [
+    "had already sent"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "used to and would",
+   "context": "I ___ in Madrid, but now I live in London.",
+   "explain": "<b>Used to</b> + verb describes a past state or habit that is no longer true. <i>Would</i> can't be used for states like <i>live</i>.",
+   "options": [
+    "used to live",
+    "use to live",
+    "was used to living",
+    "would live"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "used to and would",
+   "context": "When I was a child, my grandmother ___ tell us stories every evening.",
+   "explain": "<b>Would</b> + verb can describe repeated past actions (not states), especially in stories.",
+   "options": [
+    "would",
+    "was used to",
+    "uses to",
+    "has"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "used to and would",
+   "prompt": "Which question is correct?",
+   "options": [
+    "Did you use to work in sales?",
+    "Did you used to work in sales?",
+    "Used you to work in sales?",
+    "Were you use to work in sales?"
+   ],
+   "explain": "After <i>did</i>, the verb goes back to its base form: <b>did you use to</b>."
+  },
+  {
+   "type": "mc",
+   "part": "had to",
+   "context": "Last week I ___ work late every evening to finish the project.",
+   "explain": "<i>Must</i> has no past form for obligation. Use <b>had to</b>.",
+   "options": [
+    "had to",
+    "must",
+    "must have",
+    "should"
+   ],
+   "prompt": "Choose the correct form.",
+   "note": "German <i>musste</i> tempts learners to use <i>must</i> for the past."
+  },
+  {
+   "type": "type",
+   "part": "Irregular verbs",
+   "context": "I ___ (leave) my laptop on the train this morning.",
+   "explain": "<i>leave – <b>left</b> – left</i>.",
+   "answers": [
+    "left"
+   ]
+  },
+  {
+   "type": "type",
+   "part": "Irregular verbs",
+   "context": "Sales ___ (rise) by 8% last quarter.",
+   "explain": "<i>rise – <b>rose</b> – risen</i>. Don't confuse it with <i>raise – raised</i>, which needs an object.",
+   "answers": [
+    "rose"
+   ]
+  },
+  {
+   "type": "mc",
+   "part": "Past passive",
+   "context": "The new office ___ in 2019.",
+   "explain": "The office didn't build itself, so use the <b>past passive</b>: <i>was</i> + past participle.",
+   "options": [
+    "was built",
+    "built",
+    "has built",
+    "was building"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past modals",
+   "context": "You ___ told me about the problem earlier. I could have helped.",
+   "explain": "<b>Should have</b> + past participle criticises something that didn't happen in the past.",
+   "options": [
+    "should have",
+    "must have",
+    "had",
+    "would"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past modals",
+   "context": "He ___ been very tired. He'd worked a 14-hour shift.",
+   "explain": "<b>Must have</b> + past participle is a logical conclusion about the past. Here <i>must</i> is about certainty, not obligation.",
+   "options": [
+    "must have",
+    "should have",
+    "had to",
+    "would"
+   ],
+   "prompt": "Choose the correct form."
+  },
+  {
+   "type": "mc",
+   "part": "Past modals",
+   "context": "If we had left earlier, we ___ the flight.",
+   "explain": "Third conditional: <i>if</i> + past perfect, <b>would have</b> + past participle, for an imagined past.",
+   "options": [
+    "wouldn't have missed",
+    "didn't miss",
+    "hadn't missed",
+    "won't have missed"
+   ],
+   "prompt": "Choose the correct form."
+  }
+ ]
+}

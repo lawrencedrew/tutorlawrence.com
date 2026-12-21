@@ -1,0 +1,214 @@
+{
+ "slug": "ielts-vocabulary",
+ "title": "IELTS vocabulary quiz: 15 questions for band 6.5 to 7",
+ "description": "A free IELTS vocabulary quiz: language for describing graphs in Writing Task 1, collocations and linking words for Task 2, and natural answers for Speaking, with explanations.",
+ "level": "B2–C1",
+ "topic": "IELTS",
+ "minutes": 6,
+ "intro": "The vocabulary that moves IELTS Writing and Speaking scores from band 6 to band 7: describing trends in Task 1, accurate collocations in Task 2 and natural answers in the Speaking test.",
+ "questions": [
+  {
+   "type": "mc",
+   "context": "The number of visitors ___ sharply between 2010 and 2015.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "rose",
+    "raised",
+    "arose",
+    "rised"
+   ],
+   "explain": "<b>Rise</b> (rose, risen) has no object. <i>Raise</i> needs an object: <i>they raised prices</i>.",
+   "part": "Writing Task 1"
+  },
+  {
+   "type": "mc",
+   "context": "Sales reached a ___ of 500 units in June.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "peak",
+    "climax",
+    "roof",
+    "pick"
+   ],
+   "explain": "The highest point on a graph is the <b>peak</b>: <i>reached a peak of</i>.",
+   "part": "Writing Task 1"
+  },
+  {
+   "type": "mc",
+   "context": "The figure remained ___ at around 20%.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "stable",
+    "steadily",
+    "constantly",
+    "stability"
+   ],
+   "explain": "After <i>remain</i> you need an adjective: <b>remained stable</b>.",
+   "part": "Writing Task 1"
+  },
+  {
+   "type": "mc",
+   "context": "There was a ___ decline in car ownership.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "gradual",
+    "gradually",
+    "graduate",
+    "grade"
+   ],
+   "explain": "Before a noun you need an adjective: <b>a gradual decline</b>. The adverb works with a verb: <i>declined gradually</i>.",
+   "part": "Writing Task 1"
+  },
+  {
+   "type": "mc",
+   "context": "The chart ___ the percentage of households with internet access.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "illustrates",
+    "explains about",
+    "tells",
+    "says about"
+   ],
+   "explain": "Charts <b>show</b> or <b>illustrate</b> data. <i>Explain about</i> and <i>say about</i> are not correct here.",
+   "part": "Writing Task 1"
+  },
+  {
+   "type": "mc",
+   "context": "This essay will discuss both views before ___ a conclusion.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "reaching",
+    "doing",
+    "getting",
+    "taking"
+   ],
+   "explain": "The collocation is <b>reach a conclusion</b> (or <i>draw/come to a conclusion</i>).",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "context": "Governments should ___ measures to reduce traffic.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "take",
+    "do",
+    "make",
+    "give"
+   ],
+   "explain": "The collocation is <b>take measures</b> (or <i>take steps</i>).",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which word means <i>harmful</i>?",
+   "options": [
+    "detrimental",
+    "beneficial",
+    "negligible",
+    "substantial"
+   ],
+   "explain": "<b>Detrimental</b> means harmful: <i>a detrimental effect on health</i>. <i>Negligible</i> means too small to matter.",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "context": "Online learning is becoming increasingly ___ among adults.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "prevalent",
+    "prevalence",
+    "prevail",
+    "prevalently"
+   ],
+   "explain": "After <i>becoming increasingly</i> you need an adjective: <b>prevalent</b> (= common, widespread).",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "context": "Many people prefer city life. ___, others value the peace of the countryside.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "Conversely",
+    "Furthermore",
+    "As a result",
+    "For instance"
+   ],
+   "explain": "<b>Conversely</b> introduces the opposite view. The others add, give a result or give an example.",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "context": "___ the high cost, many families still choose private schools.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "Despite",
+    "Although",
+    "However",
+    "Even though"
+   ],
+   "explain": "<b>Despite</b> is followed by a noun. <i>Although</i> and <i>even though</i> need a full clause: <i>although it costs a lot</i>.",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which word suits a formal Task 2 essay best?",
+   "options": [
+    "Children",
+    "Kids",
+    "Youngsters",
+    "Little ones"
+   ],
+   "explain": "<b>Children</b> is the neutral word for an essay. <i>Kids</i> and <i>little ones</i> are informal.",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "mc",
+   "context": "Examiner: <i>Do you enjoy reading?</i>",
+   "prompt": "Which answer would score best?",
+   "options": [
+    "I'm quite keen on it, especially crime novels. I usually read on the train.",
+    "Yes, I like reading very much because reading is good.",
+    "Reading is an activity which many people do in their free time.",
+    "Yes."
+   ],
+   "explain": "A good Speaking answer gives a direct reply, then a detail or example. Memorised general statements sound unnatural.",
+   "part": "Speaking"
+  },
+  {
+   "type": "mc",
+   "context": "The government should ___ more money in public transport.",
+   "prompt": "Choose the correct answer.",
+   "options": [
+    "invest",
+    "spend",
+    "pay",
+    "afford"
+   ],
+   "explain": "<b>Invest in</b> something. We <i>spend money on</i> something, so <i>spend… in</i> is wrong.",
+   "part": "Writing Task 2"
+  },
+  {
+   "type": "type",
+   "prompt": "Write the noun form of <i>decide</i>.",
+   "answers": [
+    "decision"
+   ],
+   "explain": "<b>Decide → decision</b>. Using a range of word forms is part of the Lexical Resource score.",
+   "part": "Word forms"
+  }
+ ],
+ "guides": [
+  {
+   "href": "/guides/ielts-for-uk-visas-which-test-and-which-score-you-need",
+   "title": "Minimum IELTS score for a UK work visa (2026 rules)"
+  },
+  {
+   "href": "/guides/how-to-go-from-band-6-5-to-7-in-ielts-writing",
+   "title": "How to go from band 6.5 to 7 in IELTS Writing"
+  },
+  {
+   "href": "/guides/ielts-band-score-calculator",
+   "title": "IELTS band score calculator"
+  }
+ ]
+}

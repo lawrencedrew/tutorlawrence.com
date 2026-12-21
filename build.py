@@ -25,6 +25,7 @@ NAV = [
     ("/exam-prep", "ECL exam prep"),
     ("/packages", "Packages"),
     ("/guides", "Guides"),
+    ("/quizzes", "Quizzes"),
     ("/about", "About"),
 ]
 
@@ -157,7 +158,7 @@ def render_jsonld(meta, path):
         "name": SITE["owner"],
         "jobTitle": "English tutor",
         "url": SITE["site_url"] + "/about",
-        "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg",
+        "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg?v=2",
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Goldsmiths, University of London"},
         "knowsLanguage": "en-GB",
         "sameAs": list(SITE.get("social", {}).values()),
@@ -168,7 +169,7 @@ def render_jsonld(meta, path):
         "name": SITE["site_name"],
         "url": SITE["site_url"] + "/",
         "email": SITE["email"],
-        "image": SITE["site_url"] + "/assets/img/share.png",
+        "image": SITE["site_url"] + "/assets/img/share.png?v=2",
         "founder": {"@id": tutor["@id"]},
         "areaServed": "Worldwide",
         "availableLanguage": ["en"],
@@ -201,9 +202,38 @@ def render_jsonld(meta, path):
             "mainEntityOfPage": url,
             "inLanguage": meta.get("lang", "en-GB"),
         })
+    if meta.get("type") == "quiz":
+        qz = meta["quiz"]
+        graph.append({
+            "@type": "Quiz",
+            "name": meta["heading"],
+            "description": meta["description"],
+            "url": url,
+            "educationalLevel": "CEFR " + qz["level"],
+            "about": {"@type": "Thing", "name": "English language: " + qz["topic"]},
+            "learningResourceType": "Quiz",
+            "educationalUse": "Self-assessment",
+            "timeRequired": f'PT{qz["minutes"]}M',
+            "isAccessibleForFree": True,
+            "inLanguage": "en-GB",
+            "author": {"@id": tutor["@id"]},
+            "publisher": {"@id": business["@id"]},
+            "datePublished": meta["published"],
+        })
+    if path == "/quizzes" and QUIZ_INDEX:
+        graph.append({
+            "@type": "ItemList",
+            "name": "Free English quizzes",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": SITE["site_url"] + "/quizzes/" + q["slug"], "name": q["title"]}
+                for i, q in enumerate(QUIZ_INDEX)
+            ],
+        })
     crumbs = None
     if path.startswith("/guides/"):
         crumbs = [("Home", "/"), ("Guides", "/guides"), (meta.get("heading", meta["title"]), path)]
+    elif path.startswith("/quizzes/"):
+        crumbs = [("Home", "/"), ("Quizzes", "/quizzes"), (meta.get("heading", meta["title"]), path)]
     elif re.match(r"^/(hu|pl|es|it|fr)/", path):
         lang = path.split("/")[1]
         crumbs = [("Home", "/"), (LANG_NAMES.get(lang, lang), "/" + lang), (meta.get("heading", meta["title"]), path)]
@@ -217,6 +247,182 @@ def render_jsonld(meta, path):
         })
     data = {"@context": "https://schema.org", "@graph": graph}
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>"
+
+
+QUIZ_TOPICS = ["Level test", "Grammar", "English for work", "Business idioms", "IELTS", "Everyday English"]
+
+
+QUIZ_INDEX = []
+
+
+def load_quizzes():
+    quizzes = []
+    for f in sorted((ROOT / "quizzes").glob("*.json")):
+        q = json.loads(f.read_text(encoding="utf-8"))
+        q.setdefault("published", "2026-12-20")
+        quizzes.append(q)
+    return quizzes
+
+
+def gap(text):
+    return re.sub(r"_{3,}", '<span class="gap" aria-label="gap">______</span>', text)
+
+
+def render_quiz_card(q):
+    return (f'<li class="guide-item quiz-item"><a href="/quizzes/{q["slug"]}"><span class="guide-title">{html.escape(re.sub(r": \d+ questions$", "", q["title"]))}</span>'
+            f'<span class="guide-summary">{len(q["questions"])} questions · about {q["minutes"]} minutes · level {html.escape(q["level"])}</span></a></li>')
+
+
+def render_quizzes_list(quizzes):
+    groups = {}
+    for q in quizzes:
+        if q["topic"] == "Level test":
+            continue  # featured at the top of the hub instead
+        groups.setdefault(q["topic"], []).append(q)
+    order = [t for t in QUIZ_TOPICS if t in groups] + [t for t in groups if t not in QUIZ_TOPICS]
+    return "".join(
+        f'<section class="guide-group" id="{slugify(t)}"><h2>{html.escape(t)}</h2><ul class="guide-list">'
+        + "".join(render_quiz_card(q) for q in groups[t]) + "</ul></section>" for t in order)
+
+
+def render_level_signup(ls):
+    e, f = ls["embed_id"], ls["form_id"]
+    return f"""
+        <div id="mlb2-{e}" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-{e} level-signup" hidden>
+          <div class="row-form">
+            <p class="level-signup-title">Get a free 4-week study plan for your level</p>
+            <p>One email with a week-by-week plan, using the free quizzes and guides on this site. Now and then you'll also get a short English tip. Unsubscribe any time.</p>
+            <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/{ls['account']}/forms/{f}/subscribe" data-code="" method="post" target="_blank">
+              <div class="signup-fields">
+                <div class="ml-field-group ml-field-name">
+                  <label for="lvl-name">First name</label>
+                  <input id="lvl-name" type="text" name="fields[name]" autocomplete="given-name">
+                </div>
+                <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                  <label for="lvl-email">Email</label>
+                  <input id="lvl-email" type="email" name="fields[email]" autocomplete="email" required aria-required="true">
+                </div>
+              </div>
+              <input type="hidden" name="fields[english_level]" value="" class="level-field">
+              <div class="ml-form-recaptcha ml-validate-required"><div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div></div>
+              <input type="hidden" name="ml-submit" value="1">
+              <input type="hidden" name="anticsrf" value="true">
+              <div class="ml-form-embedSubmit">
+                <button type="submit" class="button primary">Send me my plan</button>
+                <button disabled type="button" class="button loading" style="display:none">Sending…</button>
+              </div>
+              <p class="signup-small">When you click into this form, it loads Google reCAPTCHA to stop spam sign-ups and MailerLite to send you the plan. Both store a small amount of data on your device. Details: <a href="/privacy">privacy policy</a> and <a href="/cookies">cookies</a>.</p>
+            </form>
+          </div>
+          <div class="row-success" style="display:none" role="status">
+            <p class="level-signup-title">Check your inbox</p>
+            <p>I've sent you a short email to confirm your address. Click the button in it and your study plan will follow straight away. If it isn't there in a few minutes, look in your spam folder.</p>
+          </div>
+        </div>"""
+
+
+def render_quiz(q, quizzes):
+    import random
+    n = len(q["questions"])
+    rows, last_part = [], None
+    for i, item in enumerate(q["questions"]):
+        part = item.get("part")
+        head = f'<p class="q-part">{html.escape(part)}</p>' if part and part != last_part else ""
+        last_part = part or last_part
+        ctx = f'<p class="q-context">{gap(item["context"])}</p>' if item.get("context") else ""
+        prompt = f'<p class="q-prompt">{gap(item["prompt"])}</p>' if item.get("prompt") else ""
+        hint = f'<p class="q-hint">{html.escape(item["hint"])}</p>' if item.get("hint") else ""
+        note = f'<p class="q-note">{item["note"]}</p>' if item.get("note") else ""
+        if item["type"] == "mc":
+            opts = item["options"]
+            correct = item.get("answer", 0)
+            order = list(range(len(opts)))
+            if len(opts) > 2:
+                random.Random(f'{q["slug"]}-{i}').shuffle(order)
+            answer = order.index(correct)
+            body = (f'<div class="q-options" role="group" aria-label="Question {i + 1}">'
+                    + "".join(f'<button type="button" class="q-opt" data-i="{k}">{opts[o]}</button>' for k, o in enumerate(order))
+                    + "</div>")
+            attrs = f'data-type="mc" data-answer="{answer}"'
+            answer_line = ""
+        else:
+            answers = html.escape(json.dumps(item["answers"], ensure_ascii=False), quote=True)
+            exact = ' data-exact="1"' if item.get("exact") else ""
+            label = html.escape(item.get("prompt") or "Type your answer")
+            body = (f'<form class="q-type" data-answers="{answers}"{exact}>'
+                    f'<input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="{label}" placeholder="Type your answer">'
+                    f'<button type="submit" class="button button-small">Check</button></form>')
+            attrs = 'data-type="type"'
+            answer_line = '<p class="q-answer" hidden></p>'
+        rows.append(
+            f'<li class="q" {attrs}>{head}<div class="q-card"><span class="q-num">{i + 1}</span><div class="q-body">'
+            f'{ctx}{prompt}{hint}{body}'
+            f'<div class="q-feedback" hidden><p class="q-verdict" aria-live="polite"></p>{answer_line}'
+            f'<p class="q-explain">{item["explain"]}</p>{note}</div></div></div></li>')
+    level_box = ""
+    ls = SITE.get("level_signup", {})
+    if q.get("bands") and ls.get("embed_id") and ls.get("form_id"):
+        level_box = render_level_signup(ls)
+    bands = ""
+    if q.get("bands"):
+        bands = ' data-bands="' + html.escape(json.dumps(q["bands"], ensure_ascii=False), quote=True) + '"'
+    others = [o for o in quizzes if o["slug"] != q["slug"]]
+    others.sort(key=lambda o: (o["topic"] != q["topic"], o["title"]))
+    more = "".join(render_quiz_card(o) for o in others[:4])
+    guides = ""
+    if q.get("guides"):
+        guides = ('<section class="band-sheet"><div class="wrap prose"><h2>Read more in the free guides</h2><ul>'
+                  + "".join(f'<li><a href="{html.escape(g["href"])}">{html.escape(g["title"])}</a></li>' for g in q["guides"])
+                  + "</ul></div></section>\n\n")
+    return f"""
+<section class="hero page-hero">
+  <div class="wrap">
+    <p class="crumbs"><a href="/quizzes">Free English quizzes</a> · {html.escape(q["topic"])}</p>
+    <h1>{html.escape(q["title"])}</h1>
+    <p class="lead">{q["intro"]}</p>
+    <p class="quiz-meta">{n} questions · about {q["minutes"]} minutes · level {html.escape(q["level"])} · free, no sign-up</p>
+  </div>
+</section>
+
+<section class="band-sheet">
+  <div class="wrap">
+    <div class="quiz" data-quiz="{q["slug"]}"{bands}>
+      <div class="quiz-bar">
+        <span class="quiz-count">0 of {n} answered</span><span class="quiz-score">Score 0</span>
+        <span class="quiz-track" aria-hidden="true"><i></i><b></b></span>
+      </div>
+      <noscript><p class="quiz-noscript">Turn on JavaScript in your browser to check your answers.</p></noscript>
+      <ol class="quiz-list">{"".join(rows)}</ol>
+      <div class="quiz-result" hidden>
+        <p class="quiz-result-label">Your score</p>
+        <p class="quiz-result-score"></p>
+        <p class="quiz-result-level" hidden></p>
+        <p class="quiz-result-msg"></p>{level_box}
+        <p class="actions"><button type="button" class="button" data-act="missed">Practise the ones I missed</button>
+        <button type="button" class="button button-ghost" data-act="again">Start again</button></p>
+        <p class="quiz-result-cta">Want to fix these for good? In a free {{{{call_minutes}}}}-minute call we can look at where your English needs work. <a href="{{{{booking}}}}" data-booking="quiz-{q["slug"]}">Book a free call</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{guides}<section class="band">
+  <div class="wrap">
+    <h2>More quizzes</h2>
+    <ul class="guide-list">{more}</ul>
+    <p class="more-link"><a href="/quizzes">All free English quizzes</a></p>
+  </div>
+</section>
+
+<section class="band-ink closing">
+  <div class="wrap">
+    <h2>Want lessons built around your own English?</h2>
+    <p>I write quizzes like this for each student, based on the mistakes they actually make. Start with a free {{{{call_minutes}}}}-minute call.</p>
+    <p class="actions"><a class="button" href="{{{{booking}}}}" data-booking="quiz-footer">Book a free call</a></p>
+  </div>
+</section>
+<script src="/assets/js/quiz.js?v={{{{version}}}}" defer></script>
+"""
 
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
@@ -242,12 +448,43 @@ def add_byline(content, meta):
     return content[:m.end()] + "\n    " + line + content[m.end():]
 
 
+QUIZ_FOR_GUIDE = [
+    ("ielts", "ielts-vocabulary"),
+    ("interview", "job-interview-english"),
+    ("email", "business-email-english"),
+    ("idiom", "business-idioms-in-context"),
+    ("phrasal", "phrasal-verbs-for-work"),
+    ("british", "british-vs-american-english"),
+    ("american", "british-vs-american-english"),
+    ("tense", "present-perfect-or-past-simple"),
+    ("grammar", "c1-grammar-and-vocabulary"),
+    ("ecl", "c1-grammar-and-vocabulary"),
+    ("travel", "travel-english"),
+]
+
+
+def add_quiz_link(content, meta, path, quizzes):
+    """Point every English guide at a matching quiz and the level test."""
+    if meta.get("type") != "guide" or meta.get("lang", "en") != "en" or '<aside class="guide-cta">' not in content:
+        return content
+    by_slug = {q["slug"]: q for q in quizzes}
+    slug = next((s for k, s in QUIZ_FOR_GUIDE if k in path and s in by_slug), "business-english-essentials")
+    q = by_slug.get(slug)
+    if not q:
+        return content
+    name = html.escape(re.sub(r": \d+ questions$|,? ?\d+-question quiz$", "", q["title"]))
+    block = (f'<aside class="guide-quiz"><p><strong>Test yourself:</strong> <a href="/quizzes/{slug}">{name}</a>, '
+             f'{len(q["questions"])} questions with instant answers.</p>'
+             f'<p>Not sure of your level? Try the <a href="/quizzes/english-level-test">free English level test</a>.</p></aside>\n\n    ')
+    return content.replace('<aside class="guide-cta">', block + '<aside class="guide-cta">', 1)
+
+
 def share_image(rel):
     """A page's own share picture if one has been made, otherwise the site's."""
     slug = rel.replace("/", "--")
     if (SRC / "static" / "og" / f"{slug}.jpg").exists():
         return f"{SITE['site_url']}/og/{slug}.jpg"
-    return f"{SITE['site_url']}/assets/img/share.png"
+    return f"{SITE['site_url']}/assets/img/share.png?v=2"
 
 
 def render_nav(current):
@@ -294,6 +531,7 @@ def main():
 
     css = (OUT / "assets/css/site.css").read_bytes()
     js = (OUT / "assets/js/site.js").read_bytes()
+    js += (OUT / "assets/js/quiz.js").read_bytes()
     version = hashlib.sha1(css + js).hexdigest()[:8]
 
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
@@ -312,6 +550,16 @@ def main():
         else:
             path = "/" + rel
         pages.append({"meta": meta, "body": raw[m.end():], "rel": rel, "path": path})
+
+    quizzes = load_quizzes()
+    QUIZ_INDEX[:] = quizzes
+    for q in quizzes:
+        pages.append({
+            "meta": {"title": f'{q["title"]} | Tutor Lawrence', "description": q["description"], "type": "quiz",
+                     "heading": q["title"], "published": q["published"], "lang": "en",
+                     "quiz": {"level": q["level"], "minutes": q["minutes"], "topic": q["topic"], "count": len(q["questions"])}},
+            "body": render_quiz(q, quizzes), "rel": f'quizzes/{q["slug"]}', "path": f'/quizzes/{q["slug"]}',
+        })
 
     guides = sorted(
         (p for p in pages if p["meta"].get("type") == "guide" and not p["meta"].get("draft")),
@@ -336,23 +584,35 @@ def main():
             "jsonld": render_jsonld(meta, path),
             "share_image": share_image(p["rel"]),
             "guides_list": render_guides_list(guides),
+            "quizzes_list": render_quizzes_list(quizzes),
+            "quiz_count": str(len(quizzes)),
             "lang_list": render_lang_list(pages, meta.get("lang", "en"), path),
         }
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
-        content = add_byline(fill(p["body"], extra), meta)
-        if 'ml-subscribe-form-48738236' in content:
-            # The form's third-party scripts (Google reCAPTCHA, MailerLite) load only
-            # once a visitor starts using the form, so reading a page stores nothing
-            # on their device. See /cookies.
+        content = add_quiz_link(add_byline(fill(p["body"], extra), meta), meta, path, quizzes)
+        # The forms' third-party scripts (Google reCAPTCHA, MailerLite) load only
+        # once a visitor starts using a form, so reading a page stores nothing
+        # on their device. See /cookies.
+        forms = [("48738236", "204499188840399998")]
+        ls = SITE.get("level_signup", {})
+        if ls.get("embed_id") and ls.get("form_id"):
+            forms.append((ls["embed_id"], ls["form_id"]))
+        forms = [(e, f) for e, f in forms if f"ml-subscribe-form-{e}" in content]
+        if forms:
+            succ = "".join(
+                f'function ml_webform_success_{e}(){{var $=ml_jQuery||jQuery;'
+                f'$(".ml-subscribe-form-{e} .row-success").show();$(".ml-subscribe-form-{e} .row-form").hide();}}\n'
+                for e, f in forms)
+            takel = "".join(f'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/{f}/takel").catch(function(){{}});' for e, f in forms)
+            sel = ",".join(f".ml-subscribe-form-{e} form" for e, f in forms)
             extra["signup_scripts"] = (
-                '<script>function ml_webform_success_48738236(){var $=ml_jQuery||jQuery;'
-                '$(".ml-subscribe-form-48738236 .row-success").show();$(".ml-subscribe-form-48738236 .row-form").hide();}\n'
+                '<script>' + succ +
                 '(function(){var done=false;function load(){if(done)return;done=true;'
                 '["https://www.google.com/recaptcha/api.js","https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"]'
                 '.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=true;document.body.appendChild(s);});'
-                'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/204499188840399998/takel").catch(function(){});}'
-                'document.querySelectorAll(".ml-subscribe-form-48738236 form").forEach(function(f){'
+                + takel + '}'
+                f'document.querySelectorAll("{sel}").forEach(function(f){{'
                 '["focusin","pointerdown"].forEach(function(e){f.addEventListener(e,load,{once:true});});'
                 'f.addEventListener("submit",function(ev){if(!window.grecaptcha){ev.preventDefault();load();}});});})();</script>\n'
             )
@@ -375,6 +635,48 @@ def main():
         f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
         encoding="utf-8",
     )
+    # A plain summary for AI assistants and other tools (llmstxt.org format).
+    pk = SITE["packages"]
+    lines = [
+        f"# {SITE['site_name']}",
+        "",
+        f"> One-to-one online English lessons with {SITE['owner']}, a British tutor teaching from England: "
+        "Business English, job interview English, IELTS (including IELTS for UKVI), ECL C1 and B2 exam preparation, "
+        f"and conversational English. {SITE['lessons']} lessons taught. Every lesson is with Lawrence; no agency.",
+        "",
+        f"- Lessons: one-to-one by video, {SITE['lesson_minutes']} minutes, evenings and weekends available (UK time), written corrections after every lesson.",
+        "- Best for adults from intermediate level (B1) upwards who use English at work or need an exam score.",
+        f"- Start with a free {SITE['call_minutes']}-minute call: {SITE['booking_url']}",
+        f"- Contact: {SITE['email']}",
+        "",
+        "## Packages (fixed prices in GBP, no subscription)",
+        "",
+    ]
+    for key in ["starter", "conversation", "business", "interview", "ielts", "ecl"]:
+        lines.append(f"- {pk[key]['name']}: {price(pk[key]['price'])}, {pk[key]['length']}. {SITE['site_url']}{pk[key]['page']}")
+    lines += [
+        "",
+        "## Key pages",
+        "",
+        f"- [At a glance]({SITE['site_url']}/at-a-glance): facts, prices and how lessons work",
+        f"- [Business English]({SITE['site_url']}/business-english)",
+        f"- [IELTS preparation]({SITE['site_url']}/ielts)",
+        f"- [ECL exam preparation]({SITE['site_url']}/exam-prep)",
+        f"- [Conversational English]({SITE['site_url']}/conversational-english)",
+        f"- [English training for teams]({SITE['site_url']}/english-training-for-teams): employer-paid lessons, invoices, no VAT",
+        f"- [Packages and prices]({SITE['site_url']}/packages)",
+        f"- [Free English quizzes]({SITE['site_url']}/quizzes), including a [free English level test]({SITE['site_url']}/quizzes/english-level-test)",
+        f"- [Free guides]({SITE['site_url']}/guides) on work emails, meetings, interviews, IELTS and the ECL",
+        f"- [About Lawrence]({SITE['site_url']}/about)",
+        f"- [Reviews on Trustpilot]({SITE['social']['trustpilot']})",
+        "",
+        "## Notes",
+        "",
+        "- Independent tutor, not affiliated with IELTS or the ECL Examination Centre.",
+        "- Lessons are taught in English; overview pages exist in Hungarian, Polish, Spanish, Italian, French, Chinese and Arabic, and for learners in India.",
+        "",
+    ]
+    (OUT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     (OUT / "robots.txt").write_text(
         f"User-agent: *\nAllow: /\n\nSitemap: {SITE['site_url']}/sitemap.xml\n", encoding="utf-8"
     )
