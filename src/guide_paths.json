@@ -5,7 +5,7 @@
     ["Reading", ["ielts-reading-how-to-finish-in-60-minutes", "ielts-reading-true-false-not-given-explained", "ielts-reading-matching-headings"]],
     ["Writing", ["how-ielts-writing-is-marked-the-four-criteria-in-plain", "ielts-writing-task-1-academic-describing-graphs-clearly", "ielts-general-training-letter-formal-semi-formal-and", "ielts-writing-task-2-a-structure-that-works-for-any-question", "ielts-writing-task-2-sample-essay-with-corrections", "linking-words-for-ielts-that-examiners-actually-reward", "ten-ielts-writing-mistakes-i-mark-every-week", "how-to-go-from-band-6-5-to-7-in-ielts-writing"]],
     ["Speaking", ["ielts-speaking-part-1-common-questions-and-how-to-answer", "ielts-speaking-part-2", "ielts-speaking-part-3-answering-abstract-questions", "ielts-speaking-pronunciation-and-what-the-examiner-listens", "ielts-speaking-memorised-answers"]],
-    ["UK visas, settlement and citizenship", ["ielts-for-uk-visas-which-test-and-which-score-you-need", "ielts-life-skills-b1-for-settlement-and-citizenship"]]
+    ["UK visas, settlement and citizenship", ["ielts-for-uk-visas-which-test-and-which-score-you-need", "b2-english-for-uk-settlement", "ielts-life-skills-b1-for-settlement-and-citizenship"]]
   ]},
   "ECL exam": {"name": "ECL", "hub": "/guides/ecl-guide", "service": ["/exam-prep", "ECL course and price"], "sections": [
     ["About the exam", ["ecl-c1-exam-format", "ecl-b2-english-exam-what-each-paper-tests", "is-the-ecl-exam-accepted-for-university-and-work", "ecl-vs-ielts-vs-cambridge-which-english-exam-should-you-take", "a-five-week-ecl-c1-study-plan", "common-mistakes-that-cost-points-in-the-ecl-exam"]],
