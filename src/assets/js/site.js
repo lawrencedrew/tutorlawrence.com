@@ -42,4 +42,36 @@
     var first = block.querySelector('[role="tabpanel"]:not([hidden])');
     if (first) first.classList.add("play");
   });
+
+  // Guides: the contents list is open beside the text on wide screens.
+  var toc = document.querySelector("details.toc");
+  if (toc && window.matchMedia("(min-width: 64rem)").matches) toc.open = true;
+
+  // Guides index: filter the list as you type.
+  var search = document.querySelector(".guide-search");
+  if (search) {
+    var q = search.querySelector("input");
+    var count = search.querySelector(".guide-search-count");
+    var groups = document.querySelectorAll(".guide-group");
+    search.hidden = false;
+    q.addEventListener("input", function () {
+      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var total = 0;
+      groups.forEach(function (g) {
+        var topic = g.querySelector("h2").textContent.toLowerCase();
+        var shown = 0;
+        g.querySelectorAll(".guide-item").forEach(function (item) {
+          var text = topic + " " + item.textContent.toLowerCase();
+          var ok = words.every(function (w) { return text.indexOf(w) !== -1; });
+          item.hidden = !ok;
+          if (ok) shown++;
+        });
+        g.hidden = shown === 0;
+        total += shown;
+      });
+      count.textContent = !words.length ? "" : total === 0
+        ? "No guide matches that yet. Try a shorter word."
+        : total + (total === 1 ? " guide" : " guides");
+    });
+  }
 })();

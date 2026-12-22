@@ -1,0 +1,41 @@
+{
+  "IELTS": {"name": "IELTS", "hub": "/guides/ielts-guide", "service": ["/ielts", "IELTS lessons and price"], "sections": [
+    ["About the test", ["ielts-test-format-and-what-to-expect-on-the-day", "ielts-academic-vs-general-training-which-one-do-you-need", "ielts-band-score-calculator", "how-long-does-it-take-to-raise-your-ielts-score-by-one-band", "a-four-week-ielts-study-plan-for-working-professionals", "ielts-one-skill-retake-explained"]],
+    ["Listening", ["ielts-listening-how-to-avoid-losing-easy-marks"]],
+    ["Reading", ["ielts-reading-how-to-finish-in-60-minutes", "ielts-reading-true-false-not-given-explained", "ielts-reading-matching-headings"]],
+    ["Writing", ["how-ielts-writing-is-marked-the-four-criteria-in-plain", "ielts-writing-task-1-academic-describing-graphs-clearly", "ielts-general-training-letter-formal-semi-formal-and", "ielts-writing-task-2-a-structure-that-works-for-any-question", "ielts-writing-task-2-sample-essay-with-corrections", "linking-words-for-ielts-that-examiners-actually-reward", "ten-ielts-writing-mistakes-i-mark-every-week", "how-to-go-from-band-6-5-to-7-in-ielts-writing"]],
+    ["Speaking", ["ielts-speaking-part-1-common-questions-and-how-to-answer", "ielts-speaking-part-2", "ielts-speaking-part-3-answering-abstract-questions", "ielts-speaking-pronunciation-and-what-the-examiner-listens", "ielts-speaking-memorised-answers"]],
+    ["UK visas, settlement and citizenship", ["ielts-for-uk-visas-which-test-and-which-score-you-need", "ielts-life-skills-b1-for-settlement-and-citizenship"]]
+  ]},
+  "ECL exam": {"name": "ECL", "hub": "/guides/ecl-guide", "service": ["/exam-prep", "ECL course and price"], "sections": [
+    ["About the exam", ["ecl-c1-exam-format", "ecl-b2-english-exam-what-each-paper-tests", "is-the-ecl-exam-accepted-for-university-and-work", "ecl-vs-ielts-vs-cambridge-which-english-exam-should-you-take", "a-five-week-ecl-c1-study-plan", "common-mistakes-that-cost-points-in-the-ecl-exam"]],
+    ["Reading", ["ecl-c1-reading-strategies-for-the-gap-fill-and-matching"]],
+    ["Writing", ["ecl-writing-tasks-how-they-are-marked-and-how-to-score", "ecl-c1-sample-letter-and-essay-marked"]],
+    ["Listening", ["ecl-listening-how-to-prepare-in-five-weeks"]],
+    ["Speaking", ["how-to-pass-the-ecl-c1-speaking-exam", "ecl-c1-speaking-topics-and-sample-answers"]]
+  ]},
+  "Business emails": {"name": "work email", "hub": "/guides/work-emails-guide", "service": ["/business-english", "Business English lessons"], "sections": [
+    ["The basics", ["how-to-write-a-professional-email-in-english", "opening-and-closing-lines-for-english-emails", "short-email-templates-for-the-ten-situations-you-meet-every", "how-to-write-a-clear-meeting-summary-email", "out-of-office-messages-in-english-templates"]],
+    ["Asking and chasing", ["how-to-ask-for-something-by-a-deadline-politely", "how-to-follow-up-on-an-email-without-sounding-rude", "how-to-chase-an-unpaid-invoice-in-english"]],
+    ["Difficult messages", ["how-to-say-no-politely-in-a-business-email", "how-to-apologise-for-a-mistake-in-a-work-email", "how-to-email-your-manager-about-an-absence-from-work", "writing-a-complaint-email-that-gets-results"]],
+    ["Tone and style", ["email-phrases-that-sound-translated", "british-vs-american-email-style-what-changes"]]
+  ]},
+  "Job interviews": {"name": "job interview", "hub": "/guides/job-interviews-guide", "service": ["/business-english", "Business English lessons"], "sections": [
+    ["Your CV and cover letter", ["your-cv-in-english-words-that-sound-stronger", "writing-a-cover-letter-in-english-for-a-uk-employer"]],
+    ["Answering the questions", ["common-job-interview-questions-in-english", "how-to-answer-tell-me-about-yourself-in-english", "how-to-describe-your-job-and-responsibilities-in-english", "the-star-method-for-interview-answers-with-examples", "answering-what-is-your-biggest-weakness-in-english", "how-to-talk-about-your-salary-expectations-in-english"]],
+    ["On the day", ["interview-phrases-for-buying-time-to-think", "video-interviews-in-english-how-to-prepare", "questions-to-ask-at-the-end-of-an-interview"]]
+  ]},
+  "Meetings and speaking at work": {"name": "meetings and speaking", "hub": "/guides#meetings-and-speaking-at-work", "service": ["/business-english", "Business English lessons"], "sections": [
+    ["In meetings", ["how-to-run-a-meeting-in-english-phrases-for-each-stage", "small-talk-before-meetings-what-to-say-and-what-to-avoid", "interrupt-politely-in-meetings", "how-to-disagree-politely-in-english", "negotiation-phrases-in-english"]],
+    ["Following the conversation", ["understanding-fast-english-in-meetings", "how-to-ask-someone-to-repeat-or-slow-down-naturally", "phone-and-video-calls-phrases-for-when-the-line-is-bad", "understanding-british-understatement-at-work"]],
+    ["Presentations and feedback", ["how-to-give-a-presentation-in-english-without-reading-your", "handling-questions-after-a-presentation", "how-to-give-feedback-to-a-colleague-in-english", "how-to-explain-a-delay-or-a-problem-to-your-manager"]]
+  ]},
+  "Common mistakes": {"name": "common mistakes", "hub": "/guides#common-mistakes", "service": ["/conversational-english", "Conversational English lessons"], "sections": [
+    ["Grammar", ["i-am-agree-and-other-mistakes-even-advanced-speakers-make", "present-perfect-when-british-speakers-actually-use-it", "since-or-for-talking-about-how-long", "make-or-do-the-rule-and-the-exceptions", "prepositions-in-business-english-in-on-and-at", "countable-and-uncountable-information-advice-feedback", "phrasal-verbs-you-will-hear-in-every-meeting", "how-to-sound-less-direct-and-less-rude-in-english"]],
+    ["Mistakes by first language", ["common-mistakes-hungarian-speakers-make-in-english", "false-friends-for-polish-speakers-at-work", "false-friends-for-spanish-speakers-at-work", "false-friends-for-italian-speakers-at-work", "false-friends-for-french-speakers-at-work"]]
+  ]},
+  "Vocabulary and pronunciation": {"name": "vocabulary and pronunciation", "hub": "/guides#vocabulary-and-pronunciation", "service": ["/conversational-english", "Conversational English lessons"], "sections": [
+    ["Pronunciation", ["word-stress-why-native-speakers-misunderstand-you", "sounding-natural-contractions-and-linking-in-spoken-english", "words-that-are-pronounced-differently-from-how-they-look"]],
+    ["Building your English", ["from-knowing-a-word-to-using-it-active-vocabulary", "british-workplace-phrases-and-what-they-really-mean", "how-to-learn-english-with-podcasts-if-you-have-a-full-time", "how-to-keep-improving-your-english-after-b2", "is-an-online-english-tutor-worth-it-an-honest-answer"]]
+  ]}
+}

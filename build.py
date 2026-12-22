@@ -121,6 +121,9 @@ def render_guides_list(guides):
         groups.setdefault(g["meta"].get("topic", "More guides"), []).append(g)
     order = [t for t in TOPIC_ORDER if t in groups] + [t for t in groups if t not in TOPIC_ORDER]
     out = []
+    out.append('<div class="guide-search" hidden><label for="guide-q">Search the guides</label>'
+               '<input type="search" id="guide-q" placeholder="Try: reading, visa, apologise" autocomplete="off">'
+               '<p class="guide-search-count" role="status"></p></div>')
     if len(order) > 1:
         out.append('<nav class="topic-nav" aria-label="Guide topics"><ul>' + "".join(
             f'<li><a href="#{slugify(t)}">{html.escape(t)}</a></li>' for t in order) + "</ul></nav>")
@@ -129,7 +132,10 @@ def render_guides_list(guides):
         lis = "".join(
             f'<li class="guide-item"><a href="{g["path"]}"><span class="guide-title">{html.escape(g["meta"]["heading"])}</span>'
             f'<span class="guide-summary">{html.escape(g["meta"]["description"])}</span></a></li>' for g in items)
-        out.append(f'<section class="guide-group" id="{slugify(t)}"><h2>{html.escape(t)}</h2><ul class="guide-list">{lis}</ul></section>')
+        gp = GUIDE_PATHS.get(t)
+        start = (f'<p class="guide-start"><a href="{gp["hub"]}">New to this? Start with {hub_label(gp).lower().replace("ielts", "IELTS").replace("ecl ", "ECL ")}, in order</a></p>'
+                 if gp and "#" not in gp["hub"] else "")
+        out.append(f'<section class="guide-group" id="{slugify(t)}"><h2>{html.escape(t)}</h2>{start}<ul class="guide-list">{lis}</ul></section>')
     return "".join(out)
 
 
@@ -249,6 +255,9 @@ def render_jsonld(meta, path):
     crumbs = None
     if path.startswith("/guides/"):
         crumbs = [("Home", "/"), ("Guides", "/guides"), (meta.get("heading", meta["title"]), path)]
+        gp = GUIDE_PATHS.get(meta.get("topic"))
+        if gp and meta.get("type") == "guide" and "#" not in gp["hub"]:
+            crumbs.insert(2, (hub_label(gp), gp["hub"]))
     elif path.startswith("/quizzes/"):
         crumbs = [("Home", "/"), ("Quizzes", "/quizzes"), (meta.get("heading", meta["title"]), path)]
     elif re.match(r"^/(hu|pl|es|it|fr)/", path):
@@ -465,6 +474,103 @@ def add_byline(content, meta):
     return content[:m.end()] + "\n    " + line + content[m.end():]
 
 
+# ---------- Guide navigation: contents list, topic crumbs, next guide ----------
+
+GUIDE_PATHS = json.loads((SRC / "guide_paths.json").read_text(encoding="utf-8"))
+
+
+def check_guide_paths(guides):
+    """Every English guide must sit in exactly one path, and every path entry must exist."""
+    have = {g["path"].rsplit("/", 1)[1]: g["meta"].get("topic") for g in guides if g["meta"].get("lang", "en") == "en"}
+    seen = {}
+    for topic, p in GUIDE_PATHS.items():
+        for _, slugs in p["sections"]:
+            for s in slugs:
+                if s in seen:
+                    raise SystemExit(f"guide_paths.json: {s} listed twice")
+                if have.get(s) != topic:
+                    raise SystemExit(f"guide_paths.json: {s} is not a guide with topic {topic!r}")
+                seen[s] = topic
+    missing = sorted(set(have) - set(seen))
+    if missing:
+        raise SystemExit(f"guide_paths.json: guides missing from a path: {missing}")
+
+
+def hub_label(p):
+    return f'All {p["name"]} guides'
+
+
+def add_guide_nav(content, meta, path, by_path):
+    """Contents list, crumb to the topic's hub, and where to read next."""
+    kind = meta.get("type")
+    if kind not in ("guide", "hub") or not path.startswith("/guides/"):
+        return content
+    m = re.search(r'(<section class="band-sheet">\s*)<div class="wrap prose">\n(.*?)\n  </div>\n</section>', content, re.S)
+    if not m:
+        raise SystemExit(f"{path}: guide body not in the expected layout")
+    body, toc, used = m.group(2), [], set()
+
+    def head(h):
+        text = re.sub(r"<[^>]+>", "", h.group(2))
+        base = slugify(html.unescape(text)) or "part"
+        sid, n = base, 2
+        while sid in used:
+            sid, n = f"{base}-{n}", n + 1
+        used.add(sid)
+        toc.append((sid, text))
+        return f'<h2 id="{sid}"{h.group(1)}>{h.group(2)}</h2>'
+
+    body = re.sub(r"<h2((?: [^>]*)?)>(.*?)</h2>", head, body, flags=re.S)
+    if len(toc) >= 3:
+        lis = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc)
+        aside = (f'<details class="toc"><summary>On this page</summary><nav aria-label="On this page"><ul>{lis}</ul></nav></details>')
+        new = f'{m.group(1)}<div class="wrap with-toc">\n    {aside}\n    <div class="prose">\n{body}\n    </div>\n  </div>\n</section>'
+    else:
+        new = f'{m.group(1)}<div class="wrap prose">\n{body}\n  </div>\n</section>'
+    p = GUIDE_PATHS.get(meta.get("topic"))
+    after = ""
+    if kind == "guide" and p:
+        slug = path.rsplit("/", 1)[1]
+        flat = [(sec, s) for sec, slugs in p["sections"] for s in slugs]
+        i = next(k for k, (_, s) in enumerate(flat) if s == slug)
+        sec = flat[i][0]
+
+        def link(s):
+            return f'<a href="/guides/{s}">{html.escape(by_path["/guides/" + s]["heading"])}</a>'
+
+        out = ['<section class="band guide-path" aria-label="More guides"><div class="wrap">']
+        if i + 1 < len(flat):
+            nsec, nslug = flat[i + 1]
+            nm = by_path["/guides/" + nslug]
+            out.append(f'<a class="next-guide" href="/guides/{nslug}"><span class="next-label">Read next</span>'
+                       f'<span class="next-title">{html.escape(nm["heading"])}</span>'
+                       f'<span class="next-text">{html.escape(nm["description"])}</span></a>')
+        else:
+            out.append(f'<a class="next-guide" href="{p["hub"]}"><span class="next-label">You have reached the last guide in this topic</span>'
+                       f'<span class="next-title">{hub_label(p)}</span></a>')
+        nxt = flat[i + 1][1] if i + 1 < len(flat) else None
+        same = [s for c, s in flat if c == sec and s not in (slug, nxt)]
+        cols = []
+        if same:
+            cols.append(f'<div><h2>{html.escape(p["name"] + " " + sec if sec in ("Listening", "Reading", "Writing", "Speaking") else sec)}</h2><ul>'
+                        + "".join(f"<li>{link(s)}</li>" for s in same) + "</ul></div>")
+        secs = []
+        for c, slugs in p["sections"]:
+            if c == sec:
+                continue
+            href = f'{p["hub"]}#{slugify(c)}' if "#" not in p["hub"] else "/guides/" + slugs[0]
+            secs.append(f'<li><a href="{href}">{html.escape(c)}</a></li>')
+        cols.append(f'<div><h2>The rest of this topic</h2><ul>{"".join(secs)}<li><a href="{p["hub"]}">{hub_label(p)}</a></li>'
+                    f'<li><a href="{p["service"][0]}">{html.escape(p["service"][1])}</a></li></ul></div>')
+        out.append(f'<div class="guide-path-cols">{"".join(cols)}</div></div></section>')
+        after = "\n\n" + "".join(out)
+        content = content.replace('<p class="crumb"><a href="/guides">Guides</a></p>',
+                                  f'<p class="crumb"><a href="/guides">Guides</a> <span aria-hidden="true">/</span> <a href="{p["hub"]}">{hub_label(p)}</a></p>', 1)
+        m2 = content.index(m.group(0))
+        return content[:m2] + new + after + content[m2 + len(m.group(0)):]
+    return content.replace(m.group(0), new, 1)
+
+
 QUIZ_FOR_GUIDE = [
     ("ielts", "ielts-vocabulary"),
     ("interview", "job-interview-english"),
@@ -584,6 +690,9 @@ def main():
         key=lambda p: p["meta"]["published"], reverse=True,
     )
 
+    check_guide_paths(guides)
+    by_path = {p["path"]: p["meta"] for p in pages}
+
     sitemap = []
     for p in pages:
         meta, path = p["meta"], p["path"]
@@ -609,6 +718,7 @@ def main():
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = add_quiz_link(add_byline(fill(p["body"], extra), meta), meta, path, quizzes)
+        content = add_guide_nav(content, meta, path, by_path)
         # The forms' third-party scripts (Google reCAPTCHA, MailerLite) load only
         # once a visitor starts using a form, so reading a page stores nothing
         # on their device. See /cookies.
