@@ -86,7 +86,7 @@ def render_reviews(keys):
     invite = f' Had lessons with me? <a href="{html.escape(tp)}">Leave a review on Trustpilot</a>.' if tp else ""
     return (
         '<div class="reviews">' + "".join(items)
-        + '</div><p class="reviews-note">From reviews my students left on Preply, quoted in their own words.'
+        + "</div><p class=\"reviews-note\">These three reviews were left on Preply and are quoted in the students' own words."
         + invite + '</p>'
     )
 
