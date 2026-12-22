@@ -91,6 +91,23 @@ def render_reviews(keys):
     )
 
 
+def render_trustpilot(key):
+    """One Trustpilot review, quoted in full and linked to the original."""
+    r = SITE["trustpilot_reviews"][key]
+    n = r["stars"]
+    paras = "".join(f"<p>{html.escape(t)}</p>" for t in r["text"])
+    return (
+        '<figure class="tp-review">'
+        f'<div class="tp-head"><p class="tp-stars"><span aria-hidden="true">{"★" * n}{"☆" * (5 - n)}</span> {n} out of 5</p>'
+        f'<h3>{html.escape(r["title"])}</h3>'
+        f'<figcaption><span class="review-name">{html.escape(r["name"])}</span> '
+        f'<span class="review-meta">{html.escape(r["date"])}</span> '
+        f'<a href="{html.escape(r["url"])}">Read it on Trustpilot</a></figcaption></div>'
+        f'<blockquote cite="{html.escape(r["url"])}">{paras}</blockquote>'
+        '</figure>'
+    )
+
+
 TOPIC_ORDER = ["Business emails", "Meetings and speaking at work", "Job interviews", "IELTS", "ECL exam",
                "Common mistakes", "Vocabulary and pronunciation"]
 
@@ -515,6 +532,7 @@ def fill(text, extra):
     text = re.sub(r"\{\{packages:([a-z,]+)\}\}", lambda m: render_packages(m.group(1).split(",")), text)
     if "{{signup}}" in text:
         text = text.replace("{{signup}}", (SRC / "partials" / "signup.html").read_text(encoding="utf-8").replace("{{signup_id}}", "a"), 1)
+    text = re.sub(r"\{\{trustpilot:([a-z]+)\}\}", lambda m: render_trustpilot(m.group(1)), text)
     text = re.sub(r"\{\{reviews:([a-z,]+)\}\}", lambda m: render_reviews(m.group(1).split(",")), text)
     text = re.sub(r"\{\{pricelist:([a-z,]+)\}\}", lambda m: render_price_list(m.group(1).split(",")), text)
     return re.sub(r"\{\{(\w+)\}\}", lambda m: values.get(m.group(1), m.group(0)), text)
