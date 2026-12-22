@@ -86,6 +86,18 @@
         "second_before": "lesson 5"
       }
     },
+    "settlement": {
+      "name": "B2 speaking for settlement",
+      "price": 180,
+      "length": "6 lessons over 4 weeks",
+      "includes": [
+        "A B2 speaking check in the first lesson, with an honest answer on how far you are",
+        "Your topic chosen, prepared and practised out loud",
+        "Asking questions and giving both sides of an argument, the two things B1 speakers find hardest",
+        "2 full mock speaking tests with written feedback"
+      ],
+      "page": "/b2-speaking-for-settlement"
+    },
     "ecl": {
       "name": "ECL C1 course",
       "price": 375,

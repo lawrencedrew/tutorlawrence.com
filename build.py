@@ -47,7 +47,8 @@ def render_packages(keys):
             f'<p class="package-length">{html.escape(p["length"])}</p></div>'
             f'<ul class="package-includes">{items}</ul>'
             f'<div class="package-buy"><p class="package-price"><span class="mark">{price(p["price"])}</span></p>'
-            + (f'<a class="button" href="{html.escape(p["payment_link"])}" data-buy="{key}">Buy now</a>' if p.get("payment_link") else "")
+            + (f'<a class="button" href="{html.escape(p["payment_link"])}" data-buy="{key}">Buy now</a>' if p.get("payment_link")
+               else f'<a class="button" href="{html.escape(SITE["booking_url"])}" data-booking="package-{key}">Book a free call</a>')
             + (
                 f'<p class="package-split"><a href="{html.escape(p["split"]["link"])}" data-buy="{key}-split">Or pay in two</a>: '
                 f'{price(p["split"]["amount"])} now and {price(p["price"] - p["split"]["amount"])} before {html.escape(p["split"]["second_before"])}.</p>'
