@@ -507,3 +507,9 @@ a:hover { color: var(--pen-dark); }
 .prose ul:not([class]) { list-style: disc; }
 .prose ol:not([class]) > li::marker { font-weight: 600; color: var(--pen); }
 .prose ul:not([class]) > li::marker { color: var(--ink-soft); }
+
+/* Key facts tables on service pages */
+.facts { border-collapse: collapse; width: 100%; max-width: 48rem; font-size: var(--step-0); }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--rule); }
+.facts th { font-weight: 600; width: 9.5rem; }
+@media (max-width: 34rem) { .facts th, .facts td { display: block; width: auto; padding-right: 0; } .facts th { border-bottom: 0; padding-bottom: 0; } .facts td { padding-top: 0.2rem; } }

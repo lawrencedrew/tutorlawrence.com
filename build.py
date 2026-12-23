@@ -36,6 +36,44 @@ def price(n):
     return f"{SITE['currency']}{int(n):,}"
 
 
+# Plain answers to the questions people (and AI assistants) ask about each service.
+FACTS = {
+    "business": ("Business English lessons: key facts", ["business", "interview"],
+        "Adults who already use English at work, in any field, including finance, tax, logistics, marketing and software. Level B1 and above.",
+        "Emails, meetings and calls, presentations, job interviews, grammar mistakes and pronunciation, using your own work."),
+    "ielts": ("IELTS lessons: key facts", ["ielts"],
+        "Adults who need an IELTS score for university, professional registration, a UK visa or a move abroad. Academic, General Training and IELTS for UKVI.",
+        "Speaking mocks, Writing Task 1 and Task 2 marked against the band descriptors, and timing for Reading and Listening. You can focus on one paper, such as speaking."),
+    "ecl": ("ECL exam lessons: key facts", ["ecl"],
+        "Adults preparing for the ECL C1 English exam. For ECL B2, ask on the free call.",
+        "Reading, writing, listening and speaking, with mock tests marked to the official criteria."),
+    "conversation": ("Conversational English lessons: key facts", ["conversation"],
+        "Adults living in, or moving to, the UK, Ireland or another English-speaking country. Level A2 to B1 and above.",
+        "Small talk, phone calls, everyday situations, fast speech, slang and accents."),
+    "settlement": ("B2 speaking lessons for settlement: key facts", ["settlement"],
+        "Adults who need B2 speaking and listening for a UK settlement (ILR) application from 26 March 2027.",
+        "Your prepared topic, asking questions, giving both sides of an argument, and two full mock speaking tests."),
+}
+
+
+def render_facts(key):
+    title, packs, who, covers = FACTS[key]
+    prices = "<br>".join(
+        f"{SITE['packages'][k]['name']}: {price(SITE['packages'][k]['price'])} for {SITE['packages'][k]['length']}" for k in packs
+    )
+    rows = [
+        ("Who it's for", who),
+        ("What we cover", covers),
+        ("Price", prices + ". Fixed price, no subscription."),
+        ("Lesson length", f"{SITE['lesson_minutes']} minutes, one-to-one, online by Google Meet."),
+        ("Times", "Weekday early mornings and evenings, and weekends, UK time. The booking calendar shows times in your own time zone, so students abroad can book too."),
+        ("Your tutor", f"{SITE['owner']}, a British tutor teaching from England since {SITE['since']}. {SITE['lessons']} lessons taught. No agency."),
+        ("How to book", f'<a href="{SITE["booking_url"]}" data-booking="facts">Book a free {SITE["call_minutes"]}-minute call</a>. We agree a plan, you buy the package, then you book your lessons online.'),
+    ]
+    body = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
+    return f'<h2 id="facts">{title}</h2>\n<div class="table-wrap"><table class="facts"><tbody>{body}</tbody></table></div>'
+
+
 def render_packages(keys):
     rows = []
     for key in keys:
@@ -636,6 +674,7 @@ def fill(text, extra):
         "year": str(date.today().year),
     }
     values.update(extra)
+    text = re.sub(r"\{\{facts:([a-z]+)\}\}", lambda m: render_facts(m.group(1)), text)
     text = re.sub(r"\{\{packages:([a-z,]+)\}\}", lambda m: render_packages(m.group(1).split(",")), text)
     if "{{signup}}" in text:
         text = text.replace("{{signup}}", (SRC / "partials" / "signup.html").read_text(encoding="utf-8").replace("{{signup_id}}", "a"), 1)
@@ -771,9 +810,9 @@ def main():
         "",
         f"> One-to-one online English lessons with {SITE['owner']}, a British tutor teaching from England: "
         "Business English, job interview English, IELTS (including IELTS for UKVI), ECL C1 and B2 exam preparation, "
-        f"and conversational English. {SITE['lessons']} lessons taught. Every lesson is with Lawrence; no agency.",
+        f"B2 speaking for UK settlement (ILR), and conversational English. {SITE['lessons']} lessons taught. Every lesson is with Lawrence; no agency.",
         "",
-        f"- Lessons: one-to-one by video, {SITE['lesson_minutes']} minutes, evenings and weekends available (UK time), written corrections after every lesson.",
+        f"- Lessons: one-to-one by video, {SITE['lesson_minutes']} minutes, weekday early mornings and evenings plus weekends (UK time), bookable from any time zone, written corrections after every lesson.",
         "- Best for adults from intermediate level (B1) upwards who use English at work or need an exam score.",
         f"- Start with a free {SITE['call_minutes']}-minute call: {SITE['booking_url']}",
         f"- Contact: {SITE['email']}",
@@ -781,7 +820,7 @@ def main():
         "## Packages (fixed prices in GBP, no subscription)",
         "",
     ]
-    for key in ["starter", "conversation", "business", "interview", "ielts", "ecl"]:
+    for key in ["starter", "conversation", "business", "interview", "ielts", "ecl", "settlement"]:
         lines.append(f"- {pk[key]['name']}: {price(pk[key]['price'])}, {pk[key]['length']}. {SITE['site_url']}{pk[key]['page']}")
     lines += [
         "",
@@ -792,6 +831,7 @@ def main():
         f"- [IELTS preparation]({SITE['site_url']}/ielts)",
         f"- [ECL exam preparation]({SITE['site_url']}/exam-prep)",
         f"- [Conversational English]({SITE['site_url']}/conversational-english)",
+        f"- [B2 speaking for UK settlement]({SITE['site_url']}/b2-speaking-for-settlement): from 26 March 2027",
         f"- [English training for teams]({SITE['site_url']}/english-training-for-teams): employer-paid lessons, invoices, no VAT",
         f"- [Packages and prices]({SITE['site_url']}/packages)",
         f"- [Free English quizzes]({SITE['site_url']}/quizzes), including a [free English level test]({SITE['site_url']}/quizzes/english-level-test)",
