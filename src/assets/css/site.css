@@ -565,3 +565,8 @@ a:hover { color: var(--pen-dark); }
   h1, h2, h3 { break-after: avoid; }
   tr, blockquote, li { break-inside: avoid; }
 }
+
+/* Quoted examples use the full width on phones */
+.prose blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid var(--rule); }
+.prose blockquote p + p { margin-top: 0.8em; }
+.site-header .button { display: inline-flex; align-items: center; min-height: 2.75rem; }
