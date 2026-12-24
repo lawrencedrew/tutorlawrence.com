@@ -7,6 +7,7 @@
 <meta name="description" content="{{description}}">
 {{robots}}
 <link rel="canonical" href="{{canonical}}">
+{{hreflang}}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tutor Lawrence">
 <meta property="og:title" content="{{title}}">
@@ -23,8 +24,8 @@
 {{jsonld}}
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+<a class="skip" href="#main"{{chrome_lang}}>Skip to content</a>
+<header class="site-header"{{chrome_lang}}>
   <div class="wrap header-row">
     <a class="wordmark" href="/">Tutor Lawrence</a>
     <nav id="site-nav" class="site-nav" aria-label="Main">
@@ -38,11 +39,11 @@
 <main id="main">
 {{content}}
 </main>
-<footer class="site-footer">
+<footer class="site-footer"{{chrome_lang}}>
   <div class="wrap footer-grid">
     <div>
       <p class="wordmark">Tutor Lawrence</p>
-      <p>One-to-one English lessons online, taught from England.</p>
+      <p>One-to-one English lessons online with Lawrence Drew, a British tutor based in Essex, UK.</p>
       <p><a href="mailto:{{email}}">{{email}}</a></p>
       <p><a href="{{x_url}}" rel="me">Daily English tips on X: @TutorLawrenceUK</a></p>
       <p><a href="{{trustpilot_url}}">Reviews on Trustpilot</a></p>
@@ -52,11 +53,16 @@
       <li><a href="/conversational-english">Conversational English</a></li>
       <li><a href="/ielts">IELTS preparation</a></li>
       <li><a href="/exam-prep">ECL exam preparation</a></li>
+      <li><a href="/b2-speaking-for-settlement">B2 speaking for UK settlement</a></li>
+      <li><a href="/business-english-for-finance">English for finance and accounting</a></li>
       <li><a href="/creators">Voice coaching for creators</a></li>
       <li><a href="/english-training-for-teams">English training for teams</a></li>
     </ul>
     <ul>
       <li><a href="/packages">Packages and prices</a></li>
+      <li><a href="/guides">Free guides</a></li>
+      <li><a href="/guides/ielts-guide">Free IELTS guides</a></li>
+      <li><a href="/guides/ecl-guide">Free ECL guides</a></li>
       <li><a href="/quizzes">Free English quizzes</a></li>
       <li><a href="/about">About Lawrence</a></li>
       <li><a href="/at-a-glance">At a glance</a></li>

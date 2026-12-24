@@ -2,14 +2,15 @@
 {
   "title": "Tutor Lawrence at a glance: lessons, prices and how it works",
   "description": "Quick facts about Tutor Lawrence: a British English tutor teaching one-to-one online lessons in Business English, IELTS, ECL and conversation, with prices and booking.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "services": [
     "starter",
     "conversation",
     "business",
     "interview",
     "ielts",
-    "ecl"
+    "ecl",
+    "settlement"
   ]
 }
 -->
@@ -17,13 +18,17 @@
   <div class="wrap">
     <h1>Tutor Lawrence at a glance</h1>
     <p class="lead">The short version: who teaches the lessons, what they cover, what they cost and how to start.</p>
+    <div class="actions">
+      <a class="button" href="{{booking}}" data-booking="glance-hero">Book a free {{call_minutes}}-minute call</a>
+      <a href="/packages">See packages and prices</a>
+    </div>
   </div>
 </section>
 
 <section class="band-sheet">
   <div class="wrap prose">
     <h2>Who teaches</h2>
-    <p>Lawrence Drew, a British English tutor teaching one-to-one online from England. He has taught {{lessons}} lessons to {{students}} students since {{since}}. Every lesson is with him: there is no agency and no substitute teacher.</p>
+    <p>Lawrence Drew, a British English tutor based in Essex, UK, teaching one-to-one online. He has taught {{lessons}} lessons to {{students}} students since {{since}}. Every lesson is with him: there is no agency and no substitute teacher.</p>
     <p>He has a BA (Hons) from Goldsmiths, University of London. Alongside tutoring he works in commercial estimating and project management for a UK company, so his Business English lessons are based on real work.</p>
 
     <h2>Who the lessons are for</h2>
@@ -32,6 +37,7 @@
       <li>People preparing for a job interview in English.</li>
       <li>People who need an IELTS score, including IELTS for UKVI for a UK visa.</li>
       <li>People preparing for the ECL C1 or B2 exam.</li>
+      <li>People who need B2 speaking for UK settlement (ILR) from 26 March 2027.</li>
       <li>Learners who want natural, everyday spoken British English.</li>
     </ul>
     <p>Lessons work best from intermediate level (B1) upwards. Not sure of your level? Take the <a href="/quizzes/english-level-test">free English level test</a>.</p>
@@ -39,7 +45,7 @@
     <h2>How lessons work</h2>
     <ul>
       <li>One-to-one, online by video, {{lesson_minutes}} minutes each.</li>
-      <li>Times to suit you, including evenings and weekends (UK time).</li>
+      <li>Weekday early mornings and evenings, and weekends (UK time). The booking calendar shows times in your own time zone.</li>
       <li>Lessons are built on your own work, exam or goal, not a coursebook.</li>
       <li>Written corrections after every lesson.</li>
       <li>Move a lesson free of charge with 24 hours' notice.</li>
@@ -49,7 +55,7 @@
     <p>Fixed-price packages, paid in advance. No subscription.</p>
   </div>
   <div class="wrap">
-    {{pricelist:starter,conversation,business,interview,ielts,ecl}}
+    {{pricelist:starter,conversation,business,interview,ielts,ecl,settlement}}
   </div>
   <div class="wrap prose">
     <p>Prices are in pounds sterling. Some larger packages can be paid in two halves at no extra cost. Klarna available at checkout. Employers can pay by invoice; there is no VAT. See <a href="/packages">packages and prices</a> and <a href="/english-training-for-teams">English training for teams</a>.</p>

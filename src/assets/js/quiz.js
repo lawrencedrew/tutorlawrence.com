@@ -15,6 +15,12 @@
   var bands = quiz.dataset.bands ? JSON.parse(quiz.dataset.bands) : null;
   var levelEl = quiz.querySelector(".quiz-result-level");
 
+  // One spoken message per answer for screen readers.
+  var live = document.createElement("p");
+  live.className = "visually-hidden";
+  live.setAttribute("role", "status");
+  quiz.appendChild(live);
+
   function norm(s) {
     return s.toLowerCase()
       .replace(/[\u2018\u2019\u02bc`]/g, "'")
@@ -49,6 +55,9 @@
     }
     fb.hidden = false;
     update();
+    live.textContent = verdict.textContent + (ok ? " " : " Answer: " + correctText + ". ")
+      + fb.querySelector(".q-explain").textContent
+      + (result.hidden ? "" : " Quiz finished. Your score: " + result.querySelector(".quiz-result-score").textContent + ".");
   }
 
   function update() {
@@ -70,7 +79,7 @@
     var pct = right / shown;
     var msg = pct === 1 ? "A perfect score. These are clearly part of your English already."
       : pct >= 0.8 ? "Excellent work. Read the explanations for the few you missed."
-      : pct >= 0.6 ? "A good result. Go back over the questions marked in red, then practise the ones you missed."
+      : pct >= 0.6 ? "A good result. Read the explanations for the ones you missed, then practise them again."
       : "These are worth working on. Read the explanations, then try the ones you missed again.";
     result.querySelector(".quiz-result-score").textContent = right + " out of " + shown;
     if (bands && levelEl) {
@@ -103,14 +112,16 @@
     item.classList.remove("is-right", "is-wrong");
     item.querySelector(".q-feedback").hidden = true;
     item.querySelectorAll(".q-opt").forEach(function (b) {
-      b.disabled = false;
+      b.removeAttribute("aria-disabled");
+      var tag = b.querySelector(".visually-hidden");
+      if (tag) b.removeChild(tag);
       b.classList.remove("chosen", "correct");
       b.removeAttribute("aria-pressed");
     });
     var input = item.querySelector("input");
     if (input) { input.value = ""; input.readOnly = false; }
     var check = item.querySelector(".q-type button");
-    if (check) check.disabled = false;
+    if (check) check.removeAttribute("aria-disabled");
   }
 
   quiz.addEventListener("click", function (e) {
@@ -120,11 +131,15 @@
       if (item.dataset.done) return;
       var answer = +item.dataset.answer;
       var buttons = item.querySelectorAll(".q-opt");
-      buttons.forEach(function (b) { b.disabled = true; });
+      buttons.forEach(function (b) { b.setAttribute("aria-disabled", "true"); });
       opt.classList.add("chosen");
       opt.setAttribute("aria-pressed", "true");
       buttons[answer].classList.add("correct");
       show(item, +opt.dataset.i === answer, buttons[answer].textContent);
+      var tag = document.createElement("span");
+      tag.className = "visually-hidden";
+      tag.textContent = " (correct answer)";
+      buttons[answer].appendChild(tag);
       return;
     }
     var act = e.target.closest("[data-act]");
@@ -140,7 +155,13 @@
     result.hidden = true;
     update();
     var first = items.filter(function (it) { return !it.hidden; })[0];
-    if (first) first.scrollIntoView({ behavior: "smooth", block: "center" });
+    live.textContent = "";
+    if (first) {
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      first.tabIndex = -1;
+      first.focus({ preventScroll: true });
+      first.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
+    }
   });
 
   quiz.addEventListener("submit", function (e) {
@@ -160,7 +181,7 @@
       return !exact && a.length >= 6 && distance(given, a) <= 1;
     });
     input.readOnly = true;
-    form.querySelector("button").disabled = true;
+    form.querySelector("button").setAttribute("aria-disabled", "true");
     show(item, ok, answers[0]);
   });
 

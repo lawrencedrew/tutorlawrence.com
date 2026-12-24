@@ -10,10 +10,10 @@
   {
    "type": "mc",
    "part": "Zero conditional",
-   "explain": "The <b>zero conditional</b> is for facts that are always true: <i>if</i> + present, present.",
+   "explain": "The <b>zero conditional</b> is for facts that are always true: <i>if</i> + present, present. <i>It will melt</i> is also possible, but the present is usual for general facts.",
    "options": [
     "melts",
-    "will melt",
+    "melt",
     "would melt",
     "melted"
    ],
@@ -126,7 +126,7 @@
    "explain": "The if-clause of the third conditional takes the <b>past perfect</b>.",
    "options": [
     "had read",
-    "read",
+    "reads",
     "would read",
     "has read"
    ],
@@ -140,8 +140,13 @@
    "context": "If I'd known you were in town, I ___ (invite) you to dinner.",
    "answers": [
     "would have invited",
-    "would've invited"
-   ]
+    "would've invited",
+    "'d have invited",
+    "could have invited",
+    "could've invited",
+    "might have invited"
+   ],
+   "exact": true
   },
   {
    "type": "mc",
@@ -185,14 +190,14 @@
   {
    "type": "mc",
    "part": "Other linking words",
-   "explain": "<b>In case</b> means as a precaution: take it now because it might rain.",
+   "explain": "<b>In case</b> means as a precaution: take it now because it might rain. <i>I'll use it if it rains</i> is different: I'll wait and see.",
    "options": [
     "in case",
-    "if",
+    "until",
     "unless",
     "provided"
    ],
-   "context": "Take an umbrella ___ it rains.",
+   "context": "Take an umbrella with you now ___ it rains later.",
    "prompt": "Choose the correct form."
   },
   {
@@ -224,11 +229,11 @@
   {
    "type": "mc",
    "part": "Common mistakes",
-   "explain": "Never use <i>will</i> in the if-clause of a first conditional.",
+   "explain": "Don't use <i>will</i> in the if-clause of a normal first conditional. (<i>If you will…</i> exists only in very polite requests: <i>If you'll follow me…</i>)",
    "options": [
     "If you call me, I'll answer.",
     "If you will call me, I'll answer.",
-    "If you would call me, I'll answer.",
+    "If you calling me, I'll answer.",
     "If you called me, I'll answer."
    ],
    "prompt": "Which sentence is correct?"

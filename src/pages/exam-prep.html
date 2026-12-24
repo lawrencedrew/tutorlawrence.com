@@ -8,11 +8,12 @@
 <section class="hero page-hero">
   <div class="wrap">
     <h1>ECL exam preparation: a five-week course for C1.</h1>
-    <p class="lead">A structured one-to-one course for the ECL English exam. It covers all four papers, and your mock tests are marked to the official criteria so you know where you stand before the real thing.</p>
+    <p class="lead">A one-to-one online course covering all four papers. Your mock tests are marked to the official criteria, so you know where you stand before the real exam.</p>
     <div class="actions">
       <a class="button" href="{{booking}}" data-booking="hero">Book a free {{call_minutes}}-minute call</a>
       <a href="#prices">See the price</a>
     </div>
+    <p class="actions-note">With Lawrence Drew, a British tutor based in Essex, UK. 10 lessons over 5 weeks for £375.</p>
   </div>
 </section>
 
@@ -32,19 +33,27 @@
 </section>
 
 <section class="band">
-  <div class="wrap prose">
-    <h2>Preparing for a different exam?</h2>
-    <p>I also prepare students for other C1 and B2 English exams using the same method: your writing marked to that exam's criteria, speaking mocks, and a weekly plan. Tell me which exam and when, and I will say whether I am the right tutor for it.</p>
-    <p>For IELTS, see <a href="/ielts">IELTS preparation</a>.</p>
-  </div>
-</section>
-
-<section class="band">
   <div class="wrap">
     <div class="section-head">
       <h2>What students say</h2>
     </div>
     {{reviews:janos,michael,ziad}}
+  </div>
+</section>
+
+<section class="band-sheet">
+  <div class="wrap">
+    {{facts:ecl}}
+  </div>
+</section>
+
+<section class="band" id="prices">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The package</h2>
+      <p>Lessons are {{lesson_minutes}} minutes, one-to-one, online. Taking B2, or not sure five weeks is enough? <a href="{{booking}}" data-booking="prices">Book a free {{call_minutes}}-minute call</a> first.</p>
+    </div>
+    {{packages:ecl}}
   </div>
 </section>
 
@@ -60,17 +69,16 @@
       <li><a href="/guides/ecl-listening-how-to-prepare-in-five-weeks">ECL listening: how to prepare in five weeks</a></li>
       <li><a href="/guides/is-the-ecl-exam-accepted-for-university-and-work">Is the ECL exam accepted for university and work?</a></li>
     </ul>
+    <p>Or see <a href="/guides/ecl-guide">every free ECL guide in one place</a>.</p>
     <p>Taking IELTS instead? See <a href="/guides/ielts-guide">every free IELTS guide in one place</a>.</p>
   </div>
 </section>
 
-<section class="band" id="prices">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>The package</h2>
-      <p>Lessons are {{lesson_minutes}} minutes, one-to-one, online.</p>
-    </div>
-    {{packages:ecl}}
+<section class="band">
+  <div class="wrap prose">
+    <h2>Preparing for a different exam?</h2>
+    <p>I also prepare students for other C1 and B2 English exams using the same method: your writing marked to that exam's criteria, speaking mocks, and a weekly plan. Tell me which exam and when, and I will say whether I am the right tutor for it.</p>
+    <p>For IELTS, see <a href="/ielts">IELTS preparation</a>.</p>
   </div>
 </section>
 

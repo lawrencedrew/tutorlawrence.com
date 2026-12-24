@@ -89,7 +89,7 @@
    "prompt": "What is an American <i>sidewalk</i> in British English?",
    "options": [
     "pavement",
-    "footway",
+    "roadside",
     "path road",
     "walkside"
    ],
@@ -171,7 +171,7 @@
  ],
  "guides": [
   {
-   "href": "/guides/british-workplace-phrases-and-what-they-really-mean",
+   "href": "/guides/understanding-british-understatement-at-work#british-workplace-phrases-and-what-they-really-mean",
    "title": "British workplace phrases and what they really mean"
   },
   {

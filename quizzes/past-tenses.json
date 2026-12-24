@@ -53,8 +53,10 @@
    "explain": "Negative past simple: <b>didn't</b> + base verb. Never <i>didn't came</i>.",
    "answers": [
     "didn't come",
-    "did not come"
-   ]
+    "did not come",
+    "didnt come"
+   ],
+   "exact": true
   },
   {
    "type": "mc",
@@ -73,12 +75,12 @@
    "type": "mc",
    "part": "Past continuous",
    "context": "While we ___ the figures, we noticed a mistake.",
-   "explain": "<i>While</i> + <b>past continuous</b> sets the background; the past simple gives the short event that happened during it.",
+   "explain": "<i>While</i> + <b>past continuous</b> sets the background; the past simple gives the short event that happened during it. You may also see <i>while we checked</i>, but the continuous is the usual choice for an action in progress.",
    "options": [
     "were checking",
-    "checked",
+    "are checking",
     "have checked",
-    "had been check"
+    "check"
    ],
    "prompt": "Choose the correct form."
   },
@@ -89,7 +91,7 @@
    "explain": "An action in progress at a specific moment in the past takes the <b>past continuous</b>.",
    "options": [
     "was studying",
-    "studied",
+    "had studied",
     "have studied",
     "study"
    ],
@@ -98,13 +100,13 @@
   {
    "type": "mc",
    "part": "Past perfect",
-   "context": "When I arrived at the station, the train ___.",
+   "context": "When I got to the platform, it was empty. The train ___.",
    "explain": "The <b>past perfect</b> shows that one past action happened before another past action.",
    "options": [
     "had already left",
-    "already left",
+    "already leaves",
     "has already left",
-    "was already leaving"
+    "is already leaving"
    ],
    "prompt": "Choose the correct form."
   },
@@ -115,7 +117,7 @@
    "explain": "Looking back from a point in the past to her experience before it: <b>past perfect</b>.",
    "options": [
     "had never given",
-    "never gave",
+    "never gives",
     "has never given",
     "was never giving"
    ],
@@ -127,8 +129,10 @@
    "context": "By the time the client called, we ___ (already / send) the invoice.",
    "explain": "<i>By the time</i> + past simple, then the <b>past perfect</b> for the earlier action.",
    "answers": [
-    "had already sent"
-   ]
+    "had already sent",
+    "'d already sent"
+   ],
+   "exact": true
   },
   {
    "type": "mc",

@@ -77,6 +77,8 @@ def main():
         rel = page.relative_to(SRC / "pages").with_suffix("").as_posix()
         slug = rel.replace("/", "--")
         heading = meta.get("heading") or re.sub(r"\s*[|·]\s*Tutor Lawrence$", "", re.sub(r"^Tutor Lawrence\s*[|·-]\s*", "", meta["title"]))
+        if re.search(r"[^\u0000-\u024f\u2000-\u206f]", heading):
+            continue  # the card font has no Chinese or Arabic letters; build.py uses the site's own picture
         is_guide = meta.get("type") in ("guide", "hub")
         kicker = meta.get("topic") or ("Free guide" if is_guide else "One-to-one English lessons online")
         footer = ("Free guide by a British English tutor  ·  tutorlawrence.com" if is_guide

@@ -15,7 +15,7 @@
     "hand",
     "handy",
     "carry",
-    "cabin-sized"
+    "handle"
    ],
    "context": "Please make sure your ___ luggage fits in the overhead locker.",
    "prompt": "Choose the best answer."
@@ -36,10 +36,10 @@
   {
    "type": "mc",
    "part": "At the airport",
-   "explain": "A flight is <b>delayed</b> (by an amount of time). <i>Late</i> is an adjective: <i>the flight was three hours late</i>.",
+   "explain": "A flight is <b>delayed</b> (by an amount of time). You can also say <i>the flight was three hours late</i>. <i>Cancelled</i> means it isn't going at all.",
    "options": [
     "delayed",
-    "late",
+    "delaying",
     "postponed for",
     "cancelled by"
    ],
@@ -84,7 +84,7 @@
   {
    "type": "mc",
    "part": "On the road",
-   "explain": "You <b>get on</b> buses, trains, planes and bikes, and <b>get into</b> (or <i>in</i>) cars and taxis. A useful test: can you stand up inside it?",
+   "explain": "You <b>get on</b> buses, trains, planes and bikes, and <b>get into</b> (or <i>in</i>) cars and taxis. A useful test for vehicles with a roof: can you stand up and walk around inside? Then it's <i>on</i>.",
    "options": [
     "get on a bus / get into a car",
     "get in a bus / get on a car",
