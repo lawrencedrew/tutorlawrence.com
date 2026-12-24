@@ -10,11 +10,12 @@
   <div class="wrap hero-grid">
     <div>
       <h1>Business English for people who already know their job.</h1>
-      <p class="lead">You are good at what you do. In English it takes you longer to say it, and you are less sure it landed. We fix that using your own emails, meetings and presentations.</p>
+      <p class="lead">One-to-one online lessons built on your own emails, meetings and presentations. You're good at what you do. We work on the English that slows you down.</p>
       <div class="actions">
         <a class="button" href="{{booking}}" data-booking="hero">Book a free {{call_minutes}}-minute call</a>
         <a href="#prices">See prices</a>
       </div>
+      <p class="actions-note">With Lawrence Drew, a British tutor based in Essex, UK. 10 lessons for £350, or 3 lessons of interview preparation for £120.</p>
     </div>
     <div class="marked">
       <div class="sheet play">
@@ -46,7 +47,7 @@
   <div class="wrap prose">
     <h2>I use this English at work, not only in lessons.</h2>
     <p>Alongside tutoring I work in commercial estimating and project management for a UK company. On an ordinary day I price work, write to clients and suppliers, chase late answers and explain delays.</p>
-    <p>So when we practise a difficult email or a tense call, I am not teaching from a coursebook. I am showing you how those conversations sound between British colleagues, including the polite phrases that mean something less polite.</p>
+    <p>So when we practise a difficult email or a tense call, I can show you how it sounds between British colleagues, including the polite phrases that mean something less polite.</p>
   </div>
 </section>
 
@@ -89,6 +90,35 @@
 </section>
 
 <section class="band-sheet">
+  <div class="wrap">
+    {{facts:business}}
+  </div>
+</section>
+
+<section class="band" id="prices">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Packages</h2>
+      <p>Lessons are {{lesson_minutes}} minutes, one-to-one, online. Not sure which one fits? <a href="{{booking}}" data-booking="prices">Book a free {{call_minutes}}-minute call</a> first and we choose together.</p>
+    </div>
+    {{packages:business,interview}}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><h2>Questions people ask</h2></div>
+    <div class="faq">
+      <details><summary>What happens on the free call?</summary><p>We talk by video for {{call_minutes}} minutes. You tell me your goal and any deadline, I check your level, and I tell you plainly whether I can help. There is no obligation to buy anything. Choose a time from my calendar, shown in your own time zone, and you get the video link by email.</p></details>
+      <details><summary>What level do I need?</summary><p>These lessons work best from intermediate (B1) upwards. If you are not sure of your level, try the <a href="/quizzes/english-level-test">free English level test</a>, or the free call will tell us both.</p></details>
+      <details><summary>My company is paying. Can I have an invoice?</summary><p>Yes. Email me the company details and I will send an invoice addressed to your employer instead of card payment. Arranging lessons for several colleagues? See <a href="/english-training-for-teams">English training for teams</a>.</p></details>
+      <details><summary>I work in a technical field. Will you understand my subject?</summary><p>You are the expert in your subject; I am the expert in how to say it in English. Bring your real documents and we will build the vocabulary from them. For example, see <a href="/business-english-for-finance">Business English for finance and accounting</a>.</p></details>
+      <details><summary>What if I need to move a lesson?</summary><p>Tell me at least 24 hours before and we move it at no cost. A lesson cancelled with less notice counts as taken.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band-sheet">
   <div class="wrap prose">
     <h2>Free guides</h2>
     <p>Want to start on your own first? These guides cover the situations people bring to lessons most often.</p>
@@ -101,33 +131,6 @@
       <li><a href="/guides/common-job-interview-questions-in-english#questions-to-ask-at-the-end">Questions to ask at the end of an interview</a></li>
     </ul>
     <p>Or see <a href="/guides/work-emails-guide">all the guides to writing work emails</a> and <a href="/guides/job-interviews-guide">all the guides to job interviews in English</a>.</p>
-  </div>
-</section>
-
-<section class="band-sheet">
-  <div class="wrap">
-    {{facts:business}}
-  </div>
-</section>
-
-<section class="band" id="prices">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Packages</h2>
-      <p>Lessons are {{lesson_minutes}} minutes, one-to-one, online.</p>
-    </div>
-    {{packages:business,interview}}
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <div class="section-head"><h2>Questions people ask</h2></div>
-    <div class="faq">
-      <details><summary>What level do I need?</summary><p>These lessons work best from intermediate (B1) upwards. If you are not sure of your level, try the <a href="/quizzes/english-level-test">free English level test</a>, or the free call will tell us both.</p></details>
-      <details><summary>My company is paying. Can I have an invoice?</summary><p>Yes. Email me the company details and I will send an invoice addressed to your employer instead of card payment. Arranging lessons for several colleagues? See <a href="/english-training-for-teams">English training for teams</a>.</p></details>
-      <details><summary>I work in a technical field. Will you understand my subject?</summary><p>You are the expert in your subject; I am the expert in how to say it in English. Bring your real documents and we will build the vocabulary from them. For example, see <a href="/business-english-for-finance">Business English for finance and accounting</a>.</p></details>
-    </div>
   </div>
 </section>
 

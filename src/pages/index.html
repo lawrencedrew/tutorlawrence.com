@@ -12,7 +12,7 @@
   <div class="wrap hero-grid">
     <div>
       <h1>English lessons built around the mistakes you make.</h1>
-      <p class="lead">One-to-one online lessons with a British tutor. For professionals who work in English, and for candidates preparing for IELTS or ECL.</p>
+      <p class="lead">One-to-one online lessons with Lawrence Drew, a British tutor based in Essex, UK. For professionals who work in English, and for candidates preparing for IELTS or ECL.</p>
       <div class="actions">
         <a class="button" href="{{booking}}" data-booking="hero">Book a free {{call_minutes}}-minute call</a>
         <a href="/packages">See packages and prices</a>
@@ -81,6 +81,7 @@
       <ul>
         <li><a href="/ielts">IELTS preparation</a></li>
         <li><a href="/exam-prep">ECL exam preparation</a></li>
+        <li><a href="/b2-speaking-for-settlement">B2 speaking for UK settlement</a></li>
       </ul>
     </div>
   </div>
@@ -118,7 +119,7 @@
       <h2>Packages and prices</h2>
       <p>Each package has a fixed length, a fixed price and a clear end point. No subscriptions.</p>
     </div>
-    {{pricelist:starter,conversation,business,interview,ielts,ecl}}
+    {{pricelist:starter,conversation,business,interview,ielts,ecl,settlement}}
     <p class="actions"><a href="/packages">Compare what each package includes</a></p>
   </div>
 </section>
@@ -189,17 +190,3 @@
     </div>
   </div>
 </section>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "name": "Tutor Lawrence",
-  "url": "{{site_url}}/",
-  "image": "{{site_url}}/assets/img/lawrence-960.webp?v=2",
-  "description": "One-to-one online English lessons: Business English, IELTS preparation and ECL exam preparation.",
-  "founder": { "@type": "Person", "name": "{{owner}}", "jobTitle": "English tutor" },
-  "areaServed": "Worldwide",
-  "availableLanguage": "English"
-}
-</script>
