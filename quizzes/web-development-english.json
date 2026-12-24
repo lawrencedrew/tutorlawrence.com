@@ -145,7 +145,7 @@
    "answers": [
     "branch"
    ],
-   "explain": "A <b>branch</b> is a separate copy of the code where you work on one thing."
+   "explain": "A <b>branch</b> is a separate version of the code where you work on one thing."
   },
   {
    "type": "type",
@@ -155,7 +155,8 @@
    "answers": [
     "crashed"
    ],
-   "explain": "To <b>crash</b> is to stop working suddenly. The sentence is in the past: crashed."
+   "explain": "To <b>crash</b> is to stop working suddenly. The sentence is in the past: crashed.",
+   "exact": true
   },
   {
    "type": "type",

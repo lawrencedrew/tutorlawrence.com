@@ -101,11 +101,11 @@
   {
    "type": "mc",
    "context": "I ___ the project two weeks ahead of schedule.",
-   "prompt": "Choose the correct answer.",
+   "prompt": "Which verb fits best?",
    "options": [
     "delivered",
     "made",
-    "did",
+    "performed",
     "realised"
    ],
    "explain": "You <b>deliver</b> or <b>complete</b> a project. <i>Realise</i> is a false friend: in English it means to understand something.",
