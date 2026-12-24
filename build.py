@@ -140,11 +140,11 @@ def render_trustpilot(key):
     paras = "".join(f"<p>{html.escape(t)}</p>" for t in r["text"])
     return (
         '<figure class="tp-review">'
-        f'<div class="tp-head"><p class="tp-stars"><span aria-hidden="true">{"★" * n}{"☆" * (5 - n)}</span> {n} out of 5</p>'
+        f'<figcaption class="tp-head"><p class="tp-stars"><span aria-hidden="true">{"★" * n}{"☆" * (5 - n)}</span> {n} out of 5</p>'
         f'<h3>{html.escape(r["title"])}</h3>'
-        f'<figcaption><span class="review-name">{html.escape(r["name"])}</span> '
+        f'<div class="tp-by"><span class="review-name">{html.escape(r["name"])}</span> '
         f'<span class="review-meta">{html.escape(r["date"])}</span> '
-        f'<a href="{html.escape(r["url"])}">Read it on Trustpilot</a></figcaption></div>'
+        f'<a href="{html.escape(r["url"])}">Read it on Trustpilot</a></div></figcaption>'
         f'<blockquote cite="{html.escape(r["url"])}">{paras}</blockquote>'
         '</figure>'
     )
@@ -215,7 +215,7 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
 
-def render_jsonld(meta, path):
+def render_jsonld(meta, path, body):
     url = SITE["site_url"] + path
     tutor = {
         "@type": "Person",
@@ -229,10 +229,11 @@ def render_jsonld(meta, path):
         "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg?v=2",
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Goldsmiths, University of London"},
         "knowsLanguage": "en-GB",
-        "sameAs": list(SITE.get("social", {}).values()),
+        "sameAs": [u for k, u in SITE.get("social", {}).items() if k != "trustpilot"],
     }
     business = {
-        "@type": "ProfessionalService",
+        # Not a LocalBusiness type: Google expects those to have a public street address.
+        "@type": "Organization",
         "@id": SITE["site_url"] + "/#business",
         "name": SITE["site_name"],
         "url": SITE["site_url"] + "/",
@@ -240,15 +241,21 @@ def render_jsonld(meta, path):
         "image": SITE["site_url"] + "/assets/img/share.png?v=2",
         "founder": {"@id": tutor["@id"]},
         "areaServed": "Worldwide",
-        "availableLanguage": ["en"],
         "description": "One-to-one online English lessons with " + SITE["owner"] + ", a British tutor based in Essex, UK: Business English, IELTS and ECL exam preparation.",
         "sameAs": list(SITE.get("social", {}).values()),
     }
     graph = [business, tutor]
+    if path == "/":
+        graph.append({"@type": "WebSite", "@id": SITE["site_url"] + "/#website", "name": SITE["site_name"],
+                      "url": SITE["site_url"] + "/", "inLanguage": "en-GB", "publisher": {"@id": business["@id"]}})
     services = meta.get("services")
     if services:
         for key in services:
             pk = SITE["packages"][key]
+            # Only mark up a price that a visitor can read on this page.
+            figure = re.escape(price(pk["price"]).lstrip(SITE["currency"]))
+            if not re.search(rf"£\s?{figure}(?![\d.,]*\d)|(?<![\d.,]){figure}\s?(?:£|GBP)", html.unescape(body)):
+                continue
             graph.append({
                 "@type": "Service",
                 "name": pk["name"],
@@ -336,7 +343,7 @@ def load_quizzes():
 
 
 def gap(text):
-    return re.sub(r"_{3,}", '<span class="gap" aria-label="gap">______</span>', text)
+    return re.sub(r"_{3,}", '<span class="gap" role="img" aria-label="gap">______</span>', text)
 
 
 def render_quiz_card(q):
@@ -419,7 +426,8 @@ def render_quiz(q, quizzes):
         else:
             answers = html.escape(json.dumps(item["answers"], ensure_ascii=False), quote=True)
             exact = ' data-exact="1"' if item.get("exact") else ""
-            label = html.escape(item.get("prompt") or "Type your answer")
+            spoken = re.sub(r"_{3,}", "(gap)", re.sub(r"<[^>]+>", "", item.get("prompt") or "Type your answer"))
+            label = html.escape(f"Question {i + 1}: {html.unescape(spoken)}")
             body = (f'<form class="q-type" data-answers="{answers}"{exact}>'
                     f'<input type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="{label}" placeholder="Type your answer">'
                     f'<button type="submit" class="button button-small">Check</button></form>')
@@ -428,7 +436,7 @@ def render_quiz(q, quizzes):
         rows.append(
             f'<li class="q" {attrs}>{head}<div class="q-card"><span class="q-num">{i + 1}</span><div class="q-body">'
             f'{ctx}{prompt}{hint}{body}'
-            f'<div class="q-feedback" hidden><p class="q-verdict" aria-live="polite"></p>{answer_line}'
+            f'<div class="q-feedback" hidden><p class="q-verdict"></p>{answer_line}'
             f'<p class="q-explain">{item["explain"]}</p>{note}</div></div></div></li>')
     level_box = ""
     ls = SITE.get("level_signup", {})
@@ -655,6 +663,41 @@ def share_image(rel):
     return f"{SITE['site_url']}/assets/img/share.png?v=2"
 
 
+# The same page for readers of different languages. Each row names every version,
+# and every version gets the full row, so the links always point both ways.
+TRANSLATIONS = [
+    {"en": "/", "hu": "/hu", "pl": "/pl", "es": "/es", "it": "/it", "fr": "/fr", "zh-Hans": "/zh", "ar": "/ar", "en-IN": "/in"},
+    {"en": "/business-english", "hu": "/hu/uzleti-angol-online-anyanyelvi-tanarral",
+     "pl": "/pl/angielski-biznesowy-online-z-brytyjskim-lektorem", "es": "/es/ingles-de-negocios-online-con-profesor-britanico",
+     "it": "/it/inglese-commerciale-online-con-insegnante-britannico",
+     "fr": "/fr/cours-anglais-professionnel-en-ligne-avec-professeur-britannique"},
+    {"en": "/ielts", "pl": "/pl/przygotowanie-do-ielts-online", "es": "/es/preparacion-ielts-online-con-profesor-nativo",
+     "it": "/it/preparazione-ielts-online-con-insegnante-madrelingua"},
+    {"en": "/exam-prep", "hu": "/hu/ecl-c1-angol-nyelvvizsga-felkeszites-online"},
+    {"en": "/guides/common-job-interview-questions-in-english", "hu": "/hu/allasinterju-angolul-igy-keszulj-fel",
+     "pl": "/pl/rozmowa-kwalifikacyjna-po-angielsku-jak-sie-przygotowac", "es": "/es/entrevista-de-trabajo-en-ingles-como-prepararte",
+     "it": "/it/colloquio-di-lavoro-in-inglese-come-prepararsi"},
+    {"en": "/guides/how-to-chase-an-unpaid-invoice-in-english", "fr": "/fr/lettre-de-relance-facture-impayee-en-anglais-modeles"},
+    {"en": "/guides/is-the-ecl-exam-accepted-for-university-and-work", "hu": "/hu/elfogadjak-e-az-ecl-nyelvvizsgat"},
+]
+
+
+def render_hreflang(path, by_path):
+    row = next((r for r in TRANSLATIONS if path in r.values()), None)
+    if not row:
+        return ""
+    for lang, p in row.items():
+        if p not in by_path or by_path[p].get("noindex") or by_path[p].get("draft"):
+            raise SystemExit(f"TRANSLATIONS: {p} is not an indexable page")
+    return "\n".join(f'<link rel="alternate" hreflang="{lang}" href="{SITE["site_url"]}{p}">'
+                     for lang, p in [*row.items(), ("x-default", row["en"])])
+
+
+def page_title(title):
+    """Drop the site name where it would push the title past what Google shows."""
+    return title.removesuffix(" | Tutor Lawrence") if len(title) > 65 else title
+
+
 def render_nav(current):
     links = []
     for href, label in NAV:
@@ -746,15 +789,16 @@ def main():
             continue
         robots = '<meta name="robots" content="noindex">' if meta.get("noindex") else ""
         extra = {
-            "title": html.escape(meta["title"]),
+            "title": html.escape(page_title(meta["title"])),
             "description": html.escape(meta["description"]),
             "path": path,
             "canonical": SITE["site_url"] + path,
             "nav": render_nav(path),
             "version": version,
             "robots": robots,
+            "hreflang": render_hreflang(path, by_path),
+            "chrome_lang": "" if meta.get("lang", "en").startswith("en") else ' lang="en-GB"',
             "lang": meta.get("lang", "en-GB"),
-            "jsonld": render_jsonld(meta, path),
             "share_image": share_image(p["rel"]),
             "guides_list": render_guides_list(guides),
             "quizzes_list": render_quizzes_list(quizzes),
@@ -764,6 +808,7 @@ def main():
         extra["signup_scripts"] = ""
         extra["announcement"] = render_announcement(path, meta.get("lang", "en"))
         content = add_quiz_link(add_byline(fill(p["body"], extra), meta), meta, path, quizzes)
+        extra["jsonld"] = render_jsonld(meta, path, re.sub(r"<[^>]+>", " ", content))
         content = add_guide_nav(content, meta, path, by_path)
         # The forms' third-party scripts (Google reCAPTCHA, MailerLite) load only
         # once a visitor starts using a form, so reading a page stores nothing
@@ -798,7 +843,10 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(out, encoding="utf-8")
         if not meta.get("noindex"):
-            sitemap.append((SITE["site_url"] + path, meta.get("updated") or meta.get("published")))
+            when = meta.get("updated") or meta.get("published")
+            if path == "/guides":  # the list changes whenever a guide does
+                when = max(g["meta"].get("updated") or g["meta"]["published"] for g in guides if g["meta"].get("lang", "en") == "en")
+            sitemap.append((SITE["site_url"] + path, when))
 
     # lastmod only where a page has a real date, so Google can trust it.
     urls = "".join(
@@ -843,6 +891,9 @@ def main():
         f"- [Packages and prices]({SITE['site_url']}/packages)",
         f"- [Free English quizzes]({SITE['site_url']}/quizzes), including a [free English level test]({SITE['site_url']}/quizzes/english-level-test)",
         f"- [Free guides]({SITE['site_url']}/guides) on work emails, meetings, interviews, IELTS and the ECL",
+        *(f"- [{hub_label(p)}]({SITE['site_url']}{p['hub']})" for p in GUIDE_PATHS.values() if "#" not in p["hub"]),
+        f"- [Voice coaching for creators]({SITE['site_url']}/creators)",
+        f"- [Contact]({SITE['site_url']}/contact)",
         f"- [About Lawrence]({SITE['site_url']}/about)",
         f"- [Reviews on Trustpilot]({SITE['social']['trustpilot']})",
         "",
