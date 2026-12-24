@@ -70,7 +70,7 @@ def render_facts(key):
         ("Price", prices + ". Fixed price, no subscription."),
         ("Lesson length", f"{SITE['lesson_minutes']} minutes, one-to-one, online by Google Meet."),
         ("Times", "Weekday early mornings and evenings, and weekends, UK time. The booking calendar shows times in your own time zone, so students abroad can book too."),
-        ("Your tutor", f"{SITE['owner']}, a British tutor teaching from England since {SITE['since']}. {SITE['lessons']} lessons taught. No agency."),
+        ("Your tutor", f"{SITE['owner']}, a British tutor based in Essex, UK, teaching since {SITE['since']}. {SITE['lessons']} lessons taught. No agency."),
         ("How to book", f'<a href="{SITE["booking_url"]}" data-booking="facts">Book a free {SITE["call_minutes"]}-minute call</a>. We agree a plan, you buy the package, then you book your lessons online.'),
     ]
     body = "".join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
@@ -221,7 +221,10 @@ def render_jsonld(meta, path):
         "@type": "Person",
         "@id": SITE["site_url"] + "/#lawrence",
         "name": SITE["owner"],
-        "jobTitle": "English tutor",
+        "jobTitle": "Online English tutor",
+        "description": SITE["owner"] + " is a British English tutor based in Essex, UK, teaching adults one-to-one online.",
+        "homeLocation": {"@type": "AdministrativeArea", "name": "Essex, England, United Kingdom"},
+        "worksFor": {"@id": SITE["site_url"] + "/#business"},
         "url": SITE["site_url"] + "/about",
         "image": SITE["site_url"] + "/assets/img/lawrence-480.jpg?v=2",
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Goldsmiths, University of London"},
@@ -238,7 +241,7 @@ def render_jsonld(meta, path):
         "founder": {"@id": tutor["@id"]},
         "areaServed": "Worldwide",
         "availableLanguage": ["en"],
-        "description": "One-to-one online English lessons with a British tutor: Business English, IELTS and ECL exam preparation.",
+        "description": "One-to-one online English lessons with " + SITE["owner"] + ", a British tutor based in Essex, UK: Business English, IELTS and ECL exam preparation.",
         "sameAs": list(SITE.get("social", {}).values()),
     }
     graph = [business, tutor]
@@ -811,7 +814,7 @@ def main():
     lines = [
         f"# {SITE['site_name']}",
         "",
-        f"> One-to-one online English lessons with {SITE['owner']}, a British tutor teaching from England: "
+        f"> One-to-one online English lessons with {SITE['owner']}, a British tutor based in Essex, UK (Lawrence is his first name, not a place): "
         "Business English, job interview English, IELTS (including IELTS for UKVI), ECL C1 and B2 exam preparation, "
         f"B2 speaking for UK settlement (ILR), and conversational English. {SITE['lessons']} lessons taught. Every lesson is with Lawrence; no agency.",
         "",
