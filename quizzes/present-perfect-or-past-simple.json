@@ -135,7 +135,8 @@
     "'s gone",
     "s gone"
    ],
-   "explain": "<b>Has gone</b> = she went and is still there. <i>Has been</i> would mean she went and came back."
+   "explain": "<b>Has gone</b> = she went and is still there. <i>Has been</i> would mean she went and came back.",
+   "exact": true
   },
   {
    "type": "type",
@@ -143,7 +144,8 @@
    "answers": [
     "finished"
    ],
-   "explain": "<i>Last month</i> is a finished time: <b>past simple</b>."
+   "explain": "<i>Last month</i> is a finished time: <b>past simple</b>.",
+   "exact": true
   },
   {
    "type": "mc",

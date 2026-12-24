@@ -203,7 +203,7 @@
     "government"
    ],
    "exact": true,
-   "explain": "There is a silent n: gover<b>n</b>ment."
+   "explain": "Don't forget the n in the middle, which is easy to miss when you hear the word: gover<b>n</b>ment."
   },
   {
    "type": "type",
@@ -258,10 +258,10 @@
    "prompt": "Choose the correct form.",
    "options": [
     "had seen",
-    "saw",
+    "sees",
     "has seen"
    ],
-   "explain": "Reported speech moves the past simple back to the past perfect."
+   "explain": "Reported speech usually moves the past simple back to the past perfect. In everyday English you'll also hear the past simple here."
   },
   {
    "type": "mc",

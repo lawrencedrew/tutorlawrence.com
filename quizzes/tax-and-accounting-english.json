@@ -212,6 +212,7 @@
    "hint": "Spanish: dar el visto bueno",
    "answers": [
     "sign off",
+    "sign off on",
     "approve"
    ],
    "explain": "<b>to sign off</b> = dar el visto bueno."
@@ -279,14 +280,14 @@
   {
    "type": "mc",
    "part": "False friends",
-   "prompt": "What is the English accounting term for <i>cobrar</i>?",
+   "prompt": "What is the English accounting term for <i>cobrar (una factura a un cliente)</i>?",
    "options": [
     "collect (payment)",
     "charge",
     "cobble",
     "cash out"
    ],
-   "explain": "<i>Cobrar</i> from a customer is to <b>collect</b> payment. To charge is to ask for a price."
+   "explain": "<i>Cobrar</i> an invoice is to <b>collect</b> payment. <i>Cobrar</i> can also mean charge (ask for a price), but here the invoice has already been sent."
   }
  ]
 }

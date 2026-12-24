@@ -85,9 +85,9 @@
    "prompt": "Choose the correct answer.",
    "options": [
     "came up with",
-    "came across",
+    "came up to",
     "came down with",
-    "came round to"
+    "came into"
    ],
    "explain": "To <b>come up with</b> an idea = to think of it."
   },
@@ -134,7 +134,7 @@
    "options": [
     "took over",
     "took off",
-    "took up",
+    "took in",
     "took after"
    ],
    "explain": "To <b>take over</b> = to take control or responsibility."
@@ -177,7 +177,7 @@
   },
   {
    "type": "type",
-   "prompt": "Complete: <i>Hold ___, I'll put you through.</i> (= wait on the phone)",
+   "prompt": "Complete: <i>Could you hold ___ a moment? I'll put you through.</i> (= wait on the phone)",
    "answers": [
     "on"
    ],

@@ -39,10 +39,10 @@
    "type": "mc",
    "part": "Grammar",
    "context": "If I had accepted that job offer, I ___ in Hamburg now.",
-   "explain": "A mixed conditional: past condition (<i>had accepted</i>), present result (<i>now</i>).",
+   "explain": "A mixed conditional: past condition (<i>had accepted</i>), present result (<i>now</i>). <i>I would live</i> is also possible, but the continuous is more natural for where you are living now.",
    "options": [
     "would be living",
-    "would live",
+    "will live",
     "would have lived",
     "will be living"
    ],
@@ -113,7 +113,7 @@
    "options": [
     "would stop",
     "stop",
-    "stopped",
+    "will stop",
     "had stopped"
    ],
    "prompt": "Choose the best answer.",
@@ -137,11 +137,11 @@
    "type": "mc",
    "part": "Grammar",
    "context": "The board insisted that he ___ with immediate effect.",
-   "explain": "After <i>insist, demand, recommend, suggest that</i>, formal English uses the base form: <i>he resign</i>. British English also accepts <i>should resign</i>.",
+   "explain": "After <i>insist, demand, recommend, suggest that</i>, formal English uses the base form: <i>he resign</i>. British English also uses <i>should resign</i>, and in less formal style <i>that he resigned</i>.",
    "options": [
     "resign",
-    "resigns",
-    "resigned",
+    "to resign",
+    "resigning",
     "will resign"
    ],
    "prompt": "Choose the best answer."
@@ -153,7 +153,8 @@
    "explain": "<i>No sooner</i> + inverted past perfect + <i>than</i>. The auxiliary comes before the subject.",
    "answers": [
     "had she left"
-   ]
+   ],
+   "exact": true
   },
   {
    "type": "mc",
@@ -172,12 +173,12 @@
   {
    "type": "mc",
    "part": "Vocabulary",
-   "context": "If you're free, we could ___ meet on Friday instead.",
+   "context": "I can't promise anything, but the parts might arrive on Friday, or ___ on Monday.",
    "explain": "<i>possibly</i> = maybe. <i>eventually</i> means in the end, after a long time.",
    "options": [
     "possibly",
     "eventually",
-    "actually",
+    "recently",
     "currently"
    ],
    "prompt": "Choose the best answer.",
@@ -186,13 +187,13 @@
   {
    "type": "mc",
    "part": "Vocabulary",
-   "context": "What is the ___ exchange rate between the euro and the pound?",
-   "explain": "<i>current</i> = existing now. <i>actual</i> means real, as opposed to estimated.",
+   "context": "Who is your ___ employer? I know you used to work for a bank.",
+   "explain": "<i>current</i> = existing now. <i>actual</i> means real, as opposed to imagined or estimated.",
    "options": [
     "current",
     "actual",
     "topical",
-    "present-day"
+    "topic"
    ],
    "prompt": "Choose the best answer.",
    "note": "German speakers: <i>aktuell</i> = current; actual = <i>tatsächlich</i>."
@@ -243,15 +244,15 @@
    "type": "mc",
    "part": "Vocabulary",
    "context": "The new findings stand in ___ contrast to the earlier research.",
-   "explain": "<b>Stark contrast</b> is the standard collocation (<i>sharp contrast</i> is also used).",
+   "explain": "<b>Stark contrast</b> is a standard collocation. <i>Sharp contrast</i> is also used.",
    "options": [
     "stark",
-    "strong",
+    "heavy",
     "hard",
-    "sharp-edged"
+    "steep"
    ],
    "prompt": "Choose the best answer.",
-   "note": "German speakers: In English, <i>stark</i> means harsh or very obvious, not strong."
+   "note": "German speakers: In English, <i>stark</i> means harsh or very obvious. It isn't a translation of German <i>stark</i>."
   },
   {
    "type": "mc",
@@ -299,11 +300,11 @@
    "type": "mc",
    "part": "Vocabulary",
    "context": "The negotiations ___ when neither side was willing to compromise.",
-   "explain": "<i>break down</i> = fail or collapse. <i>break off</i> = end suddenly. <i>break out</i> = start (a war, a fire).",
+   "explain": "<i>break down</i> = fail or collapse. <i>break out</i> = start suddenly (a war, a fire). <i>break in</i> = enter by force, or interrupt.",
    "options": [
     "broke down",
-    "broke up",
-    "broke off",
+    "broke through",
+    "broke in",
     "broke out"
    ],
    "prompt": "Choose the best answer."
@@ -325,13 +326,13 @@
   {
    "type": "mc",
    "part": "Mixed challenge",
-   "context": "I'll ___ the report to you by Friday, so you can review it over the weekend.",
-   "explain": "<i>send</i> = <i>schicken</i>. You <i>receive</i> or <i>get</i> something; you <i>become</i> something.",
+   "context": "I ___ an email from the client this morning, so we can start work today.",
+   "explain": "<b>Get</b> an email = receive one. <i>Become</i> means start to be: <i>she became a manager</i>.",
    "options": [
-    "send",
+    "got",
+    "became",
     "become",
-    "get",
-    "receive"
+    "did"
    ],
    "prompt": "Choose the best answer.",
    "note": "German speakers: <i>bekommen</i> = get or receive, never become."
@@ -340,7 +341,7 @@
    "type": "mc",
    "part": "Mixed challenge",
    "context": "Which sentence has natural word order?",
-   "explain": "Frequency adverbs go before the main verb but after <i>be</i> and auxiliaries.",
+   "explain": "Frequency adverbs go before the main verb but after <i>be</i> and auxiliaries. Here <i>have</i> is the main verb.",
    "options": [
     "I always have breakfast at seven.",
     "I have always breakfast at seven.",

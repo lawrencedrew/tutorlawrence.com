@@ -223,7 +223,7 @@
   },
   {
    "type": "mc",
-   "context": "Have you ___ been to London?",
+   "context": "This is the best film I've ___ seen.",
    "prompt": "Choose the correct answer.",
    "options": [
     "ever",
@@ -231,7 +231,7 @@
     "already",
     "still"
    ],
-   "explain": "<b>Ever</b> asks about any time in your life: <i>Have you ever been…?</i>",
+   "explain": "<b>Ever</b> means at any time in your life. It often follows a superlative: <i>the best film I've ever seen</i>.",
    "part": "Intermediate (B1)"
   },
   {
@@ -253,9 +253,9 @@
    "prompt": "Choose the correct answer.",
    "options": [
     "had already started",
-    "already started",
+    "already starts",
     "has already started",
-    "was already starting"
+    "will already start"
    ],
    "explain": "One past action before another: <b>past perfect</b>.",
    "part": "Upper intermediate (B2)"
@@ -400,7 +400,7 @@
     "that",
     "it"
    ],
-   "explain": "<b>Which</b> can refer back to a whole clause. <i>That</i> can't be used after a comma.",
+   "explain": "<b>Which</b> can refer back to a whole clause. <i>That</i> can't be used in this kind of clause, after a comma.",
    "part": "Advanced (C1)"
   },
   {
@@ -424,7 +424,7 @@
     "miss",
     "to miss",
     "missing",
-    "have missed"
+    "missed"
    ],
    "explain": "<b>Would sooner</b>, like <i>would rather</i>, is followed by the bare infinitive.",
    "part": "Advanced (C1)"
