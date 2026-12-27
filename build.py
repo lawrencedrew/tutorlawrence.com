@@ -193,7 +193,7 @@ def render_lang_list(pages, lang, here):
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
 
 
-ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/in"}
+ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/in", "/zh", "/ar"}
 
 
 def render_announcement(path, lang):
@@ -204,7 +204,8 @@ def render_announcement(path, lang):
     text = ann["text"].get(lang) or ann["text"].get("en")
     if not text:
         return ""
-    return (f'<div class="announce"><div class="wrap"><a href="{ann.get("link", "/packages")}">'
+    rtl = ' dir="rtl"' if lang == "ar" else ""
+    return (f'<div class="announce"{rtl}><div class="wrap"><a href="{ann.get("link", "/packages")}">'
             f'{html.escape(text)}</a></div></div>')
 
 
