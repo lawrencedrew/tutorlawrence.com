@@ -6,6 +6,13 @@
  "topic": "English for work",
  "minutes": 10,
  "intro": "Twenty-one questions on the expressions people use in warehouses, transport and operations teams: meanings that are easy to mix up, formal and informal register, and the right reply to a client.",
+ "related": [
+  "logistics-vocabulary"
+ ],
+ "service": {
+  "href": "/business-english-for-logistics",
+  "text": "Work in logistics? See how one-to-one <b>Business English for logistics</b> lessons work"
+ },
  "questions": [
   {
    "type": "mc",

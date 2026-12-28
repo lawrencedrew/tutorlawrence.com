@@ -1,0 +1,331 @@
+{
+ "slug": "logistics-vocabulary",
+ "title": "Logistics English vocabulary quiz: 25 questions",
+ "description": "A free logistics English quiz: Incoterms, CMR and POD, lead time, demurrage, FIFO and FEFO, SKU, OTIF and 3PL, with a clear explanation for every answer.",
+ "level": "B1–C1",
+ "topic": "English for work",
+ "minutes": 12,
+ "published": "2026-12-28",
+ "intro": "Twenty-five questions on the terms you meet in transport, warehousing and shipping documents, including the ones that look alike and mean different things. Every answer comes with a short explanation.",
+ "related": [
+  "logistics-and-operations-english"
+ ],
+ "service": {
+  "href": "/business-english-for-logistics",
+  "text": "Work in logistics? See how one-to-one <b>Business English for logistics</b> lessons work"
+ },
+ "questions": [
+  {
+   "type": "mc",
+   "context": "The supplier's ______ has gone from 10 days to 25, so we're ordering earlier.",
+   "prompt": "Which term fills the gap?",
+   "options": [
+    "lead time",
+    "dwell time",
+    "turnaround time",
+    "free time"
+   ],
+   "explain": "<b>Lead time</b> runs from placing an order to receiving the goods.",
+   "part": "Transport"
+  },
+  {
+   "type": "mc",
+   "context": "The lorry arrived at 07:00 but sat at the gate until 10:00, when a loading bay finally became free.",
+   "prompt": "Which term describes those three hours?",
+   "options": [
+    "Dwell time",
+    "Lead time",
+    "Transit time",
+    "The last mile"
+   ],
+   "explain": "<b>Dwell time</b> is time spent waiting in one place. <i>Transit time</i> is the journey itself.",
+   "part": "Transport"
+  },
+  {
+   "type": "mc",
+   "context": "We only have six pallets for Milan. Paying for a whole truck makes no sense.",
+   "prompt": "What is the sensible option?",
+   "options": [
+    "Groupage: sharing a truck with other customers' goods",
+    "A full truckload (FTL)",
+    "A backhaul",
+    "Safety stock"
+   ],
+   "explain": "<b>Groupage</b>, also called <b>LTL</b> (less than truckload), puts goods from different customers on one vehicle. With <b>FTL</b> you book the whole truck.",
+   "part": "Transport"
+  },
+  {
+   "type": "mc",
+   "context": "Our trucks go to Germany full but come back empty. If we could find ______, we'd cut our cost per kilometre.",
+   "prompt": "Which term fills the gap?",
+   "options": [
+    "backhaul loads",
+    "groupage loads",
+    "demurrage",
+    "cross-docking"
+   ],
+   "explain": "A <b>backhaul</b> is a load carried on the return journey. Driving back with nothing on board is called <i>empty running</i>.",
+   "part": "Transport"
+  },
+  {
+   "type": "mc",
+   "context": "Moving goods between our two hubs is cheap. What really costs us is getting each parcel to the customer's door.",
+   "prompt": "The expensive part is…",
+   "options": [
+    "the last mile",
+    "the lead time",
+    "the backhaul",
+    "the turnaround time"
+   ],
+   "explain": "The <b>last mile</b> is the final stage of a delivery, from the local depot to the customer.",
+   "part": "Transport"
+  },
+  {
+   "type": "type",
+   "part": "Transport",
+   "context": "We paid €600 in ___ because the container stayed at the port too long.",
+   "hint": "It starts with “d”",
+   "answers": [
+    "demurrage"
+   ],
+   "explain": "<b>Demurrage</b> is a charge for keeping a container at the port or terminal beyond the free time. Some road carriers also use the word for waiting-time charges."
+  },
+  {
+   "type": "mc",
+   "prompt": "Under which Incoterm does the seller pay for transport to the buyer's country <i>and</i> the import duties there?",
+   "options": [
+    "DDP (Delivered Duty Paid)",
+    "DAP (Delivered at Place)",
+    "EXW (Ex Works)",
+    "FCA (Free Carrier)"
+   ],
+   "explain": "Under <b>DDP</b> the seller takes on almost all the costs, including import clearance and duties. Under <i>DAP</i> the seller delivers to the named place, but the buyer deals with import clearance and duties.",
+   "part": "Incoterms"
+  },
+  {
+   "type": "mc",
+   "context": "The buyer's truck collects from our warehouse. Once the goods are ready for collection, the buyer handles everything: loading, transport and customs.",
+   "prompt": "Which Incoterm is this?",
+   "options": [
+    "EXW (Ex Works)",
+    "DDP (Delivered Duty Paid)",
+    "DAP (Delivered at Place)",
+    "CIF (Cost, Insurance and Freight)"
+   ],
+   "explain": "<b>Ex Works</b> puts the least responsibility on the seller. The buyer takes over at the seller's premises.",
+   "part": "Incoterms"
+  },
+  {
+   "type": "mc",
+   "context": "A lorry is taking goods by road from Rotterdam to Lyon.",
+   "prompt": "Which transport document travels with it?",
+   "options": [
+    "A CMR consignment note",
+    "A bill of lading",
+    "An air waybill",
+    "A pro forma invoice"
+   ],
+   "explain": "The <b>CMR note</b> is the standard consignment note for international road transport in Europe. A <i>bill of lading</i> is for sea freight and an <i>air waybill</i> is for air freight.",
+   "part": "Documents"
+  },
+  {
+   "type": "mc",
+   "prompt": "On a CMR note, who is the <b>consignee</b>?",
+   "options": [
+    "The party who receives the goods",
+    "The party who sends the goods",
+    "The company that transports the goods",
+    "The company that insures the goods"
+   ],
+   "explain": "The <b>consignee</b> receives the goods. The <b>consignor</b> sends them.",
+   "part": "Documents"
+  },
+  {
+   "type": "mc",
+   "context": "A client insists that last week's delivery never arrived.",
+   "prompt": "What should you ask the carrier for first?",
+   "options": [
+    "The signed POD",
+    "The pro forma invoice",
+    "The packing list",
+    "The booking confirmation"
+   ],
+   "explain": "<b>POD</b> means <b>proof of delivery</b>: the document the receiver signs when the goods arrive.",
+   "part": "Documents"
+  },
+  {
+   "type": "mc",
+   "context": "For yoghurt, we always pick the batch with the earliest expiry date, even if it arrived after another batch.",
+   "prompt": "Which picking rule is this?",
+   "options": [
+    "FEFO (first expired, first out)",
+    "FIFO (first in, first out)",
+    "LIFO (last in, first out)",
+    "Cross-docking"
+   ],
+   "explain": "<b>FEFO</b> goes by expiry date. <b>FIFO</b> goes by arrival date, so the oldest stock leaves first.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "mc",
+   "context": "Our Leeds site holds 4,200 SKUs.",
+   "prompt": "What does this tell you?",
+   "options": [
+    "It stocks 4,200 different product lines, counting each size or colour separately.",
+    "It holds 4,200 pallets.",
+    "It holds 4,200 individual items in total.",
+    "It has 4,200 storage locations."
+   ],
+   "explain": "An <b>SKU</b> (stock keeping unit) is one distinct item you track, so a T-shirt in three sizes is three SKUs. People say “S-K-U” or “skew”.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which of these is an example of cross-docking?",
+   "options": [
+    "Pallets from an incoming trailer go straight onto an outgoing trailer the same afternoon.",
+    "Three half-loads for one city are combined into a full trailer.",
+    "Slow-moving stock is moved to an overflow area.",
+    "A delayed shipment is sent through a different port."
+   ],
+   "explain": "<b>Cross-docking</b> means goods move from one vehicle to another with little or no time in storage. Combining small loads is <i>consolidating</i>.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "mc",
+   "context": "Item 4471 ran out on Monday. By Wednesday, 300 orders were waiting to be dispatched.",
+   "prompt": "Which description is accurate?",
+   "options": [
+    "A stockout caused a backlog.",
+    "A backlog caused a stockout.",
+    "A bottleneck caused shrinkage.",
+    "Shrinkage caused a lead time."
+   ],
+   "explain": "Running out of an item is a <b>stockout</b>. The orders that pile up as a result are the <b>backlog</b>.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "mc",
+   "context": "The report shows shrinkage of 1.4 per cent at the northern site.",
+   "prompt": "What does this figure measure?",
+   "options": [
+    "Stock lost through theft, damage or admin errors",
+    "The drop in orders since last quarter",
+    "Damage caused by tight stretch wrap",
+    "The reduction in storage space"
+   ],
+   "explain": "<b>Shrinkage</b> is stock that should be there but isn't. It has nothing to do with <i>shrink wrap</i>.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "mc",
+   "context": "Picking is fast and packing is fast, but every order waits 40 minutes at the single label printer.",
+   "prompt": "In this process, the label printer is…",
+   "options": [
+    "a bottleneck",
+    "a backlog",
+    "a stockout",
+    "a stopgap"
+   ],
+   "explain": "A <b>bottleneck</b> is the point that slows down everything after it. The pile of waiting orders is the <i>backlog</i>.",
+   "part": "In the warehouse"
+  },
+  {
+   "type": "type",
+   "part": "In the warehouse",
+   "context": "We keep two weeks of ___ stock in case a delivery is late or demand suddenly rises.",
+   "hint": "It starts with “s”",
+   "answers": [
+    "safety"
+   ],
+   "explain": "<b>Safety stock</b>, also called <i>buffer stock</i>, is extra stock held in case something goes wrong."
+  },
+  {
+   "type": "mc",
+   "context": "Our OTIF score dropped to 91% last month.",
+   "prompt": "Which delivery counts as a failure under OTIF?",
+   "options": [
+    "It arrived in the agreed slot, but two cartons were missing.",
+    "It arrived complete, 20 minutes into a two-hour slot.",
+    "It arrived complete and on time, but the driver was rude.",
+    "It arrived complete and on time, but the client was busy."
+   ],
+   "explain": "<b>OTIF</b> means <b>on time, in full</b>. Missing cartons means it wasn't in full.",
+   "part": "Performance and costs"
+  },
+  {
+   "type": "mc",
+   "context": "Tolls went up 6%, but we've decided to absorb the increase.",
+   "prompt": "Who pays the extra cost?",
+   "options": [
+    "We do, out of our own margin.",
+    "Our customers do, through higher prices.",
+    "The carrier does.",
+    "Nobody, because the increase was cancelled."
+   ],
+   "explain": "To <b>absorb</b> a cost is to pay it yourself. The opposite is to <i>pass it on</i> to your customers.",
+   "part": "Performance and costs"
+  },
+  {
+   "type": "mc",
+   "context": "Since we started selling online, ______ has doubled: returns, repairs and recycling.",
+   "prompt": "Which term fills the gap?",
+   "options": [
+    "reverse logistics",
+    "the last mile",
+    "backhaul",
+    "shrinkage"
+   ],
+   "explain": "<b>Reverse logistics</b> covers everything that comes back from the customer to you.",
+   "part": "Performance and costs"
+  },
+  {
+   "type": "mc",
+   "context": "We don't run our own warehouse in Germany. We use a 3PL.",
+   "prompt": "What is a 3PL?",
+   "options": [
+    "An outside company that provides storage, transport or both",
+    "A minimum order of three pallets",
+    "A company that only insures freight",
+    "The third level of the racking"
+   ],
+   "explain": "A <b>3PL</b> is a <b>third-party logistics provider</b>: a company you outsource logistics work to.",
+   "part": "Performance and costs"
+  },
+  {
+   "type": "mc",
+   "context": "(1) The carrier has pushed back the collection.<br>(2) The client pushed back on our new rates.",
+   "prompt": "What do the two sentences mean?",
+   "options": [
+    "(1) The collection is later. (2) The client resisted the rates.",
+    "(1) The collection is earlier. (2) The client accepted the rates.",
+    "Both mean that something was postponed.",
+    "Both mean that someone refused."
+   ],
+   "explain": "To <b>push something back</b> is to move it to a later time. To <b>push back on</b> something is to resist it. The small word <i>on</i> changes the meaning.",
+   "part": "Writing to carriers and clients"
+  },
+  {
+   "type": "mc",
+   "prompt": "Which sentence uses <i>expedite</i> correctly?",
+   "options": [
+    "Could you expedite the customs clearance? The client needs the goods by Thursday.",
+    "The meeting has been expedited until next week.",
+    "Please expedite me the invoice by email.",
+    "The driver expedited at the depot for two hours."
+   ],
+   "explain": "To <b>expedite</b> something is to make it happen faster. It doesn't mean to postpone, to send or to wait.",
+   "part": "Writing to carriers and clients"
+  },
+  {
+   "type": "type",
+   "part": "Writing to carriers and clients",
+   "context": "I don't have the exact weights yet. I'll get ___ to you by noon.",
+   "hint": "One word. Not “return to you”",
+   "answers": [
+    "back"
+   ],
+   "explain": "To reply later is to <b>get back to</b> someone. <i>I'll return to you</i> is a common mistake, translated from other languages."
+  }
+ ]
+}

@@ -44,6 +44,9 @@ FACTS = {
     "finance": ("English lessons for finance and accounting: key facts", ["business"],
         "Adults working in finance, accounts payable and receivable, bookkeeping, tax or audit. Level B1 and above.",
         "Month-end meetings, payment and timesheet reminders, explaining figures, presentations, emails, listening to fast speakers and grammar."),
+    "logistics": ("English lessons for logistics: key facts", ["business"],
+        "Adults working in transport, warehousing, freight forwarding, purchasing or supply chain. Level B1 and above.",
+        "Emails to carriers and clients, delays and claims, calls and meetings, negotiating rates, trade vocabulary, listening to fast speakers and grammar."),
     "ielts": ("IELTS lessons: key facts", ["ielts"],
         "Adults who need an IELTS score for university, professional registration, a UK visa or a move abroad. Academic, General Training and IELTS for UKVI.",
         "Speaking mocks, Writing Task 1 and Task 2 marked against the band descriptors, and timing for Reading and Listening. You can focus on one paper, such as speaking."),
@@ -446,13 +449,16 @@ def render_quiz(q, quizzes):
     if q.get("bands"):
         bands = ' data-bands="' + html.escape(json.dumps(q["bands"], ensure_ascii=False), quote=True) + '"'
     others = [o for o in quizzes if o["slug"] != q["slug"]]
-    others.sort(key=lambda o: (o["topic"] != q["topic"], o["title"]))
+    others.sort(key=lambda o: (o["slug"] not in q.get("related", []), o["topic"] != q["topic"], o["title"]))
     more = "".join(render_quiz_card(o) for o in others[:4])
     guides = ""
     if q.get("guides"):
         guides = ('<section class="band-sheet"><div class="wrap prose"><h2>Read more in the free guides</h2><ul>'
                   + "".join(f'<li><a href="{html.escape(g["href"])}">{html.escape(g["title"])}</a></li>' for g in q["guides"])
                   + "</ul></div></section>\n\n")
+    service = ""
+    if q.get("service"):
+        service = f'<p class="quiz-service"><a href="{html.escape(q["service"]["href"])}">{q["service"]["text"]}</a>.</p>\n    '
     return f"""
 <section class="hero page-hero">
   <div class="wrap">
@@ -489,7 +495,7 @@ def render_quiz(q, quizzes):
   <div class="wrap">
     <h2>More quizzes</h2>
     <ul class="guide-list">{more}</ul>
-    <p class="more-link"><a href="/quizzes">All free English quizzes</a></p>
+    {service}<p class="more-link"><a href="/quizzes">All free English quizzes</a></p>
   </div>
 </section>
 
@@ -883,6 +889,7 @@ def main():
         f"- [At a glance]({SITE['site_url']}/at-a-glance): facts, prices and how lessons work",
         f"- [Business English]({SITE['site_url']}/business-english)",
         f"- [Business English for finance and accounting]({SITE['site_url']}/business-english-for-finance)",
+        f"- [Business English for logistics]({SITE['site_url']}/business-english-for-logistics)",
         f"- [IELTS preparation]({SITE['site_url']}/ielts)",
         f"- [ECL exam preparation]({SITE['site_url']}/exam-prep)",
         f"- [Conversational English]({SITE['site_url']}/conversational-english)",
