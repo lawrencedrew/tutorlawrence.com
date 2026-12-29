@@ -96,7 +96,8 @@
         "Asking questions and giving both sides of an argument, the two things B1 speakers find hardest",
         "2 full mock speaking tests with written feedback"
       ],
-      "page": "/b2-speaking-for-settlement"
+      "page": "/b2-speaking-for-settlement",
+      "payment_link": "https://buy.stripe.com/bJeeVe6qJfTaasZ6jQabK0e"
     },
     "ecl": {
       "name": "ECL C1 course",
