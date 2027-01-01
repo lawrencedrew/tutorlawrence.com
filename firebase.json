@@ -422,7 +422,7 @@
           },
           {
             "key": "Content-Security-Policy-Report-Only",
-            "value": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://groot.mailerlite.com https://assets.mailerlite.com; connect-src 'self' https://cloudflareinsights.com https://assets.mailerlite.com https://groot.mailerlite.com; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; img-src 'self' data:; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://assets.mailerlite.com; frame-ancestors 'self'"
+            "value": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/ https://groot.mailerlite.com https://assets.mailerlite.com https://static.mailerlite.com https://assets.mlcdn.com; connect-src 'self' https://cloudflareinsights.com https://assets.mailerlite.com https://groot.mailerlite.com; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; img-src 'self' data:; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://assets.mailerlite.com; frame-ancestors 'self'"
           }
         ]
       },
