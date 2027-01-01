@@ -570,3 +570,8 @@ a:hover { color: var(--pen-dark); }
 .prose blockquote { margin-inline: 0; padding-left: 1rem; border-left: 3px solid var(--rule); }
 .prose blockquote p + p { margin-top: 0.8em; }
 .site-header .button { display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* Moved from inline style attributes so the Content-Security-Policy can block inline styles */
+.portrait-fig { max-width: clamp(8rem, (100vw - 51.9rem) * 999, 24rem); }
+.nowrap { white-space: nowrap; }
+.ml-start-hidden { display: none; }

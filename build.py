@@ -391,12 +391,12 @@ def render_level_signup(ls):
               <input type="hidden" name="anticsrf" value="true">
               <div class="ml-form-embedSubmit">
                 <button type="submit" class="button primary">Send me my plan</button>
-                <button disabled type="button" class="button loading" style="display:none">Sending…</button>
+                <button disabled type="button" class="button loading ml-start-hidden">Sending…</button>
               </div>
               <p class="signup-small">When you click into this form, it loads Google reCAPTCHA to stop spam sign-ups and MailerLite to send you the plan. Both store a small amount of data on your device. Details: <a href="/privacy">privacy policy</a> and <a href="/cookies">cookies</a>.</p>
             </form>
           </div>
-          <div class="row-success" style="display:none" role="status">
+          <div class="row-success ml-start-hidden" role="status">
             <p class="level-signup-title">Check your inbox</p>
             <p>I've sent you a short email to confirm your address. Click the button in it and your study plan will follow straight away. If it isn't there in a few minutes, look in your spam folder.</p>
           </div>
@@ -750,8 +750,7 @@ def main():
         shutil.copytree(item, dest) if item.is_dir() else shutil.copy2(item, dest)
 
     css = (OUT / "assets/css/site.css").read_bytes()
-    js = (OUT / "assets/js/site.js").read_bytes()
-    js += (OUT / "assets/js/quiz.js").read_bytes()
+    js = b"".join(f.read_bytes() for f in sorted((OUT / "assets/js").glob("*.js")))
     version = hashlib.sha1(css + js).hexdigest()[:8]
 
     layout = (SRC / "layout.html").read_text(encoding="utf-8")
@@ -826,22 +825,7 @@ def main():
             forms.append((ls["embed_id"], ls["form_id"]))
         forms = [(e, f) for e, f in forms if f"ml-subscribe-form-{e}" in content]
         if forms:
-            succ = "".join(
-                f'function ml_webform_success_{e}(){{var $=ml_jQuery||jQuery;'
-                f'$(".ml-subscribe-form-{e} .row-success").show();$(".ml-subscribe-form-{e} .row-form").hide();}}\n'
-                for e, f in forms)
-            takel = "".join(f'fetch("https://assets.mailerlite.com/jsonp/2807138/forms/{f}/takel").catch(function(){{}});' for e, f in forms)
-            sel = ",".join(f".ml-subscribe-form-{e} form" for e, f in forms)
-            extra["signup_scripts"] = (
-                '<script>' + succ +
-                '(function(){var done=false;function load(){if(done)return;done=true;'
-                '["https://www.google.com/recaptcha/api.js","https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519"]'
-                '.forEach(function(u){var s=document.createElement("script");s.src=u;s.async=true;document.body.appendChild(s);});'
-                + takel + '}'
-                f'document.querySelectorAll("{sel}").forEach(function(f){{'
-                '["focusin","pointerdown"].forEach(function(e){f.addEventListener(e,load,{once:true});});'
-                'f.addEventListener("submit",function(ev){if(!window.grecaptcha){ev.preventDefault();load();}});});})();</script>\n'
-            )
+            extra["signup_scripts"] = '<script src="/assets/js/ml-forms.js?v=' + extra["version"] + '" defer></script>\n'
         out = fill(layout, {**extra, "content": content})
         leftover = re.findall(r"\{\{[^}]+\}\}", out)
         if leftover:
