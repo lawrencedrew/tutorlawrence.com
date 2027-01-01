@@ -6,6 +6,7 @@
  "topic": "English for work",
  "minutes": 10,
  "intro": "For anyone learning to code or working in a tech team in English: core vocabulary, a word-bank exercise, and the phrases you need to ask for help, describe a problem and present your work.",
+ "service": {"href": "/business-english", "text": "Work in tech? See how one-to-one <b>Business English</b> lessons work"},
  "questions": [
   {
    "type": "mc",

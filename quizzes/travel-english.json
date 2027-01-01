@@ -6,6 +6,7 @@
  "topic": "Everyday English",
  "minutes": 8,
  "intro": "Twenty questions for your next trip: airports, trains, driving, hotels, sightseeing and problems. Many of them cover direct-translation mistakes, like <i>traffic cork</i> and <i>a camping</i>.",
+ "service": {"href": "/conversational-english", "text": "Want to use this when you speak? See how one-to-one <b>conversational English</b> lessons work"},
  "questions": [
   {
    "type": "mc",

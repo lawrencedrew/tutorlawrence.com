@@ -6,6 +6,7 @@
  "topic": "Grammar",
  "minutes": 15,
  "intro": "Twelve grammar questions, twelve vocabulary questions and six mixed ones, at the level of Cambridge C1 Advanced and similar exams. Some answers include a tip for German speakers, who often make these mistakes.",
+ "service": {"href": "/exam-prep", "text": "Preparing for an English exam at C1? See how one-to-one <b>ECL exam preparation</b> works"},
  "questions": [
   {
    "type": "mc",

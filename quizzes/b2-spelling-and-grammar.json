@@ -6,6 +6,7 @@
  "topic": "Grammar",
  "minutes": 12,
  "intro": "Twenty words that learners often misspell, including some that look like German words, then ten B2 grammar questions. Spelling answers must be exact.",
+ "service": {"href": "/exam-prep", "text": "Preparing for an English exam at B2? See how one-to-one <b>ECL exam preparation</b> works"},
  "questions": [
   {
    "type": "mc",

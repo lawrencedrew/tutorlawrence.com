@@ -702,7 +702,7 @@ def render_hreflang(path, by_path):
 
 def page_title(title):
     """Drop the site name where it would push the title past what Google shows."""
-    return title.removesuffix(" | Tutor Lawrence") if len(title) > 65 else title
+    return title.removesuffix(" | Tutor Lawrence") if len(title) > 60 else title
 
 
 def render_nav(current):
@@ -834,7 +834,7 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(out, encoding="utf-8")
         if not meta.get("noindex"):
-            when = meta.get("updated") or meta.get("published")
+            when = meta.get("updated") or meta.get("published") or meta.get("lastmod")
             if path == "/guides":  # the list changes whenever a guide does
                 when = max(g["meta"].get("updated") or g["meta"]["published"] for g in guides if g["meta"].get("lang", "en") == "en")
             sitemap.append((SITE["site_url"] + path, when))
