@@ -38,6 +38,7 @@
    "code": "C1"
   }
  ],
+ "service": {"href": "/packages", "text": "Know your level and want lessons? See <b>packages and prices</b>"},
  "questions": [
   {
    "type": "mc",

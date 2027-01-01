@@ -6,6 +6,7 @@
  "topic": "IELTS",
  "minutes": 6,
  "intro": "The vocabulary that moves IELTS Writing and Speaking scores from band 6 to band 7: describing trends in Task 1, accurate collocations in Task 2 and natural answers in the Speaking test.",
+ "service": {"href": "/ielts", "text": "Taking IELTS? See how one-to-one <b>IELTS preparation</b> works"},
  "questions": [
   {
    "type": "mc",
