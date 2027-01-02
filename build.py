@@ -192,11 +192,11 @@ def render_lang_list(pages, lang, here):
     lis = "".join(
         f'<li class="guide-item"><a href="{p["path"]}"><span class="guide-title">{html.escape(p["meta"].get("heading", p["meta"]["title"]))}</span>'
         f'<span class="guide-summary">{html.escape(p["meta"]["description"])}</span></a></li>' for p in sorted(items, key=lambda p: p["path"]))
-    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages", "zh-Hans": "更多页面", "ar": "صفحات أخرى"}.get(lang, "More")
+    heading = {"hu": "További oldalak", "pl": "Więcej stron", "es": "Más páginas", "it": "Altre pagine", "fr": "Autres pages", "de": "Weitere Seiten", "zh-Hans": "更多页面", "ar": "صفحات أخرى"}.get(lang, "More")
     return f'<h2>{heading}</h2><ul class="guide-list">{lis}</ul>'
 
 
-ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/in", "/zh", "/ar"}
+ANNOUNCE_PATHS = {"/", "/business-english", "/ielts", "/exam-prep", "/packages", "/hu", "/pl", "/es", "/it", "/fr", "/de", "/in", "/zh", "/ar"}
 
 
 def render_announcement(path, lang):
@@ -212,7 +212,7 @@ def render_announcement(path, lang):
             f'{html.escape(text)}</a></div></div>')
 
 
-LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français", "zh": "中文", "ar": "العربية", "in": "India"}
+LANG_NAMES = {"hu": "Magyar", "pl": "Polski", "es": "Español", "it": "Italiano", "fr": "Français", "de": "Deutsch", "zh": "中文", "ar": "العربية", "in": "India"}
 
 
 def slugify(t):
@@ -673,7 +673,7 @@ def share_image(rel):
 # The same page for readers of different languages. Each row names every version,
 # and every version gets the full row, so the links always point both ways.
 TRANSLATIONS = [
-    {"en": "/", "hu": "/hu", "pl": "/pl", "es": "/es", "it": "/it", "fr": "/fr", "zh-Hans": "/zh", "ar": "/ar", "en-IN": "/in"},
+    {"en": "/", "hu": "/hu", "pl": "/pl", "es": "/es", "it": "/it", "fr": "/fr", "de": "/de", "zh-Hans": "/zh", "ar": "/ar", "en-IN": "/in"},
     {"en": "/business-english", "hu": "/hu/uzleti-angol-online-anyanyelvi-tanarral",
      "pl": "/pl/angielski-biznesowy-online-z-brytyjskim-lektorem", "es": "/es/ingles-de-negocios-online-con-profesor-britanico",
      "it": "/it/inglese-commerciale-online-con-insegnante-britannico",
